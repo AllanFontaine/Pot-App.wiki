@@ -1,5 +1,3 @@
-# Scrum Team
-
 ## Rôles :
 
 ### Product Owner : 
@@ -16,7 +14,7 @@ Il est responsable de la qualité fonctionnelle du produit.
 ### Scrum Master :
 **Description du rôle :**
 <br>
-Garant de la méthodologie scrum. Son but est de faciliter l'organisation de l'équipe en appliquant les principes  préconisés par la méthode Scrum. Il s'assure de la bonne coopération entre les membres de l'équipe et chapeaute les réunion. Il a globalement pour rôle de prévenir toutes pertes de temps inutiles. 
+Garant de la méthodologie scrum, son but est de faciliter l'organisation de l'équipe en appliquant les principes  préconisés par la méthode Scrum. Il s'assure de la bonne coopération entre les membres de l'équipe et chapeaute les réunion. Il a globalement pour rôle de prévenir toutes pertes de temps inutiles. 
 <br>
 <br>
 * **Attribution :** 
