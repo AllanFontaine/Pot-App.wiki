@@ -1,0 +1,3 @@
+# COMPLETER AVEC CHOIX DE PROJET
+Dans le cadre de notre cours "Gestion intégrée des technologies",
+il nous a été demandé de créer par groupe de 5 ou 6 un projet d'innovation qui intégrerait les techniques et technologies vu pendant nos années antérieures à l'EPHEC. Ce projet devant répondre à un besoin sociétale, nous nous sommes basé sur les différents objectif de développement durable (ODD) du site des [Nations Unies](https://www.un.org/sustainabledevelopment/fr/objectifs-de-developpement-durable/). Nous avons ensuite brainstormé pour trouver des solutions aux problèmes génériques présentés par les ODD et avons conclu sur le développement de l'une de ces idées : .
