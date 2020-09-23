@@ -3,4 +3,5 @@
 * [2. Scrum-Team](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Scrum-Team)
 * [3. User Stories](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/User_Stories)
 * [4. Webographie](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Webographie)
-* [5. Conclusions](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Conclusions)
+* [5. Sprints](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Sprints)
+* [6. Conclusions](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Conclusions)
