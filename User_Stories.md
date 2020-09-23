@@ -40,11 +40,11 @@
 4.4 En tant qu'utilisateur, je veux avoir accès aux informations détectées par l'anémomètre et ainsi, être au courant de la vitesse du vent aux alentours de mon potager. Cette information sera donnée via un onglet du site web, de façon claire et précise à travers un graphique quelconque.
 
 
-> 5.1 En tant qu’utilisateur, je veux avoir accès à un site web qui gérera mes parcelles et ce qu’elles contiennent. 
+5.1 En tant qu’utilisateur, je veux avoir accès à un site web qui gérera mes parcelles et ce qu’elles contiennent. 
 
-> 5.2 En tant qu’utilisateur, je veux pouvoir ajouter ou enlever une plante de mes parcelles sur le site web.
+5.2 En tant qu’utilisateur, je veux pouvoir ajouter ou enlever une plante de mes parcelles sur le site web.
 
-> 5.3 En tant qu’utilisateur, je veux avoir accès au volume d’eau utilisée sur une journée ou sur une semaine entière depuis le site web. 
+5.3 En tant qu’utilisateur, je veux avoir accès au volume d’eau utilisée sur une journée ou sur une semaine entière depuis le site web. 
 
-> 5.4 En tant qu’utilisateur, je veux pouvoir m’authentifier sur le site web pour avoir accès aux informations liés à mes parcelles. 
+5.4 En tant qu’utilisateur, je veux pouvoir m’authentifier sur le site web pour avoir accès aux informations liés à mes parcelles. 
 ***
