@@ -1,4 +1,4 @@
-# Ici se trouve les User-stories créées par l'équipe et triés par ordre d'importance
+# Ici se trouve les User-stories créées par l'équipe et triées par ordre d'importance
 
 
 4.1 En tant qu'utilisateur, je veux être en permanence au courant de la quantité d'eau déversée sur la journée. Cette information sera donnée via un onglet du site web, de façon claire et précise à travers un graphique quelconque.
