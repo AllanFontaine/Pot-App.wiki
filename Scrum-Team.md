@@ -9,7 +9,7 @@ Il est responsable de la qualité fonctionnelle du produit.
 <br>
 * **Attribution :** 
 
-  * 24/09/2020 :
+  * 24/09/2020 : Florent Theys
 
 ### Scrum Master :
 **Description du rôle :**
@@ -29,4 +29,4 @@ L'équipe de développement est celle qui réalise techniquement les users stori
 <br>
 * **Attribution :** 
 
-  * 24/09/2020 :
+  * 24/09/2020 : Emmanuel Foureau | Celia Hassaine | Glenn Crompton | Kévin Vandenede
