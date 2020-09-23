@@ -13,7 +13,6 @@
 1.3 En tant qu’utilisateur, je veux que le moteur prenne en compte les données envoyées par notre contrôleur.
 
 
-
 2.1 En tant qu’utilisateur, je veux que mon potager soit muni d'une sonde de température afin de pouvoir prélever celle ci a n'importe quel moment.
 
 2.2 En tant qu’utilisateur, je veux que les données prélevées des températures puissent avoir un impact direct sur la quantité d'eau que mes plantes reçoivent.
@@ -27,11 +26,9 @@
 2.6 En tant qu’utilisateur, je veux que mon système puisse communiquer la quantité d'eau nécessaire a l'arroseur pour que celui ci puisse arroser.
 
 
-
 3.1 En tant qu'utilisateur, je veux que les données récoltés par les sondes soient transmise vers une base de données.
 
 3.2 En tant qu'utilisateur, je veux que le traitement des données soient renvoyé vers notre contrôleur.
-
 
 
 4.1 En tant qu'utilisateur, je veux être en permanence au courant de la quantité d'eau déversée sur la journée. Cette information sera donnée via un onglet du site web, de façon claire et précise à travers un graphique quelconque.
@@ -43,12 +40,11 @@
 4.4 En tant qu'utilisateur, je veux avoir accès aux informations détectées par l'anémomètre et ainsi, être au courant de la vitesse du vent aux alentours de mon potager. Cette information sera donnée via un onglet du site web, de façon claire et précise à travers un graphique quelconque.
 
 
+> 5.1 En tant qu’utilisateur, je veux avoir accès à un site web qui gérera mes parcelles et ce qu’elles contiennent. 
 
-5.1 En tant qu’utilisateur, je veux avoir accès à un site web qui gérera mes parcelles et ce qu’elles contiennent. 
+> 5.2 En tant qu’utilisateur, je veux pouvoir ajouter ou enlever une plante de mes parcelles sur le site web.
 
-5.2 En tant qu’utilisateur, je veux pouvoir ajouter ou enlever une plante de mes parcelles sur le site web.
+> 5.3 En tant qu’utilisateur, je veux avoir accès au volume d’eau utilisée sur une journée ou sur une semaine entière depuis le site web. 
 
-5.3 En tant qu’utilisateur, je veux avoir accès au volume d’eau utilisée sur une journée ou sur une semaine entière depuis le site web. 
-
-5.4 En tant qu’utilisateur, je veux pouvoir m’authentifier sur le site web pour avoir accès aux informations liés à mes parcelles. 
+> 5.4 En tant qu’utilisateur, je veux pouvoir m’authentifier sur le site web pour avoir accès aux informations liés à mes parcelles. 
 ***
