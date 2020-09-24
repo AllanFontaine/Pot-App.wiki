@@ -46,7 +46,7 @@
 
 5.3 En tant qu’utilisateur, je veux avoir accès au volume d’eau utilisée sur une journée ou sur une semaine entière depuis le site web. 
 
-5.4 En tant qu’utilisateur, je veux pouvoir m’authentifier sur le site web pour avoir accès aux informations liés à mes parcelles. 
+5.4 En tant qu’utilisateur, je veux pouvoir m’authentifier sur le site web depuis une page de login. Mon compte contiendra toutes les informations liés à mes parcelles. 
 ***
 
 6.1 En tant qu'utilisateur, je veux pouvoir avoir accès à une page d'information sur toutes les plantes connues par le site.
