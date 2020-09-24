@@ -1,4 +1,4 @@
-## Sprint 1 : 24/09/2020
+## Pré-Sprint : 24/09/2020
 
 ### Tâches à accomplir :
 - [X] Avoir complété la page moodle de notre groupe (n°5) avec les informations suivantes :
@@ -15,7 +15,8 @@
   * [X] Les liens vers toute autre ressource partagée pertinente.
 
 ### Difficultés rencontrées : 
-- Mise en commun du concepte et design du produit.
+- Mise en commun du concept et design du produit.
 - Trouver ses marques.
+- Création des User Stories (taille des User stories et niveau de détail)
 
-## Sprint 2 : 1/10/2020
+## Sprint 1 : 1/10/2020
