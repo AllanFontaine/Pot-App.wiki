@@ -10,7 +10,7 @@ Le projet consiste en
 * ...
 ## Description du projet retenu : 
 
-### xX_Dark_PoT'ApP69_Xx
+### Pot'App
 
 Le projet consiste en la réalisation d'un gestionnaire de potager automatisé pour des personnes ne s'y connaissant que très peu.
 Le principe serait d'avoir trois sondes, une mesurant la température, une autre l'humidité du sol et encore une la vitesse du vent. Selon ces trois facteurs le système d'arrosage automatique irriguera plus où moins les plantes en eau en se basant sur leur nécessité quotidienne.
