@@ -10,3 +10,7 @@ Le projet consiste en
 * ...
 ## Description du projet retenu : 
 
+Le projet consiste en la réalisation d'un gestionnaire de potager automatisé pour des personnes ne s'y connaissant que très peu.
+Le principe serait d'avoir trois sondes, une mesurant la température, une autre l'humidité du sol et encore une la vitesse du vent. Selon ces trois facteurs le système d'arrosage automatique irriguera plus où moins les plantes en eau en se basant sur leur nécessité quotidienne.
+Les sondes seront liées à un contrôleur qui enverra les informations vers notre site qui permettrait en temps réel d'observer les informations de notre potager (température, force du vent, humidité, progression de l'irrigation).
+De plus, nous mettons à disposition un wiki reprenant des informations sur le plus de plantes qu'il est possible de planter en Belgique dans un potager chez un particulier.
