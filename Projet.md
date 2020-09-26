@@ -1,4 +1,4 @@
-# NE PAS OUBLIER DE DONNER NOM AUX PROJETS
+
 
 ## Phase de brainstorming (17/09/2020) :
 A la suite de l'énoncé des objectifs du projet d'intégration, une séance de brainstorming s'est organisée peu après la formation du groupe. Plusieurs projets ont emergés d'ODD qui nous tenaient à coeur (ODD 4 : Education de qualité, ODD 15 : vie terrestre, ...).
@@ -9,6 +9,8 @@ Le projet consiste en
 Le projet consiste en
 * ...
 ## Description du projet retenu : 
+
+### xX_Dark_PoT'ApP69_Xx
 
 Le projet consiste en la réalisation d'un gestionnaire de potager automatisé pour des personnes ne s'y connaissant que très peu.
 Le principe serait d'avoir trois sondes, une mesurant la température, une autre l'humidité du sol et encore une la vitesse du vent. Selon ces trois facteurs le système d'arrosage automatique irriguera plus où moins les plantes en eau en se basant sur leur nécessité quotidienne.
