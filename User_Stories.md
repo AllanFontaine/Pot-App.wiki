@@ -6,52 +6,37 @@
 - La meilleure période pour planter et quelles plantes planter
 
 ## User Stories
-1.1 En tant qu’utilisateur, je veux un système qui arrose une parcelle en fonction de la plante présente dans cette dernière.
+En tant qu'utilisateur, je veux avoir les mêmes droits que les visiteurs.
 
-1.2 En tant qu’utilisateur, je veux qu'un moteur gère l’ouverture des vannes d’irrigation.
+0. En tant que visiteur, je veux pouvoir avoir des renseignements sur les plantes que je veux planter. 
 
-1.3 En tant qu’utilisateur, je veux que le moteur prenne en compte les données envoyées par notre contrôleur.
-***
+1. En tant qu’utilisateur, je veux être capable d'arroser une parcelle.
 
-2.1 En tant qu’utilisateur, je veux que mon potager soit muni d'une sonde de température afin de pouvoir prélever celle ci a n'importe quel moment.
+2. En tant qu'utilisateur, je veux être capable de gérer la hauteur d'arrosage.
 
-2.2 En tant qu’utilisateur, je veux que les données prélevées des températures puissent avoir un impact direct sur la quantité d'eau que mes plantes reçoivent.
+3. En tant qu'utilisateur, je veux que l'arrosage se fasse de manière automatique.  
 
-2.3 En tant qu’utilisateur, je veux que mon potager soit muni d'une sonde capable de prélever la vitesse et la quantité de vent à n'importe quel moment.
+4. En tant qu'utilisateur, je veux que l'arrosage se fasse en fonction des caractéristiques de chaque plante.
 
-2.4 En tant qu’utilisateur, je veux que les données récupérées sur le vent puissent avoir un impact direct sur la quantité d'eau que reçoivent mes plants.
+	4bis. création du site?
 
-2.5 En tant qu’utilisateur, je veux que mon système puisse récolter les données de manière autonome pour ensuite pouvoir les traiter.
+5. En tant qu'utilisateur, je veux avoir accès à un espace personnel pour la gestion de mon potager.
 
-2.6 En tant qu’utilisateur, je veux que mon système puisse communiquer la quantité d'eau nécessaire a l'arroseur pour que celui ci puisse arroser.
-***
+6. En tant qu'utilisateur, je veux être conseillé sur ce que je dois planté
 
-3.1 En tant qu'utilisateur, je veux que les données récoltés par les sondes soient transmise vers une base de données.
+7. En tant qu'utilisateur, je veux pouvoir assigner une plante à une parcelle. 
 
-3.2 En tant qu'utilisateur, je veux que le traitement des données soient renvoyé vers notre contrôleur.
-***
+8. En tant qu'utilisateur, je veux pouvoir modifier le contenu d'une parcelle. // regrouper la 7,8,9?
 
-4.1 En tant qu'utilisateur, je veux être en permanence au courant de la quantité d'eau déversée sur la journée. Cette information sera donnée via un onglet du site web, de façon claire et précise à travers un graphique quelconque.
+9. En tant qu'utilisateur, je veux pouvoir supprimer le contenu d'une parcelle. 
 
-4.2 En tant qu'utilisateur, je veux être en permanence au courant de la quantité d'eau qui doit encore être utilisé pendant la journée. Cette information sera donnée via un onglet du site web, de façon claire et précise à travers un graphique quelconque.
+10. En tant qu'utilisateur, je veux savoir où les plantes sont placées dans le potager.
 
-4.3 En tant qu'utilisateur, je veux avoir accès aux informations détectées par la sonde de température et ainsi, être au courant de la température qu'il fait aux alentours de mon potager. Cette information sera donnée via un onglet du site web, de façon claire et précise à travers un graphique quelconque.
+11. En tant qu'utilisateur, je veux connaitre les besoins des plantes que j'ai plantées.
 
-4.4 En tant qu'utilisateur, je veux avoir accès aux informations détectées par l'anémomètre et ainsi, être au courant de la vitesse du vent aux alentours de mon potager. Cette information sera donnée via un onglet du site web, de façon claire et précise à travers un graphique quelconque.
-***
+12. En tant qu'utilisateur, je veux connaitre les caractéristiques des plantes que j'ai plantées.
 
-5.1 En tant qu’utilisateur, je veux avoir accès à un site web qui gérera mes parcelles et ce qu’elles contiennent. 
+13. En tant qu'utilisateur, je veux avoir un historique de mes anciennes plantations. 
 
-5.2 En tant qu’utilisateur, je veux pouvoir ajouter ou enlever une plante de mes parcelles sur le site web.
+14. En tant qu'utilisateur, je veux avoir accès à la quantité d'eau déjà déversée.
 
-5.3 En tant qu’utilisateur, je veux avoir accès au volume d’eau utilisée sur une journée ou sur une semaine entière depuis le site web. 
-
-5.4 En tant qu’utilisateur, je veux pouvoir m’authentifier sur le site web depuis une page de login. Mon compte contiendra toutes les informations liés à mes parcelles. 
-***
-
-6.1 En tant qu'utilisateur, je veux pouvoir avoir accès à une page d'information sur toutes les plantes connues par le site.
-
-6.2 En tant qu'utilisateur, je veux pouvoir facilement trouver les informations sur les plantes que j'utilise moi-même au sein de mon potager.
-
-6.3 En tant qu'utilisateur, je veux pouvoir faire une recherche précise sur les infos que je recherche sur une plante.
-***
