@@ -40,3 +40,11 @@ En tant qu'utilisateur, je veux avoir les mêmes droits que les visiteurs.
 
 14. En tant qu'utilisateur, je veux avoir accès à la quantité d'eau déjà déversée.
 
+## Attribution des User Stories : 
+
+0. Emmanuel Foureau
+3. Allan Fontaine
+5. Kevin Vandenede
+6. Celia Hassaine
+7. Florent Theys
+10. Glenn Crompton 
