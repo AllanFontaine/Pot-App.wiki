@@ -16,15 +16,23 @@ Le principe serait d'avoir trois sondes, une mesurant la température, une autre
 Les sondes seront liées à un contrôleur qui enverra les informations vers notre site qui permettrait en temps réel d'observer les informations de notre potager (température, force du vent, humidité, progression de l'irrigation).
 De plus, nous mettons à disposition un wiki reprenant des informations sur le plus de plantes qu'il est possible de planter en Belgique dans un potager chez un particulier.
 
-## Description des Workflow git envisagés (1/10/2020):
+## Description des Workflow git envisagés :
 
 ### Feature branch workflow
 
-### Gitflow workflow
+Ce workflow git est basé sur le faite de faire une branche à chaque feature développée. Il permet d'éviter que 2 personnes programmes sur la même partie de code en même temps sans le savoir, codant ainsi quelque chose qui a peut-être déjà été codé. Son défaut est qu'il demande un grand nombre de création de branche.
+
+### Découpage thématique
+
+Ce workflow était celui choisi de base, qui obligeait à découpé le projet en branche/thème. On aurait donc eu dans le cadre de notre projet 3 thèmes : électronique, front-end, back-end. Malgré la certaine facilité à mettre en place, il pose quand même des problèmes quand à la gestion des fusions qui ne sont font pas toujours sans casse.
+
+## Description des Workflow git choisi (1/10/2020):
+
+### Gitflow workflow 
 
 Ce workflow git est basé autour des délivrables du projet. Il est très pratique pour des projets qui ont des dates précises pour les délivrables. Il permet en effet de faire progresser le projet en utilisant 2 branches principales en parallèles : 
 * La branche master qui contient toutes les versions qui sont potentiellement délivrable sur le marché.
 * La branche développement qui représente la branche sur laquelle on développe les features.
 La branche master ne contient donc que l'évolution du produit une fois les features de la branche développement ajoutées et permet donc de tracer l'historique des versions. La branche développement quant à elle sert de branche de travail et des branches par features sont potentiellement crée à partir de celle-ci. On ne fusionnera donc la branche développement et master qu'à chaque développement opérationnel du code.
 
-![gitflow](./img/Gitflow.png)
+![gitflow](./Img/Gitflow.png)
