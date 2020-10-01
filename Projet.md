@@ -26,3 +26,5 @@ Ce workflow git est basé autour des délivrables du projet. Il est très pratiq
 * La branche master qui contient toutes les versions qui sont potentiellement délivrable sur le marché.
 * La branche développement qui représente la branche sur laquelle on développe les features.
 La branche master ne contient donc que l'évolution du produit une fois les features de la branche développement ajoutées et permet donc de tracer l'historique des versions. La branche développement quant à elle sert de branche de travail et des branches par features sont potentiellement crée à partir de celle-ci. On ne fusionnera donc la branche développement et master qu'à chaque développement opérationnel du code.
+
+![gitflow](./Img/Gitflow.PNG)
