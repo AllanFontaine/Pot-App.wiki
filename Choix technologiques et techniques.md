@@ -34,13 +34,19 @@ La branche master ne contient donc que l'évolution du produit une fois les feat
 
 ### Front-End
 
-#### Choix du Framework : Angular & Bootstrap
+#### Choix du Framework js: Angular 
 
-### Electronique et équipements
+#### Choix du Framework css: Bootstrap
+
+### Codage du contrôleur
+
+## Electronique et équipements
 
 #### Choix du contrôleur : 
 
 #### Choix des outils : 
+
+#### Coût d'achat :
 
 #### Design retenu :
 
