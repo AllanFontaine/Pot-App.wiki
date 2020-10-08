@@ -1,3 +1,5 @@
+### **GROUPE 5**
+
 Dans le cadre de notre cours "Gestion intégrée des technologies",
 il nous a été demandé de créer par groupe de 5 ou 6 un projet d'innovation qui intégrerait les techniques et technologies vues pendant nos années antérieures à l'EPHEC. Ce projet devant répondre à un besoin sociétale, nous nous sommes basé sur les différents objectifs de développement durable (ODD) du site des [Nations Unies](https://www.un.org/sustainabledevelopment/fr/objectifs-de-developpement-durable/). Nous avons ensuite brainstormé pour trouver des solutions aux problèmes génériques présentés par les ODD et avons conclu sur le développement de l'une de ces idées : **Le développement d'un produit de gestion automatisé d'un potager.** 
-Le projet est décrit dans [cette page](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Projet) du wiki.
+Le projet est décrit dans [cette page](https://github.com/AllanFontaine/Pot-App/wiki/Projet) du wiki.
