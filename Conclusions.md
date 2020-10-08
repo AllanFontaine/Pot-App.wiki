@@ -2,7 +2,7 @@
 
 ### Conclusions personnelles 
 
-*  **Allan Fontaine**<br>
+* **Allan Fontaine**<br>
 * **Celia Hassaine**<br>
 * **Emmanuel Foureau**<br>
 * **Florent Theys**<br>
