@@ -52,7 +52,7 @@ En tant qu'utilisateur, je veux avoir les mêmes droits que les visiteurs.
 		* un pop-up demande alors la parcelle sur laquelle je désire avoir un conseil.
 	
 
-	- J'ai alors une page présente, sous la forme d'un formulaire, les critères. Ceux qui manquent auront un input vide et ceux dont on a déjà l'information seront remplis au préalable.
+	- J'ai alors une page qui présente, sous la forme d'un formulaire, les critères. Ceux qui manquent auront un input vide et ceux pour lesquels on a déjà l'information seront remplis au préalable.
 		
 		* saison: char(20)
 
