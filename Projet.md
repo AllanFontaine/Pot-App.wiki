@@ -2,7 +2,7 @@
 A la suite de l'énoncé des objectifs du projet d'intégration, une séance de brainstorming s'est organisée peu après la formation du groupe. Plusieurs projets ont émergés d'ODD qui nous tenaient à cœur (ODD 6 : Eau propre et assainissement, ODD 4 : Education de qualité, ODD 15 : Vie terrestre, ...).
 Parmi les projets proposés, quelques-uns se sont démarqués : 
 * **Gestionnaire de potager :**
-Ce projet étant celui choisi, il est détaillé [ici-bas](#Pot'App).
+Ce projet étant celui choisi, il est détaillé [ici-bas](#potapp).
 * **Plateforme étudiante :**
     * *En quelques mots :* 
     Le projet consiste en la mise en ligne du plateforme étudiante regroupant toutes les données innérentes à la vie d'étudiant (heures de job étudiant restantes, financabilité, à charge des parents, salaire étudiant minimum, forum, ...). Cette plateforme aurait aussi pour but de proposer à l'étudiant des annonces de jobs étudiants en raport avec ses études permettant ainsi une future meilleure insertion professionnelle.
