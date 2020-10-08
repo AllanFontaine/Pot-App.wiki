@@ -22,23 +22,25 @@ La branche master ne contient donc que l'évolution du produit une fois les feat
 ![gitflow](./Img/Gitflow.png)
 
 
-## Back-End
+## Technologies
 
-### Choix du langage : Python
+### Back-End
 
-### Choix du framework : Django
+#### Choix du langage : Python
 
-### Choix de la base de donnée : MariaDB
+#### Choix du framework : Django
 
-## Front-End
+#### Choix de la base de donnée : MariaDB
 
-### Choix du Framework : Angular & Bootstrap
+### Front-End
 
-## Electronique et équipements
+#### Choix du Framework : Angular & Bootstrap
 
-## Choix du contrôleur : 
+### Electronique et équipements
 
-## Choix des outils : 
+#### Choix du contrôleur : 
 
-## Design retenu :
+#### Choix des outils : 
+
+#### Design retenu :
 
