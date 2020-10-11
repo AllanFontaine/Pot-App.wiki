@@ -46,10 +46,14 @@
 
 * **Messenger :**
 Nous avons utilisé messenger surtout pour s'arranger sur l'attribution de petites tâches à faire ou se donner des feedbacks instantanés sur ce qui était en train d'être fait ou si on avait besoin d'aide pour une chose ou l'autre. Nous l'avons aussi utilisé pour s'entre-aider sur des bugs ou problèmes que nous rencontrions. Ca c'est retrouvé être un atout de taille pour planifier les différents meeting sur discord ou IRL ainsi que pour fournir un feedback constant et rapide au sein de l'équipe.
-* **Discord :**  
-* **Github :**
-* **Trello :**
-* **Clockify :**
+* **Discord :**  Discord était notre moyen de communication de prédilection pour toute communication qui demandait plus de rigueur et une communication orale. Le logiciel nous permettait de faire des partages d'écrans très utile pour l'organisation ainsi que l'entre-aide pour débugger ou encore même pour faire un point sur nos avancées ou la direction à prendre. Il a été utilisé pour le partage de fichiers, de liens ainsi  que les team meeting qui ne pouvait se faire physiquement. Il a permis à tout les membres du groupe de garder un oeil sur l'avancement du projet.
+
+* **Github :** Github a été utilisé comme moyen de partage pour le développement du projet. Il permet de travailler sur le même workspace tout en structurant la façon de faire (via notamment les branches et le workflow choisi). Le wiki du github quand à lui nous sert de rapport pour le projet et garde une trac de tout ce qui a été fait qqui est inhérent au projet et qui a son importance.
+
+* **Trello :** Trello a été notre principale outil pour gérer les tâches à faire. Nous avons séparer le trello en différentes liste qui seront expliquées ci-dessous. Nous avons utilisé le système d'étiquettes pour nous aider à visualiser sur quel bloc de code ou de travail on allait s'attaquer et ainsi s'assurer que l'intégrité du projet avancait en parrallèle.
+
+* **Clockify :** Clockify a été notre gestionnaire de temps. Il nous a permis d'avoir un feedback sur le temps passé sur certaines tâches et grâce à ca, d'ajuster nos plannings en conséquence. Il nous permet aussi de voir combien de temps a été passé par personne, etc. Ci-dessous, vous pouvez retrouver quelques graphiques représentant notre activité et le temps passé sur le projet.
+
 * **[Planningpoker](https://www.planningpoker.com/) :** Outil permettant l'estimation de notre vélocité d'équipe pour les scrums en utilisant en ligne un outil appelé le ***planning poker.***
 
 ### Trello et clockify :
