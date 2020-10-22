@@ -1,8 +1,17 @@
+## Table of contents
+1. [Interviews](#interviews)
+    1.1 [Horticulteur](#horticulteur)
+    1.2 [Electronicien](#electronicien)
+2. [Outils utilisé](#outils-utilisé)
+3. [Trello et Clockify](#trello-et-clockify)
+    3.1 [Trello](#trello)
+    3.2 [Clockify](#clockify)
 ## Interviews
 
-* ### Horticulteur, faculté d'horticulture de Gembloux
+* ### Horticulteur
 
-    #### Résumé de l'interview (25/09/2020)
+    #### Résumé de l'interview (25/09/2020), faculté d'horticulture de Gembloux
+
     * Un des enjeu essentiel c'est la consommation d'eau! Car l'eau coûte assez chère et donc la gaspiller en arrosant trop souvent serait problématique. Qui plus est ces dernières années il y a de gros problèmes de sécheresse en Belgique, les saisons ne sont plus ce qu'elles étaient (par exemple ce mois de septembre était fort sec comparé aux années précédentes).
     * Un des problèmes rencontré aussi au niveau des systèmes d'arrosage, c'est que ces derniers ne sont pas toujours adaptés à la culture. En effet certaines plantes doivent s'arroser au collet de la plante, et d'autres par dessus. Il serait donc intéressant de penser à un système qui permette de régler la hauteur d'arrosage.
     * Il faut prendre en compte aussi de permettre aux plantes de développer une certaine résilience et pouvoir être apte à résister aux potentiels sécheresses. En effet, si on les arrose trop souvent, ces dernières risque de s'habituer à ne pas devoir faire d'effort pour avoir de l'eau et donc mourrir beaucoup plus vite en cas d'arrêt de l'arrosage.
@@ -17,9 +26,9 @@
 
     #### Photo de la prise de note
 
-* ### Electronicien, institut Belge des services postaux et communications.
+* ### Electronicien
 
-    #### Résumé de l'interview (06/10/2020)
+    #### Résumé de l'interview (06/10/2020), institut Belge des services postaux et communications.
     * Il faut essayer de séparer notre projet en bloc distincts fonctionnels qui intéragissent entre eux mais peuvent fonctionner indépendamment des autres. Cela nous permet d'éviter d'avoir un arrêt complet de notre produit en cas de défaillance que d'une seule partie.
     * Pour calculer la quantité d'eau que l'on utilisera pour chaque parcelle, il est intéressant d'avoir un compteur d'eau en partie mécanique (en cas de défaillance de l'élèctricité, on peut toujours voir la quantité d'eau utilisée).
     * S'il on a besoin d'une borde d'extension d'entrée/sorties => le module MCP23017 est intéressant car il communique dans un language compréhensible par arduino et raspberry pi.
@@ -46,6 +55,7 @@
 
 * **Messenger :**
 Nous avons utilisé messenger surtout pour s'arranger sur l'attribution de petites tâches à faire ou se donner des feedbacks instantanés sur ce qui était en train d'être fait ou si on avait besoin d'aide pour une chose ou l'autre. Nous l'avons aussi utilisé pour s'entre-aider sur des bugs ou problèmes que nous rencontrions. Ca c'est retrouvé être un atout de taille pour planifier les différents meeting sur discord ou IRL ainsi que pour fournir un feedback constant et rapide au sein de l'équipe.
+
 * **Discord :**  Discord était notre moyen de communication de prédilection pour toute communication qui demandait plus de rigueur et une communication orale. Le logiciel nous permettait de faire des partages d'écrans très utile pour l'organisation ainsi que l'entre-aide pour débugger ou encore même pour faire un point sur nos avancées ou la direction à prendre. Il a été utilisé pour le partage de fichiers, de liens ainsi  que les team meeting qui ne pouvait se faire physiquement. Il a permis à tout les membres du groupe de garder un oeil sur l'avancement du projet.
 
 * **Github :** Github a été utilisé comme moyen de partage pour le développement du projet. Il permet de travailler sur le même workspace tout en structurant la façon de faire (via notamment les branches et le workflow choisi). Le wiki du github quand à lui nous sert de rapport pour le projet et garde une trac de tout ce qui a été fait qqui est inhérent au projet et qui a son importance.
@@ -57,3 +67,7 @@ Nous avons utilisé messenger surtout pour s'arranger sur l'attribution de petit
 * **[Planningpoker](https://www.planningpoker.com/) :** Outil permettant l'estimation de notre vélocité d'équipe pour les scrums en utilisant en ligne un outil appelé le ***planning poker.***
 
 ### Trello et clockify :
+
+#### Trello
+
+#### Clockify

@@ -1,3 +1,12 @@
+## Table of content
+1. [Workflow git](#workflow-git)
+    1.1 [Workflow envisagés](#workflow-envisagés)
+    1.2 [Workflow choisi](#workflow-choisi)
+2. [Technologies](#technologies)
+2.1 [Back-end](#back-end)
+2.2 [Front-end](#front-end)
+2.3 [Electronique et équipements](#electronique-et-équipements)
+
 ## Workflow git
 
 ### Workflow envisagés :
@@ -10,8 +19,8 @@ Ce workflow git est basé sur le faite de faire une branche à chaque feature d�
 
 Ce workflow était celui choisi de base, qui obligeait à découpé le projet en branche/thème. On aurait donc eu dans le cadre de notre projet 3 thèmes : électronique, front-end, back-end. Malgré la certaine facilité à mettre en place, il pose quand même des problèmes quand à la gestion des fusions qui ne sont font pas toujours sans casse.
 
-### Workflow choisi (1/10/2020):
-
+### Workflow choisi :
+(1/10/2020)
 #### Gitflow workflow 
 
 Ce workflow git est basé autour des délivrables du projet. Il est très pratique pour des projets qui ont des dates précises pour les délivrables. Il permet en effet de faire progresser le projet en utilisant 2 branches principales en parallèles : 

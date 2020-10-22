@@ -1,3 +1,12 @@
+## Table of content
+1. [Scrum team](#scrum-team)
+2. [Sprint](#sprint)
+  2.1 [Coaching 1](#coaching-1)
+  2.2 [Sprint 1](#sprint-1)
+  2.3 [Coaching 2](#coaching-2)
+  2.4 [Sprint 2](#sprint-2)
+  2.5 [Coaching 3](#coaching-3)
+  2.6 [Sprint 3](#sprint-3)
 ## Scrum team
 | Rôles | Description | Attribution du rôle|
 |:---:|:---:|:---:|
@@ -6,8 +15,8 @@
 |Team Members|L'équipe de développement est celle qui réalise techniquement les users stories (US). Elle estime la complexité des US et tâche de trouvés des moyens techniques pour répondre aux besoins du client. Elle s'occupe aussi de mettre en place les tests et de les effectuer de manière régulière pour vérifier l'intégrité du projet. Il y a en général des rôles plus spécifique au sein même de cette équipe (développeur, designer, ...) mais que nous avons préféré éluder dans le cadre de ce projet.|24/09/2020 : Emmanuel Foureau / Celia Hassaine / Glenn Crompton / Kévin Vandenede |
 ## Sprint
 
-### Coaching 0 : 24/09/2020
-
+### Coaching 1 : 
+**24/09/2020**
 #### Tâches à accomplir :
 - [X] Avoir complété la page moodle de notre groupe (n°5) avec les informations suivantes :
   * [X] Les membres de l'équipe.
@@ -27,8 +36,27 @@
 - Trouver ses marques.
 - Création des User Stories (taille des User stories et niveau de détail)
 
-### Sprint 1 : 1/10/2020
+### Sprint 1 : 
+**01/10/2020**
+#### Tâches à accomplir :
+#### Difficultés rencontrées :
 
-### Coaching 1 : 09/10/2020
+### Coaching 2 : 
+**08/10/2020**
+#### Tâches à accomplir :
+#### Difficultés rencontrées :
 
-### Sprint 2 : 16/10/2020
+### Sprint 2 : 
+**15/10/2020**
+#### Tâches à accomplir :
+#### Difficultés rencontrées :
+
+### Coaching 3 : 
+**22/10/2020**
+#### Tâches à accomplir :
+#### Difficultés rencontrées :
+
+### Sprint 3 : 
+**29/10/2020**
+#### Tâches à accomplir :
+#### Difficultés rencontrées :
