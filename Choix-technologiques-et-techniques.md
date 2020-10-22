@@ -3,7 +3,7 @@
     1.1 [Workflow envisagés](#workflow-envisagés)
     1.2 [Workflow choisi](#workflow-choisi)
 2. [Technologies](#technologies)
-2.1 [Back-end](#back-end)
+   2.1 [Back-end](#back-end)
 2.2 [Front-end](#front-end)
 2.3 [Electronique et équipements](#electronique-et-équipements)
 
