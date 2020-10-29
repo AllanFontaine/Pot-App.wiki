@@ -8,6 +8,16 @@
 ## User Stories
 * [Anciennes versions des User Stories](https://github.com/AllanFontaine/Pot-App/tree/master/Docs/US_Versions)
 * **Version actuelle :**
+:warning: L'ordre des US est défini par __#Px__ où __x__ représente le numéro de priorité (croissant). Elles sont aussi triées par rapport au type d'utilisateur.
+
+|US N° (Px)|Personne en charge du détails|
+| :--: | :--: |
+|1|Emmanuel Fourreau|
+|4|Allan Fontaine|
+|6|Kevin Vandenede|
+|7|Celia Hassaine|
+|8|Florent Theys|
+|11|Glenn Crompton|
 
 |Type d'utilisateur|Abréviation|Description|
 | :--: | :--: | :--: |
@@ -15,23 +25,26 @@
 |Visiteur|V|Personne qui n'a pas encore de compte|
 |Utilisateur|U|Personne qui possède un compte|
 
+#### Administrateur
 
-En tant qu'utilisateur, je veux avoir les mêmes droits que les visiteurs.
+#### Visiteur
 
-0. En tant que visiteur, je veux pouvoir avoir des renseignements sur les plantes que je veux planter. Le site Web possédera une page spécialisée dans la collecte d'informations des plantes. Cette page possédera un moteur de recherche, un historique des recherches effectuées sous forme de liste cliquable et sur le milieu de la page se trouvera le résultat de la recherche. Chaque page descriptive d'une plante possédera toutes les informations nécessaires à l'entretien de celle-ci et d'autres informations complémentaires.
+1. __#P1__ En tant que visiteur, je veux pouvoir avoir des renseignements sur les plantes que je veux planter.
+>Le site Web possédera une page spécialisée dans la collecte d'informations des plantes. Cette page possédera un moteur de recherche, un historique des recherches effectuées sous forme de liste cliquable et sur le milieu de la page se trouvera le résultat de la recherche. Chaque page descriptive d'une plante possédera toutes les informations nécessaires à l'entretien de celle-ci et d'autres informations complémentaires.
 
-1. En tant qu’utilisateur, je veux être capable d'arroser une parcelle.
+#### Utilisateur
+> L'utilisateur possède les mêmes droits que le visiteur.
 
-2. En tant qu'utilisateur, je veux être capable de gérer la hauteur d'arrosage.
+1. __#P2__ En tant qu’utilisateur, je veux être capable d'arroser une parcelle.
 
-3. En tant qu'utilisateur, je veux que l'arrosage se fasse de manière automatique.  
+2. __#P3__ En tant qu'utilisateur, je veux être capable de gérer la hauteur d'arrosage.
 
-4. En tant qu'utilisateur, je veux que l'arrosage se fasse en fonction des caractéristiques de chaque plante.
+3. __#P4__ En tant qu'utilisateur, je veux que l'arrosage se fasse de manière automatique.  
 
-	4bis. création du site?
+4. __#P5__ En tant qu'utilisateur, je veux que l'arrosage se fasse en fonction des caractéristiques de chaque plante.
 
-5. En tant qu'utilisateur, je veux avoir accès à un espace personnel pour la gestion de mon potager.
-	- En tant qu'utilisateur, lorsque j'arrive sur mon espace personnel de gestion je vois : 
+5. __#P6__ En tant qu'utilisateur, je veux avoir accès à un espace personnel pour la gestion de mon potager.
+> - En tant qu'utilisateur, lorsque j'arrive sur mon espace personnel de gestion je vois : 
 	1) Si je ne suis pas encore identifié sur le site : 
 		- La barre de navigation du haut reprenant un lien vers : "Accueil", "Votre potager", "Wiki", "About Us"
 		- Un bouton login en haut à droite pour s'identifier
@@ -53,9 +66,8 @@ En tant qu'utilisateur, je veux avoir les mêmes droits que les visiteurs.
 			4) Un bouton ASSIGNER qui renvoie vers une page d'assignation de parcelles
 		- Un bouton en dessous du tableau qui me permet d'ajouter une parcelle à mon compte
 
-6. En tant qu'utilisateur, je veux être conseillé sur ce que je dois planté
-
-	- En tant qu'utilisateur, lorsque je commence le processus d'assignement d'une plante à une parcelle, je peux appuyer sur le bouton "conseillez-moi".
+6. __#P7__ En tant qu'utilisateur, je veux être conseillé sur ce que je dois planté.
+>- En tant qu'utilisateur, lorsque je commence le processus d'assignement d'une plante à une parcelle, je peux appuyer sur le bouton "conseillez-moi".
 
 	- En tant qu'utilisateur, je peux appuyer sur le bouton "conseillez-moi" sur la page d'accueil du site.
 
@@ -69,8 +81,6 @@ En tant qu'utilisateur, je veux avoir les mêmes droits que les visiteurs.
 		* plante précédentes: char(50)
 
 		* emplacement jardin: char(10) //sud-nord-est-ouest
-
-	
 
 	- J'appuie alors sur le bouton confirmer.
 		
@@ -92,36 +102,24 @@ En tant qu'utilisateur, je veux avoir les mêmes droits que les visiteurs.
 
 	- à tout moment, je peux appuyer sur le bouton "annuler" si je ne veux plus être conseillé. Je retourne alors sur la page d'accueil.
 
-
-
-7. En tant qu'utilisateur, je veux pouvoir assigner une plante à une parcelle. 
-
-- Sur la page du gestionnaire de mon potager, à coter de la parcelle souhaité, je pourrai cliquer sur un bouton "assigner"
+7. __#P8__ En tant qu'utilisateur, je veux pouvoir assigner une plante à une parcelle. 
+>- Sur la page du gestionnaire de mon potager, à coter de la parcelle souhaité, je pourrai cliquer sur un bouton "assigner"
 - Le bouton me redirige vers une page dédiée à l'assignement d'un plant à cette parcelle
 - Sur cette page se trouvera un champ me demandant quel légume je souhaite assigner à cette parcelle
 - A coté du champ se trouve un menu déroulant reprennant tous les légumes cultivable en Belgique
 
 - A la fin de la page se trouve un bouton me permettant de valider mon assignation.
 
-8. En tant qu'utilisateur, je veux pouvoir modifier le contenu d'une parcelle. // regrouper la 7,8,9?
+8. __#P9__ En tant qu'utilisateur, je veux pouvoir modifier le contenu d'une parcelle.
 
-9. En tant qu'utilisateur, je veux pouvoir supprimer le contenu d'une parcelle. 
+9. __#P10__ En tant qu'utilisateur, je veux pouvoir supprimer le contenu d'une parcelle.
 
-10. En tant qu'utilisateur, je veux savoir où les plantes sont placées dans le potager.
+10. __#P11__ En tant qu'utilisateur, je veux savoir où les plantes sont placées dans le potager.
 
-11. En tant qu'utilisateur, je veux connaitre les besoins des plantes que j'ai plantées.
+11. __#P12__ En tant qu'utilisateur, je veux connaitre les besoins des plantes que j'ai plantées.
 
-12. En tant qu'utilisateur, je veux connaitre les caractéristiques des plantes que j'ai plantées.
+12. __#P13__ En tant qu'utilisateur, je veux connaitre les caractéristiques des plantes que j'ai plantées.
 
-13. En tant qu'utilisateur, je veux avoir un historique de mes anciennes plantations. 
+13. __#P14__ En tant qu'utilisateur, je veux avoir un historique de mes anciennes plantations.
 
-14. En tant qu'utilisateur, je veux avoir accès à la quantité d'eau déjà déversée.
-
-## Attribution des User Stories : 
-
-0. Emmanuel Foureau
-3. Allan Fontaine
-5. Kevin Vandenede
-6. Celia Hassaine
-7. Florent Theys
-10. Glenn Crompton 
+14. __#P15__ En tant qu'utilisateur, je veux avoir accès à la quantité d'eau déjà déversée.
