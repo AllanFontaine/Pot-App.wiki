@@ -6,7 +6,10 @@
 - La meilleure période pour planter et quelles plantes planter
 
 ## User Stories
-Ent tant qu'utilisateur, je veux avoir les mêmes droits que les visiteurs.
+* **Anciennes version des User Stories :**
+
+* **Version actuelle :**
+En tant qu'utilisateur, je veux avoir les mêmes droits que les visiteurs.
 
 0. En tant que visiteur, je veux pouvoir avoir des renseignements sur les plantes que je veux planter. Le site Web possédera une page spécialisée dans la collecte d'informations des plantes. Cette page possédera un moteur de recherche, un historique des recherches effectuées sous forme de liste cliquable et sur le milieu de la page se trouvera le résultat de la recherche. Chaque page descriptive d'une plante possédera toutes les informations nécessaires à l'entretien de celle-ci et d'autres informations complémentaires.
 
