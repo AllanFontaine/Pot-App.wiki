@@ -25,9 +25,6 @@
 |Visiteur|V|Personne qui n'a pas encore de compte|
 |Utilisateur|U|Personne qui possède un compte|
 
-#### Administrateur
-
-#### Visiteur
 <details>
 
 <summary>1. __#P1__ En tant que visiteur, je veux pouvoir avoir des renseignements sur les plantes que je veux planter.</summary>
@@ -35,94 +32,66 @@
 >Le site Web possédera une page spécialisée dans la collecte d'informations des plantes. Cette page possédera un moteur de recherche, un historique des recherches effectuées sous forme de liste cliquable et sur le milieu de la page se trouvera le résultat de la recherche. Chaque page descriptive d'une plante possédera toutes les informations nécessaires à l'entretien de celle-ci et d'autres informations complémentaires.
 </details>
 
-#### Utilisateur
-> L'utilisateur possède les mêmes droits que le visiteur.
+#### Epic: 
 
-1. __#P2__ En tant qu’utilisateur, je veux être capable d'arroser une parcelle.
+1. Accès à un wiki reprennant les infos de pleins de plantes
+2. Processus d'inscritpion
+3. Processus d'authentification
+4. Espace personnel
+5. Gestion du potager
+6. Conseil sur quoi planter
+7. Automatisation de l'arrosage
+8. Graphiques reprennant diverses infos (consommation d'eau etc)
+9. Accès à un historique de plantaison
 
-2. __#P3__ En tant qu'utilisateur, je veux être capable de gérer la hauteur d'arrosage.
+#### US:
 
-3. __#P4__ En tant qu'utilisateur, je veux que l'arrosage se fasse de manière automatique.  
+__V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin d'avoir des infos sur ce que le produit proposé prend en charge.
+__V__ 1.2 En tant que visiteur, je veux avoir accès à un wiki reprennant des infos sur les plantes afin de pouvoir me renseigner sur celles-ci.
+__A__ 1.3 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux infos dans le wiki afin d'en ajouter/enlever/modifier.
 
-4. __#P5__ En tant qu'utilisateur, je veux que l'arrosage se fasse en fonction des caractéristiques de chaque plante.
+__V__ 2.1 En tant que visiteur, je veux pouvoir m'inscrire au site afin de pouvoir utiliser le produit.
+__V__ 2.2 En tant que visiteur, je veux recevoir un mail de confirmation de mon inscription au site.
+__U__ 2.3 En tant qu'utilisateur nouvellement inscrit, je veux arriver sur la page de mon espace personnel.
 
-5. __#P6__ En tant qu'utilisateur, je veux avoir accès à un espace personnel pour la gestion de mon potager.
-> - En tant qu'utilisateur, lorsque j'arrive sur mon espace personnel de gestion je vois : 
-	1) Si je ne suis pas encore identifié sur le site : 
-		- La barre de navigation du haut reprenant un lien vers : "Accueil", "Votre potager", "Wiki", "About Us"
-		- Un bouton login en haut à droite pour s'identifier
-		- Un bouton Sign Up en haut à droite pour créer un compte utilisateur
-		- Un message au milieu de la page qui dit : "Pour avoir accès à votre potager, merci de vous connecter"
-		- Un gros bouton Login au milieu de la page
-		- Un gros bouton Sign Up au milieu de la page
-	2) Si je suis identifié sur le site mais que je ne possède pas encore de parcelles : 
-		- La barre de navigation du haut reprenant un lien vers : "Accueil", "Votre potager", "Wiki", "About Us"
-		- Du texte en haut à droite (remplaçant les boutons login et sign up) qui dit : "Vous êtes connecté(e) en tant que (nom_utilisateur)"
-		- Un bouton au milieu de la page qui me permet d'ajouter une parcelle à mon compte
-	3) Si je suis identifié sur le site et que je possède au moins une parcelle : 
-		- La barre de navigation du haut reprenant un lien vers : "Accueil", "Votre potager", "Wiki", "About Us"
-		- Du texte en haut à droite (remplaçant les boutons login et sign up) qui dit : "Vous êtes connecté(e) en tant que (nom_utilisateur)"
-		- Un tableau qui reprend le détail de ma/mes parcelle(s) comme suit : 
-			1) Numéro de la parcelle
-			2) Légume ou plante présent dans cette parcelle
-			3) Un bouton AFFICHER qui renvoie vers une page de monitoring de la parcelle
-			4) Un bouton ASSIGNER qui renvoie vers une page d'assignation de parcelles
-		- Un bouton en dessous du tableau qui me permet d'ajouter une parcelle à mon compte
+__U__ 3.1 En tant qu'utilisateur, je veux pouvoir m'identifier afin d'avoir accès à mon espace personnel.
+__U__ 3.2 En tant qu'utilisateur, je veux pouvoir réinitialiser mon mot de passe afin d'en créer un nouveau et d'accéder à mon espace personnel.
+__U__ 3.3 En tant qu'utilisateur, je veux être redirigé vers ma page d'espace personnel une fois connecté.
+__A__ 3.4 En tant qu'administrateur, je veux pouvoir limité le nombre de tentatives de connexion autorisé afin d'éviter les attaques par force brute.
 
-6. __#P7__ En tant qu'utilisateur, je veux être conseillé sur ce que je dois planté.
->- En tant qu'utilisateur, lorsque je commence le processus d'assignement d'une plante à une parcelle, je peux appuyer sur le bouton "conseillez-moi".
+__U__ 4.1 En tant qu'utilisateur, je veux avoir accès à un espace personnel afin de gérer mes infos.
+__U__ 4.2 En tant qu'utilisateur, je veux être capable de modifier mes informations personelles afin d'effectuer des changements si besoin.
 
-	- En tant qu'utilisateur, je peux appuyer sur le bouton "conseillez-moi" sur la page d'accueil du site.
+__U__ 5.1 En tant qu'utilisateur, je veux avoir la possibilté d'accèder à mon potager virtuel afin d'ajouter/enlever une parcelle.
+__U__ 5.2 En tant qu'utilisateur, je veux pouvoir assigner des plantes à ma/mes parcelle(s).
+__U__ 5.3 En tant qu'utilisateur, je veux pouvoir modifier mon assignation des plantes afin de pouvoir changer les plantes.
+__U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur les plantes que j'ai décidé de planter afin de savoir comment régler l'arrosage.
 
-		* un pop-up demande alors la parcelle sur laquelle je désire avoir un conseil.
-	
+__U__ 6.1 En tant qu'utilisateur, je veux pouvoir demander des conseils sur ce que je dois planter afin d'optimiser mon rendement.
+__U__ 6.2 En tant qu'utilisateur, je veux pouvoir annuler mon choix afin de pouvoir planter ce dont j'ai envie.
 
-	- J'ai alors une page qui présente, sous la forme d'un formulaire, les critères. Ceux qui manquent auront un input vide et ceux pour lesquels on a déjà l'information seront remplis au préalable.
-		
-		* saison: char(20)
+__U__ 7.1 En tant qu'utilisateur, je veux pouvoir gérer la hauteur de l'arrosage afin d'arroser la plante à bonne hauteur.
+__U__ 7.2 En tant qu'utilisateur, je veux que mon arrosage prennent en compte les caractéristiques de la plante afin de l'arroser de manière optimale.
+__U__ 7.3 En tant qu'utilisateur, je veux que mon arrosage prennent en compte les facteurs exterieurs afin d'utiliser la quantité d'eau adéquate.
+	7.3.1 Mise en place d'une sonde mesurant la teneur en eau du sol.
+		7.3.1.1 connecter la sonde à notre arduino
+		7.3.1.2 vérifier la connectivité
+		7.3.1.3 récupérer les données envoyées 
+		7.3.1.4 sauvegarder les données
+		7.3.1.5 traiter les données pour qu'elles influencent l'arrosage
+	7.3.2 Mise en place d'une sonde mesurant la température ambiante.
+		7.3.2.1 connecter la sonde à notre arduino
+		7.3.2.2 vérifier la connectivité
+		7.3.2.3 récupérer les données envoyées 
+		7.3.2.4 sauvegarder les données
+		7.3.2.5 traiter les données pour qu'elles influencent l'arrosage
+	7.3.3 Récupérer les précipitations pluviales.
+		7.3.3.1 récupérer les données d'un site météorologique
+		7.3.3.2 sauvegarder les données
+		7.3.3.3 traiter les données pour qu'elles influencent l'arrosage		
 
-		* plante précédentes: char(50)
+__U__ 8.1 En tant qu'utilisateur, je veux pouvoir avoir accès à des graphiques sur la consommation de ma parcelle afin d'en observer l'évolution.
+__A__ 8.2 En tant qu'administrateur, je veux pouvoir récupérer les données de chaques utilisateur afin de calculer la quantité d'eau économisée.
 
-		* emplacement jardin: char(10) //sud-nord-est-ouest
-
-	- J'appuie alors sur le bouton confirmer.
-		
-		* Si des critères restent vide, un pop-up va me prévenir que le plus de détails possible assurent un conseil plus adapté.
-
-			+ La question "Etes-vous sur de laisser certains critères vident?" sera alors posée.
-			
-			+ Si j'en suis certain de ce choix, j'appuie sur le bouton "oui".
-
-			+ Si je ne suis pas certain de ce choix, j'appuie sur le bouton "non" et je retourne alors sur le formulaire pour remplir les critères manquants.
-
-
-	- Un calcul est effectué en croisant plusieurs données de la base de données et mes critères pour proposer les meilleures et pires plantes.
-
-	- Une liste des 3 meilleures plantes et des 3 pires plantes à planter sont alors proposées. 
-
-		* Un petit message rappelle tout de même que le choix final nous revient et que ces propositions ne sont que des pistes.
-
-
-	- à tout moment, je peux appuyer sur le bouton "annuler" si je ne veux plus être conseillé. Je retourne alors sur la page d'accueil.
-
-7. __#P8__ En tant qu'utilisateur, je veux pouvoir assigner une plante à une parcelle. 
->- Sur la page du gestionnaire de mon potager, à coter de la parcelle souhaité, je pourrai cliquer sur un bouton "assigner"
-- Le bouton me redirige vers une page dédiée à l'assignement d'un plant à cette parcelle
-- Sur cette page se trouvera un champ me demandant quel légume je souhaite assigner à cette parcelle
-- A coté du champ se trouve un menu déroulant reprennant tous les légumes cultivable en Belgique
-
-- A la fin de la page se trouve un bouton me permettant de valider mon assignation.
-
-8. __#P9__ En tant qu'utilisateur, je veux pouvoir modifier le contenu d'une parcelle.
-
-9. __#P10__ En tant qu'utilisateur, je veux pouvoir supprimer le contenu d'une parcelle.
-
-10. __#P11__ En tant qu'utilisateur, je veux savoir où les plantes sont placées dans le potager.
-
-11. __#P12__ En tant qu'utilisateur, je veux connaitre les besoins des plantes que j'ai plantées.
-
-12. __#P13__ En tant qu'utilisateur, je veux connaitre les caractéristiques des plantes que j'ai plantées.
-
-13. __#P14__ En tant qu'utilisateur, je veux avoir un historique de mes anciennes plantations.
-
-14. __#P15__ En tant qu'utilisateur, je veux avoir accès à la quantité d'eau déjà déversée.
+__U__ 9.1 En tant qu'utilisateur, je veux pouvoir avoir accès à un historique de ce que j'ai planté.
+__A__ 9.2 En tant qu'administrateur, je veux pouvoir avoir des statistiques sur ce qui a le plus été planté et à quel période.
