@@ -77,7 +77,7 @@
 		* un pop-up demande alors la parcelle sur laquelle je désire avoir un conseil.
 	
 
-	- J'ai alors une page qui présente, sous la forme d'un formulaire, les critères. Ceux qui manquent auront un input vide et ceux pour lesquels on a déjà l'information seront remplis au préalable.
+	- J'ai alors une page qui présente, sous la forme d'un formulaire, les critères. Ceux qui manquent auront un input vide et ceux pour lesquels on a déjà l'information seront remplis au préalable. Libre à l'utilisateur de changer les informations et de compléter ce qu'il nous manque. 
 		
 		* saison: char(20)
 
@@ -98,12 +98,12 @@
 
 	- Un calcul est effectué en croisant plusieurs données de la base de données et mes critères pour proposer les meilleures et pires plantes.
 
-	- Une liste des 3 meilleures plantes et des 3 pires plantes à planter sont alors proposées. 
+	- Une liste des 3 meilleures plantes à planter sont alors proposées. 
 
 		* Un petit message rappelle tout de même que le choix final nous revient et que ces propositions ne sont que des pistes.
 
 
-	- à tout moment, je peux appuyer sur le bouton "annuler" si je ne veux plus être conseillé. Je retourne alors sur la page d'accueil.
+	- à tout moment, je peux appuyer sur le bouton "annuler" si je ne veux plus être conseillé. Je retourne alors sur la page d'accueil ou la page pour assigner une plante à une parcelle selon le point de commencement de l'utilisateur.
 
 7. __#P8__ En tant qu'utilisateur, je veux pouvoir assigner une plante à une parcelle. 
 >- Sur la page du gestionnaire de mon potager, à coter de la parcelle souhaité, je pourrai cliquer sur un bouton "assigner"
