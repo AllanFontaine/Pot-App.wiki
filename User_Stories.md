@@ -12,12 +12,12 @@
 
 |US N° (x.y)|Personne en charge du détails|
 | :--: | :--: |
-|[1.2](#us)|Emmanuel Fourreau|
-|[2.1](#us)|Allan Fontaine|
-|[6](#us)|Kevin Vandenede|
-|[6.1](#us)|Celia Hassaine|
-|[7.3](#us)|Florent Theys|
-|[8.1](#us)|Glenn Crompton|
+|[1.2](#v-12)|Emmanuel Fourreau|
+|[2.1](#v-21)|Allan Fontaine|
+|[4.1](#u-41)|Kevin Vandenede|
+|[6.1](#u-61)|Celia Hassaine|
+|[7.3](#u-73)|Florent Theys|
+|[8.1](#u-81)|Glenn Crompton|
 
 |Type d'utilisateur|Abréviation|Description|
 | :--: | :--: | :--: |
@@ -25,7 +25,7 @@
 |Visiteur|V|Personne qui n'a pas encore de compte|
 |Utilisateur|U|Personne qui possède un compte|
 
-#### Epic: 
+### Epic: 
 
 1. Accès à un wiki reprennant les infos de pleins de plantes
 2. Processus d'inscritpion
@@ -37,12 +37,13 @@
 8. Graphiques reprennant diverses infos (consommation d'eau etc)
 9. Accès à un historique de plantaison
 
-#### US:
+### US:
 
 __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin d'avoir des infos sur ce que le produit proposé prend en charge.<br>
 
+#### V 1.2 
 <details>
-<summary> <b>V 1.2 En tant que visiteur, je veux avoir accès à un wiki reprenant des infos sur les plantes afin de pouvoir me renseigner sur celles-ci.</b>
+<summary> <b>En tant que visiteur, je veux avoir accès à un wiki reprenant des infos sur les plantes afin de pouvoir me renseigner sur celles-ci.</b>
 </summary>
 <h5> Tâches </h5>
 <i>Le site Web possédera :</i><br>
@@ -63,9 +64,10 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 
 __A__ 1.3 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux infos dans le wiki afin d'en ajouter/enlever/modifier.<br>
 
+#### V 2.1
 <details>
 <summary>
-<b>V 2.1 En tant que visiteur, je veux pouvoir m'inscrire au site afin de pouvoir utiliser le produit.</b>
+<b>En tant que visiteur, je veux pouvoir m'inscrire au site afin de pouvoir utiliser le produit.</b>
 </summary>
 <h5> Tâches </h5>
 <i>La navbar de la page d'accueil possède un bouton "S'enregistrer".</i>
@@ -100,7 +102,8 @@ __U__ 3.3 En tant qu'utilisateur, je veux être redirigé vers ma page d'espace 
 
 __A__ 3.4 En tant qu'administrateur, je veux pouvoir limité le nombre de tentatives de connexion autorisé afin d'éviter les attaques par force brute.<br>
 
-__U__ 4.1 En tant qu'utilisateur, je veux avoir accès à un espace personnel afin de gérer mes infos.<br>
+#### U 4.1
+En tant qu'utilisateur, je veux avoir accès à un espace personnel afin de gérer mes infos.<br>
 
 __U__ 4.2 En tant qu'utilisateur, je veux être capable de modifier mes informations personnelles afin d'effectuer des changements si besoin.<br>
 
@@ -112,9 +115,10 @@ __U__ 5.3 En tant qu'utilisateur, je veux pouvoir modifier mon assignation des p
 
 __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur les plantes que j'ai décidé de planter afin de savoir comment régler l'arrosage.<br>
 
+#### U 6.1
 <details>
 <summary>
-<b>U 6.1 En tant qu'utilisateur, je veux pouvoir demander des conseils sur ce que je dois planter afin d'optimiser mon rendement.</b></summary>
+<b>En tant qu'utilisateur, je veux pouvoir demander des conseils sur ce que je dois planter afin d'optimiser mon rendement.</b></summary>
 <h5> Tâches </h5>
 <i>Création d'un bouton conseillez-moi.</i>
 <ul>
@@ -159,8 +163,10 @@ __U__ 7.1 En tant qu'utilisateur, je veux pouvoir gérer la hauteur de l'arrosag
 
 __U__ 7.2 En tant qu'utilisateur, je veux que mon arrosage prennent en compte les caractéristiques de la plante afin de l'arroser de manière optimale.<br>
 
+
+#### U 7.3
 <details>
-<summary> <b>U 7.3 En tant qu'utilisateur, je veux que mon arrosage prennent en compte les facteurs extérieurs afin d'utiliser la quantité d'eau adéquate.</b>
+<summary> <b>En tant qu'utilisateur, je veux que mon arrosage prennent en compte les facteurs extérieurs afin d'utiliser la quantité d'eau adéquate.</b>
 </summary>
 <h5> Tâches </h5>
 	<i> Mise en place d'une sonde mesurant la teneur en eau du sol.</i><br>
@@ -189,8 +195,10 @@ __U__ 7.2 En tant qu'utilisateur, je veux que mon arrosage prennent en compte le
 <h5> Mockup </h5>
 </details>	<br>
 
+
+#### U 8.1
 <details>
-<summary> <b>U 8.1 En tant qu'utilisateur, je veux pouvoir avoir accès à des graphiques sur la consommation de ma parcelle afin d'en observer l'évolution.</b>
+<summary> <b>En tant qu'utilisateur, je veux pouvoir avoir accès à des graphiques sur la consommation de ma parcelle afin d'en observer l'évolution.</b>
 </summary>
 <h5> Tâches </h5>
 <i>Je veux que deux types de graphiques soient disponible en fonction des données que je veux visualiser.</i>
