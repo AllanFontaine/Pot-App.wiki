@@ -8,16 +8,16 @@
 ## User Stories
 * [Anciennes versions des User Stories](https://github.com/AllanFontaine/Pot-App/tree/master/Docs/US_Versions)
 * **Version actuelle :**
-:warning: L'ordre des US est défini par __#Px__ où __x__ représente le numéro de priorité (croissant). Elles sont aussi triées par rapport au type d'utilisateur.
+:warning: L'ordre des US est défini par __#Px.y__ où __x.y__ représente le numéro de l'épic que l'us divise suivi du numéro de priorité (croissant) et __P__ la lettre du type d'utilisateur. Elles sont aussi triées par rapport au type d'utilisateur.
 
-|US N° (Px)|Personne en charge du détails|
+|US N° (x.y)|Personne en charge du détails|
 | :--: | :--: |
-|1|Emmanuel Fourreau|
-|4|Allan Fontaine|
-|6|Kevin Vandenede|
-|7|Celia Hassaine|
-|8|Florent Theys|
-|11|Glenn Crompton|
+|[1.2](#us)|Emmanuel Fourreau|
+|[2.1](#us)|Allan Fontaine|
+|[6](#us)|Kevin Vandenede|
+|[6.1](#us)|Celia Hassaine|
+|[7.3](#us)|Florent Theys|
+|[11](#us)|Glenn Crompton|
 
 |Type d'utilisateur|Abréviation|Description|
 | :--: | :--: | :--: |
@@ -42,23 +42,57 @@
 __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin d'avoir des infos sur ce que le produit proposé prend en charge.<br>
 
 <details>
-<summary> <b>V</b> 1.2 En tant que visiteur, je veux avoir accès à un wiki reprennant des infos sur les plantes afin de pouvoir me renseigner sur celles-ci.
+<summary> <b>V 1.2 En tant que visiteur, je veux avoir accès à un wiki reprennant des infos sur les plantes afin de pouvoir me renseigner sur celles-ci.</b>
 </summary>
 <h5> Tâches </h5>
-Le site Web possédera une page spécialisée dans la collecte d'informations des plantes. Cette page possédera un moteur de recherche, un historique des recherches effectuées sous forme de liste cliquable et sur le milieu de la page se trouvera le résultat de la recherche. Chaque page descriptive d'une plante possédera toutes les informations nécessaires à l'entretien de celle-ci et d'autres informations complémentaires.
+<i>Le site Web possédera :</i><br>
+<ul>
+	<li> Une page spécialisée dans la collecte d'informations sur les plantes.</li>
+</ul>
+<i>Cette page possèdera :</i><br>
+<ul>
+  <li> Un moteur de recherche performant, permettant de recherché la plante voulue.</li>
+  <li> Un historique des recherches effectuées sous forme de liste cliquable.</li>
+  <li> Le résultat de la recherche sera affiché sur le milieu de la page.</li>
+  <li> Les descriptions des plantes possèderont toutes les informations relatives à l'entretien de ces dernières ainsi que des informations complémentaire diverses.</li>
+</ul>
 <h5> Critères d'acceptations </h5>
+<h5> Mockup </h5>
 
 </details> <br>
 
 __A__ 1.3 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux infos dans le wiki afin d'en ajouter/enlever/modifier.<br>
 
-__V__ 2.1 En tant que visiteur, je veux pouvoir m'inscrire au site afin de pouvoir utiliser le produit.<br>
+<details>
+<summary>
+<b>V 2.1 En tant que visiteur, je veux pouvoir m'inscrire au site afin de pouvoir utiliser le produit.</b>
+</summary>
+<h5> Tâches </h5>
+<i>La navbar de la page d'accueil possède un bouton "S'enregistrer".</i>
+<ul>
+	<il> Cliquer sur le bouton amène à une page avec un formulaire à remplir.</il>
+</ul>
+<i>Le formulaire à remplir est un stepper avec plusieurs champs.</i>
+<ul>
+	<li> Le stepper empêche l'utilisateur de remplir le prochain champ tant que les précédents sont pas remplis.</li>
+	<li> Chaque étape possède un bouton précédent pour revenir à celle d'avant et un bouton suivant pour passer à l'étape d'après une fois les champs nécessaire remplis.</li>
+	<li> La première étape du stepper comprendra les informations d'ordre générale tel que le nom, le prénom et l'adresse.</li>
+	<li> Les champs nom et prénom seront obligatoire et le champ adresse sera facultatif.</li>
+	<li> La seconde étape du stepper comprendra les informations propre au compte, c'est-à-dire le nom d'utilisateur, l'email, le mot de passe et la confirmation de ce dernier.</li>
+	<li> Tout les champs ici sont obligatoire avec en prime l'email qui doit être sous format email et le mot de passe et la confirmation de celui-ci qui doivent correspondre.</li>
+	<li> La dernière étape du fomulaire possède un bouton reset en plus des boutons précédent et suivant. Ce bouton remet à zéro le formulaire.</li>
+	<li>Lorsqu'on appuie sur le bouton suivant lors de la dernière étape, cela envoi le formulaire.</li>
+</ul>
+<i>Une fois le formulaire envoyé, l'utilisateur est redirigé vers le dashboard de son compte personnel.</i>
+<h5> Critères d'acceptations </h5>
+<h5> Mockup </h5>
+</details> <br>
 
 __V__ 2.2 En tant que visiteur, je veux recevoir un mail de confirmation de mon inscription au site.<br>
 
 __U__ 2.3 En tant qu'utilisateur nouvellement inscrit, je veux arriver sur la page de mon espace personnel.<br>
 
-__U__ 3.1 En tant qu'utilisateur, je veux pouvoir m'identifier afin d'avoir accès à mon espace personnel.<br>
+__U__ 3.1 En tant qu'utilisateur, je veux pouvoir m'identifier afin d'avoir accès à mon espace personnel.</b>
 
 __U__ 3.2 En tant qu'utilisateur, je veux pouvoir réinitialiser mon mot de passe afin d'en créer un nouveau et d'accéder à mon espace personnel.<br>
 
@@ -80,46 +114,43 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
 
 <details>
 <summary>
-<b> U </b> 6.1 En tant qu'utilisateur, je veux pouvoir demander des conseils sur ce que je dois planter afin d'optimiser mon rendement. </summary>
+<b>U 6.1 En tant qu'utilisateur, je veux pouvoir demander des conseils sur ce que je dois planter afin d'optimiser mon rendement.</b></summary>
 <h5> Tâches </h5>
-- En tant qu'utilisateur, lorsque je commence le processus d'assignement d'une plante à une parcelle, je peux appuyer sur le bouton "conseillez-moi".
-
-- En tant qu'utilisateur, je peux appuyer sur le bouton "conseillez-moi" sur la page d'accueil du site.
-
-		* un pop-up demande alors la parcelle sur laquelle je désire avoir un conseil.
-	
-
-  - J'ai alors une page qui présente, sous la forme d'un formulaire, les critères. Ceux qui manquent auront un input vide et ceux pour lesquels on a déjà  l'information seront remplis au préalable. Libre à  l'utilisateur de changer les informations et de compléter ce qu'il nous manque. 
-		
-		* saison: char(20)
-
-		* plante précédentes: char(50)
-
-		* emplacement jardin: char(10) //sud-nord-est-ouest
-
-	
-
-	- J'appuie alors sur le bouton confirmer.
-		
-		* Si des critères restent vide, un pop-up va me prévenir que le plus de détails possible assurent un conseil plus adapté.
-
-			+ La question "Etes-vous sur de laisser certains critères vident?" sera alors posée.
-			
-			+ Si j'en suis certain de ce choix, j'appuie sur le bouton "oui".
-
-			+ Si je ne suis pas certain de ce choix, j'appuie sur le bouton "non" et je retourne alors sur le formulaire pour remplir les critères manquants.
-
-
-	- Un calcul est effectué en croisant plusieurs données de la base de données et mes critères pour proposer les meilleures et pires plantes.
-
-  - Une liste des 3 meilleures plantes à  planter sont alors proposées. 
-
-		* Un petit message rappelle tout de même que le choix final nous revient et que ces propositions ne sont que des pistes.
-
-
-  - à  tout moment, je peux appuyer sur le bouton "annuler" si je ne veux plus être conseillé. Je retourne alors sur la page d'accueil ou la page pour assigner une plante à une parcelle selon le point de commencement de l'utilisateur.
-
+<i>Création d'un bouton conseillez-moi.</i>
+<ul>
+	<li> Ce bouton est accessible dès que je commence le processus d'assignement d'une plante à une parcelle.</li>
+	<li> Le bouton conseillez-moi est disponible aussi en page d'accueil du site une fois connecté.</li>
+	<li> L'appui sur le bouton déclenche alors une pop-up qui demande sur quel parcelle je désire avoir un conseil.</li>
+</ul>
+<i> Création de la pop-up.</i>
+<ul>
+	<li> La pop-up présente alors sous la forme d'un formulaire les critères pouvant être pris en compte.</li>
+	<li> Les critères dont ne possèdont déjà les infos seront pré remplis et le reste seront vide de base.Le choix est donc laisser à l'utilisateur de remplir les champs qu'il veut pour la recherche du conseil.<br>
+		<code>
+			- saison: char(20) <br>
+			- plante précédentes: char(50) <br>
+			- emplacement jardin: char(10) //sud-nord-est-ouest
+		</code>
+	</li>
+</ul>
+<i> Les champs de la pop-up une fois remplis, peuvent être confirmer via un bouton de confirmation.</i>
+<ul>
+	<li> Si des critères restent vide, une seconde pop-up va me demander de confirmer ou annuler mon choix tout en expliquant que la recherche sera plus efficace avec plus de critères remplis.</li>
+	<li> Si j'appuie sur le bouton d'annulation, je retourne alors sur le formulaire afin de remplir les informations manquantes ou que j'aurais omis de remplir.</li>
+</ul>
+<i></i>
+<i> La pop-up possède un bouton annuler.</i>
+<ul>
+	<li> Lorsque j'appuie sur le bouton annuler, la pop-up disparais et je retourne sur la page sur laquelle j'étais avant de lancer le conseil.</li>
+</ul>
+<i> L'application effectue une recherche pour avoir la meilleure correspondance par rapport aux critères mis.</i>
+<ul>
+	<li> Un calcul est effectué croisant plusieurs données repris en base de donnée avec les critères donnés par l'utilisateur.</li>
+	<li> Une liste des 3 meilleures plantes à planter est alors affichée.</li>
+	<li> Un message s'affiche rappelant que ce ne sont que des propositions pour une utilisation optimale mais que l'utilisateur est libre de ce qu'il plante.</li>
+</ul>
 <h5> Critères d'acceptation </h5>
+<h5> Mockup </h5>
 </details> <br>
 
 __U__ 6.2 En tant qu'utilisateur, je veux pouvoir annuler mon choix afin de pouvoir planter ce dont j'ai envie.<br>
@@ -129,26 +160,33 @@ __U__ 7.1 En tant qu'utilisateur, je veux pouvoir gérer la hauteur de l'arrosag
 __U__ 7.2 En tant qu'utilisateur, je veux que mon arrosage prennent en compte les caractéristiques de la plante afin de l'arroser de manière optimale.<br>
 
 <details>
-<summary> <b>U</b> 7.3 En tant qu'utilisateur, je veux que mon arrosage prennent en compte les facteurs exterieurs afin d'utiliser la quantité d'eau adéquate.
+<summary> <b>U 7.3 En tant qu'utilisateur, je veux que mon arrosage prennent en compte les facteurs exterieurs afin d'utiliser la quantité d'eau adéquate.</b>
 </summary>
 <h5> Tâches </h5>
-	7.3.1 Mise en place d'une sonde mesurant la teneur en eau du sol.
-		7.3.1.1 connecter la sonde à notre arduino
-		7.3.1.2 vérifier la connectivité
-		7.3.1.3 récupérer les données envoyées 
-		7.3.1.4 sauvegarder les données
-		7.3.1.5 traiter les données pour qu'elles influencent l'arrosage
-	7.3.2 Mise en place d'une sonde mesurant la température ambiante.
-		7.3.2.1 connecter la sonde à notre arduino
-		7.3.2.2 vérifier la connectivité
-		7.3.2.3 récupérer les données envoyées 
-		7.3.2.4 sauvegarder les données
-		7.3.2.5 traiter les données pour qu'elles influencent l'arrosage
-	7.3.3 Récupérer les précipitations pluviales.
-		7.3.3.1 récupérer les données d'un site météorologique
-		7.3.3.2 sauvegarder les données
-		7.3.3.3 traiter les données pour qu'elles influencent l'arrosage	
+	<i> Mise en place d'une sonde mesurant la teneur en eau du sol.</i><br>
+	<ul>
+		<li> Connecter la sonde à l'arduino.</li>
+		<li> Vérifier la connectivité.</li>
+		<li> Récupérer les données envoyées par la sonde.</li>
+		<li> Sauvegarder ces données.</li>
+		<li> Traiter les données pour qu'elles influencent l'arrosage.</li>
+	</ul>
+	<i> Mise en place d'une sonde mesurant la température ambiante.</i><br>
+	<ul>
+		<li> Connecter la sonde à notre arduino.</li>
+		<li> Vérifier la connectivité.</li>
+		<li> Récupérer les données envoyées.</li>
+		<li> Sauvegarder ces données.</li>
+		<li> Traiter les données pour qu'elles influencent l'arrosage.</li>
+	</ul>
+	<i> Récupérer les informations de précipitations.</i><br>
+	<ul>
+		<li> Récupérer les données d'un site météorologique. (IRM ou autre)</li>
+		<li> Sauvegarder les données.</li>
+		<li> Traiter les données pour qu'elles influencent l'arrosage.</li>	
+	</ul>
 <h5> Critères d'acceptation </h5>
+<h5> Mockup </h5>
 </details>	<br>
 
 __U__ 8.1 En tant qu'utilisateur, je veux pouvoir avoir accès à des graphiques sur la consommation de ma parcelle afin d'en observer l'évolution.<br>
