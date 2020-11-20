@@ -85,7 +85,12 @@ __A__ 1.3 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux
 	<li> La dernière étape du fomulaire possède un bouton reset en plus des boutons précédent et suivant. Ce bouton remet à zéro le formulaire.</li>
 	<li>Lorsqu'on appuie sur le bouton suivant lors de la dernière étape, cela envoi le formulaire.</li>
 </ul>
-<i>Une fois le formulaire envoyé, l'utilisateur est redirigé vers le dashboard de son compte personnel.</i>
+<i>Une fois le formulaire envoyé, l'utilisateur est redirigé vers le dashboard de son compte personnel.</i><br>
+<i>Lorsque le formulaire est envoyé, les informations de ce dernier sont enregistrés en base de données.</i>
+<ul>
+	<li>Les données sont envoyées de manière chiffrées à la base de donnée.</li>
+	<li>Un nouvel utilisateur est créé en base de données avec les données remplis dans le formulaire.</li>
+</ul>
 <h5> Critères d'acceptations </h5>
 <h5> Mockup </h5>
 </details> <br>
@@ -243,7 +248,7 @@ Exemple: si le bouton "Mois" est cliqué un appel est fait et toutes les donnée
 <h5> Mockup </h5>
 <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US8.1_Mockup_1.png" alt="Mockup_1" />
 <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US8.1_Mockup_2.png" alt="Mockup_2" />
-</details>	<br>
+</details><br>
 
 __A__ 8.2 En tant qu'administrateur, je veux pouvoir récupérer les données de chaque utilisateur afin de calculer la quantité d'eau économisée.<br>
 
