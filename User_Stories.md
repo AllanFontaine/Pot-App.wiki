@@ -241,6 +241,8 @@ Exemple: si le bouton "Mois" est cliqué un appel est fait et toutes les donnée
 	- L'utilisateur peut visualiser ses données de maniere claire. <br>
 	- L'utilisateur peut décider de combien de temps en arrière il veut aller pour visualiser ses données.
 <h5> Mockup </h5>
+<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US8.1_Mockup_1.png" alt="Mockup_1" />
+<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US8.1_Mockup_2.png" alt="Mockup_2" />
 </details>	<br>
 
 __A__ 8.2 En tant qu'administrateur, je veux pouvoir récupérer les données de chaque utilisateur afin de calculer la quantité d'eau économisée.<br>
