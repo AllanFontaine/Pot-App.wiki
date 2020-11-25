@@ -1,11 +1,11 @@
 ## Table of content
-1. [Scrum team](#scrum-team)
-2. [Sprint](#sprint)
-  2.1 [Coaching 1](#coaching-1)
-  2.2 [Sprint 1](#sprint-1)
-  2.3 [Coaching 2](#coaching-2)
-  2.4 [Sprint 2](#sprint-2)
-  2.5 [Coaching 3](#coaching-3)
+1. [Scrum team](#scrum-team)<br>
+2. [Sprint](#sprint)<br>
+  2.1 [Coaching 1](#coaching-1)<br>
+  2.2 [Sprint 1](#sprint-1)<br>
+  2.3 [Coaching 2](#coaching-2)<br>
+  2.4 [Sprint 2](#sprint-2)<br>
+  2.5 [Coaching 3](#coaching-3)<br>
   2.6 [Sprint 3](#sprint-3)
 ## Scrum team
 | Rôles | Description | Attribution du rôle|
