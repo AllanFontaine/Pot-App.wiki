@@ -1,10 +1,10 @@
 ## Table of content
 1. [Workflow git](#workflow-git)<br>
-    1.1 [Workflow envisagés](#workflow-envisagés)
-    1.2 [Workflow choisi](#workflow-choisi)
-2. [Technologies](#technologies)
-   2.1 [Back-end](#back-end)
-    2.2 [Front-end](#front-end)
+    1.1 [Workflow envisagés](#workflow-envisagés)<br>
+    1.2 [Workflow choisi](#workflow-choisi)<br>
+2. [Technologies](#technologies)<br>
+    2.1 [Back-end](#back-end)<br>
+    2.2 [Front-end](#front-end)<br>
     2.3 [Electronique et équipements](#electronique-et-équipements)
 
 ## Workflow git
