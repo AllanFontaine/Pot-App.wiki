@@ -3,3 +3,17 @@
 Dans le cadre de notre cours "Gestion intégrée des technologies",
 il nous a été demandé de créer par groupe de 5 ou 6 un projet d'innovation qui intégrerait les techniques et technologies vues pendant nos années antérieures à l'EPHEC. Ce projet devant répondre à un besoin sociétale, nous nous sommes basé sur les différents objectifs de développement durable (ODD) du site des [Nations Unies](https://www.un.org/sustainabledevelopment/fr/objectifs-de-developpement-durable/). Nous avons ensuite brainstormé pour trouver des solutions aux problèmes génériques présentés par les ODD et avons conclu sur le développement de l'une de ces idées : **Le développement d'un produit de gestion automatisé d'un potager.** 
 Le projet est décrit dans [cette page](https://github.com/AllanFontaine/Pot-App/wiki/Projet) du wiki.
+
+---
+
+### Navigation
+Le wiki est divisé en plusieurs pages dont voici le contenu : 
+__0. Accueil :__ C'est la page sur laquelle vous vous trouvez actuellement, elle comprend la raison de la naissance de ce projet ainsi que l'explication de comment le wiki a été pensé.<br>
+__1. Description du projet :__ Cette page contient la brêve description de la phase de brainstorming qui a mené à choisir Pot-App comme projet ainsi que la description de ce dernier.<br>
+__2. Methodologie Scrum :__ Cette page contient les informations sur la répartition des tâches au sein de l'équipe au niveau de la méthodologie Scrum ainsi qu'un résumé de chaque sprint (contenant sprint review, sprint meetings, vélocité, ...).<br>
+__3. User Stories :__ Cette page contient le backlog de l'application, les epics ainsi que les User stories. Une User storie est détaillée par personne.<br>
+__4. Choix des technologies :__ Cette page contient une explication de tout les choix technologiques effectués, que ce soit d'un point de vue logiciel, hardware ou encore en terme d'équipement divers.<br>
+__5. Test :__ Cette page contient les méthodes de test implémentées ainsi que les rapport de test coverages de ces derniers.<br>
+__6. Collaboration:__ Cette page contient les deux interviews effectuées auprès de nos contacts ainsi que la façon dont a été géré le groupe avec les outils de collaboration utilisé. C'est ici que sont aussi les informations relatives au __Trello__ et au __Clockify__.<br>
+__7. Webographie:__ Cette page contient des liens vers les ressources utilisés pour la création et l'implémentation du projet.<br>
+__8. Conclusions:__ Cette page contient une conclusion générale ainsi que nos conclusions personnelles.

@@ -85,13 +85,13 @@ Nous avons choisi de travailler avec Arduino et donc nous travaillons dans l'env
 ![arduino-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Arduino-Logo.jpg)
 
 Le choix du contrôleur était peut-être l'un des plus complexe car nous ne nous y connaissons que très peu et choisir qu'elle allait être le meilleur choix pour notre projet ne fut pas une mince à faire! Nous avons rapidement décidé de regarder dans nos contacts pour voir si quelqu'un avec une expertise dans le sujet ne pouvait pas nous aider à faire ce choix. Nous avons donc pris contacte avec une connaissance qui travaille à l'institut Belge des services postaux et communications. Ce dernier nous a aiguiller vers l'arduino, solution qui dans le cadre de notre projet d'école allait nous faciliter l'implémentation ce dernier étant fabriqué pour être un outil facile d'utilisation pour des novices en la matière. Ce choix allait bien évidémment influencé le reste des choix d'équipements d'un point de vue éléctronique.
-Le choix de base d'un seul arduino à cependant beaucoup évolué suite à de nombreuses difficultés techniques rencontrés durant l'avancement du projet.[^1]
+Le choix de base d'un seul arduino à cependant beaucoup évolué suite à de nombreuses difficultés techniques rencontrés durant l'avancement du projet. [^1]
 
 
 #### Choix des outils : 
 Le choix des outils c'est fait en fonction de notre interview précédente avec notre contact de l'institut Belge des services postaux et communications ainsi que notre autre interview avec notre contact horticulteur. Nous avons donc pris en compte leurs conseils et nous sommes mis d'accord pour les outils suivants : 
 
-- Tube en métal troué par palier (type béquille) pour régler en hauteur notre arrosage.
+- Tube en métal troué par palier (type béquille) pour régler en hauteur notre arrosage. ![tube troué](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/tube-perfore.jpg)
 - Tuyaux flexbiles pour acheminer l'eau jusqu'au différentes parcelles.
 - ...
 
@@ -99,4 +99,4 @@ Le choix des outils c'est fait en fonction de notre interview précédente avec 
 
 #### Design retenu :
 
-[^1]:Les interviews en question se retrouvent dans la page collaboration[ici](https://github.com/AllanFontaine/Pot-App/wiki/Collaboration#interviews)
+[^1]:Les interviews en question se retrouvent dans la page collaboration [ici](https://github.com/AllanFontaine/Pot-App/wiki/Collaboration#interviews)
