@@ -36,9 +36,13 @@ La branche master ne contient donc que l'évolution du produit une fois les feat
 
 #### Choix du langage : Python
 
+![python-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/python-logo.png)
+
 La raison de ce choix tient dans le fait que nous connaissons déjà en partie Python via nos projets respectifs de développement web de l'année passée. Nous voulions travaillé avec un language connu et qui ne nous demanderait pas une période d'apprentissage supplémentaire vu le temps restreint que nous possèdons pour mettre en place le projet. Qui plus est Python est un language de plus en plus populaire au sein des entreprises ce qui représente une plus value pour notre apprentissage. Python a été classé par l'IEEE (Institute of Electrical and Electronics Engineers) comme le meilleur language de programmation en 2019 (score de 100) dans quasi tout les domaines et pour sa polyvalence entre autre. 
 
 #### Choix du framework : Django
+
+![django-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/django-logo.png)
 
 Le framework Django a été choisi pour à peu près les mêmes raisons que nous avons décidés de choisir python comme language : 
 - Nous l'avons déjà utilisé et donc n'avons plus ou presque plus à passer par la case apprentissage.
@@ -52,15 +56,21 @@ Le framework Django a été choisi pour à peu près les mêmes raisons que nous
 
 #### Choix de la base de donnée : MariaDB
 
+![mariadb-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/mariadb-logo.png)
+
 Nous avons choisi d'utiliser une base de donnée relationnel car nous n'avions pas l'utilité d'utiliser une autre forme de DB. Qui plus est nous étions bien plus à l'aise à l'idée d'utiliser une base de donnée relationnel vu que nous avons travaillés avec ces dernières auparavant. Notre choix c'est ensuite porté vers MariaDB car certains membres de notre groupe l'avait déjà utilisé dans le projet de développement web de l'année passée. Qui plus est, nous avons eu des problèmes lorsque nous voulions utilisé MongoDB, notre premier choix à la base. 
 
 ### Front-End
 
 #### Choix du Framework js: Angular 
 
+![angular-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/angular-logo.png)
+
 Le choix du framework pour le front-end est parti de la volonté d'apprendre un framework nouveau quitte à perdre du temps au début à apprendre ce nouveau framework. La logique est inverse à celle pour le choix du back-end. Notre volonté ici est de pouvoir apprendre un nouveau framework, ayant tous coder en React l'année passée. Qui plus est le choix c'est fait aussi parce que notre expérience avec React n'avait pas été toujours la plus agréable pour certains. La volonté de changement c'est donc vu imposée.
 
 #### Choix du Framework css: Bootstrap
+
+![bootstrap-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/bootstrap-logo.png)
 
 Pour le choix du framework css, nous nous sommes basés sur notre expérience passée avec bootstrap qui s'est révélé très bonne et très agréable. Nous voulions donc préservé ce framework pour nous faciliter la tâche mais aussi nous permettre de nous focaliser sur d'autres éléments.
 
@@ -70,7 +80,9 @@ Nous avons choisi de travailler avec Arduino et donc nous travaillons dans l'env
 
 ## Electronique et équipements
 
-#### Choix du contrôleur : 
+#### Choix du contrôleur : Arduino
+
+![arduino-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Arduino-Logo.jpg)
 
 Le choix du contrôleur était peut-être l'un des plus complexe car nous ne nous y connaissons que très peu et choisir qu'elle allait être le meilleur choix pour notre projet ne fut pas une mince à faire! Nous avons rapidement décidé de regarder dans nos contacts pour voir si quelqu'un avec une expertise dans le sujet ne pouvait pas nous aider à faire ce choix. Nous avons donc pris contacte avec une connaissance qui travaille à l'institut Belge des services postaux et communications. Ce dernier nous a aiguiller vers l'arduino, solution qui dans le cadre de notre projet d'école allait nous faciliter l'implémentation ce dernier étant fabriqué pour être un outil facile d'utilisation pour des novices en la matière. Ce choix allait bien évidémment influencé le reste des choix d'équipements d'un point de vue éléctronique.
 Le choix de base d'un seul arduino à cependant beaucoup évolué suite à de nombreuses difficultés techniques rencontrés durant l'avancement du projet.[^1]
