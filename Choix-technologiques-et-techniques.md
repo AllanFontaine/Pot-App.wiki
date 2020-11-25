@@ -36,7 +36,7 @@ La branche master ne contient donc que l'évolution du produit une fois les feat
 
 #### Choix du langage : Python
 
-![python-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/python-logo.png)
+![python-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/python-logo.png =50x50)
 
 La raison de ce choix tient dans le fait que nous connaissons déjà en partie Python via nos projets respectifs de développement web de l'année passée. Nous voulions travaillé avec un language connu et qui ne nous demanderait pas une période d'apprentissage supplémentaire vu le temps restreint que nous possèdons pour mettre en place le projet. Qui plus est Python est un language de plus en plus populaire au sein des entreprises ce qui représente une plus value pour notre apprentissage. Python a été classé par l'IEEE (Institute of Electrical and Electronics Engineers) comme le meilleur language de programmation en 2019 (score de 100) dans quasi tout les domaines et pour sa polyvalence entre autre. 
 
