@@ -43,13 +43,16 @@ La raison de ce choix tient dans le fait que nous connaissons déjà en partie P
 Le framework Django a été choisi pour à peu près les mêmes raisons que nous avons décidés de choisir python comme language : 
 - Nous l'avons déjà utilisé et donc n'avons plus ou presque plus à passer par la case apprentissage.
 - Django est utilisé dans pas mal d'entreprises réputées.
-- Ci-dessous un tableau représentant les pour et les contres repris du github d'un de nos groupe de l'année passée:
+- Ci-dessous un tableau représentant les pour et les contres :
 
-| PRO'S (+) | CON'S (-) |
+| Pour (+) | Contre (-) |
 | --------- | --------- |
-| <ul><li> Popular development tool. </li><li> It's easy to find documentation. </li><li> The community is active. </li><li> Well-known architecture (MVC) => It implies rigour. </li><li> Easy to learn syntax. </li><li> Portability (suit all kind of web application). </li><li> Used by famous companies such as : _Instagram,_*Spotify,* *The Washington Post,...* => It means that we're using a framework that was thrusted to work with by big companies, proof of a certain quality. </li><li> Seen in course => It's easy to have feedback from our teachers. </li> | <ul><li> Far from being the fastest (queries/seconde). </li><li> Not really suited for small projects and quick applications. </li><li> Can be an overkill, since it's a big framework and we might not have the utility of all the tools implemented.</li><li> Django is updating slowly, we might not have the latest tech always available.</li></ul>|
+| <ul><li> Outil de développement populaire. </li><li> Il est facile de trouver de la documenatation dessus. </li><li> La communauté est active. </li><li> Architecture bien connue et réputée (MVC) => Cela implique de la rigueur. </li><li> Syntaxe facile à apprendre. </li><li> Portabilité (Convient pour tout types d'application web). </li><li> Utilisé journalièrement par des compagnies réputées : _Instagram,_*Spotify,* *The Washington Post,...* => Cela veut dire que nous utilisons un framework dans lequel plusieurs grandes compagnies ont fait confiance, preuve d'une qualité indéniable. </li><li> Vu en cours => Il est plus simple de demander des feedbacks à nos professeurs. </li> | <ul><li> Loin d'être le plus rapide (en terme de requêtes/seconde). </li><li> Pas vraiment fait pour les petits projets et les petites applications. </li><li> Peut être un overkill, vu que c'est un gros framework et que nous n'allons potentiellement pas utiliser tous les outils mis à disposition.</li><li> Django est mis à jour lentement, nous pouvons nous retrouver à ne pas utiliser les dernières technologies disponibles.
+</li></ul>|
 
 #### Choix de la base de donnée : MariaDB
+
+Nous avons choisi d'utiliser une base de donnée relationnel car nous n'avions pas l'utilité d'utiliser une autre forme de DB. Qui plus est nous étions bien plus à l'aise à l'idée d'utiliser une base de donnée relationnel vu que nous avons travaillés avec ces dernières auparavant. Notre choix c'est ensuite porté vers MariaDB car certains membres de notre groupe l'avait déjà utilisé dans le projet de développement web de l'année passée. Qui plus est, nous avons eu des problèmes lorsque nous voulions utilisé MongoDB, notre premier choix à la base. 
 
 ### Front-End
 
@@ -63,15 +66,25 @@ Pour le choix du framework css, nous nous sommes basés sur notre expérience pa
 
 ### Codage du contrôleur
 
-Nous avons choisi de travailler avec Arduino et donc nous travaillons dans l'environnement proposé par Arduino (language proche du C et du C++). Pour faciliter le codage à distance nous utilisons aussi des simulateurs en ligne.
+Nous avons choisi de travailler avec Arduino et donc nous travaillons dans l'environnement proposé par Arduino (language proche du C et du C++). Pour faciliter le codage à distance nous utilisons aussi des simulateurs en ligne pour écrire notre code avant de l'implémenter et le tester dans un vrai arduino.
 
 ## Electronique et équipements
 
 #### Choix du contrôleur : 
 
+Le choix du contrôleur était peut-être l'un des plus complexe car nous ne nous y connaissons que très peu et choisir qu'elle allait être le meilleur choix pour notre projet ne fut pas une mince à faire! Nous avons rapidement décidé de regarder dans nos contacts pour voir si quelqu'un avec une expertise dans le sujet ne pouvait pas nous aider à faire ce choix. Nous avons donc pris contacte avec une connaissance qui travaille à l'institut Belge des services postaux et communications. Ce dernier nous a aiguiller vers l'arduino, solution qui dans le cadre de notre projet d'école allait nous faciliter l'implémentation ce dernier étant fabriqué pour être un outil facile d'utilisation pour des novices en la matière. Ce choix allait bien évidémment influencé le reste des choix d'équipements d'un point de vue éléctronique.
+Le choix de base d'un seul arduino à cependant beaucoup évolué suite à de nombreuses difficultés techniques rencontrés durant l'avancement du projet.[^1]
+
+
 #### Choix des outils : 
+Le choix des outils c'est fait en fonction de notre interview précédente avec notre contact de l'institut Belge des services postaux et communications ainsi que notre autre interview avec notre contact horticulteur. Nous avons donc pris en compte leurs conseils et nous sommes mis d'accord pour les outils suivants : 
+
+- Tube en métal troué par palier (type béquille) pour régler en hauteur notre arrosage.
+- Tuyaux flexbiles pour acheminer l'eau jusqu'au différentes parcelles.
+- ...
 
 #### Coût d'achat :
 
 #### Design retenu :
 
+[^1]:Les interviews en question se retrouvent dans la page collaboration[ici](https://github.com/AllanFontaine/Pot-App/wiki/Collaboration#interviews)
