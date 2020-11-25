@@ -38,8 +38,10 @@
 
 ### Sprint 1 : 
 **01/10/2020**
-#### Tâches à accomplir :
-#### Difficultés rencontrées :
+#### Sprint review
+__Tâches à accomplir :__
+__Difficultés rencontrées :__
+#### Sprint planning meeting
 
 ### Coaching 2 : 
 **08/10/2020**
@@ -60,3 +62,28 @@
 **29/10/2020**
 #### Tâches à accomplir :
 #### Difficultés rencontrées :
+
+### Sprint 4 : 
+#### Sprint review
+|Date 19/11/2020|Ressenti général|Difficultés rencontrées|Tâches à accomplir ([x]=fait [/]=en cours []=pas fait)|Point d'attention pour le prochain sprint|
+|--|--|--|--|--|
+|__Celia Hassaine__| Le sprint c'est plutôt bien passé, je suis contente du travail accompli ce sprint-ci.| <ul> <li>Ordinateur a laché et pas de solution rapide pour le réparé, a donc du attendre la fin des réparations en attendant.</li><li>Mauvaise répartition du temps de travail : surcharge (6 à 8h/jour) les premiers jours de la semaine et donc perte de motivation totale pour les derniers jours de la semaine.</li></ul>|<ul><li>[X] Templates</li><li>[X] Refonte de l'api</li><li>[X] Différents appel API</li><li>[X] Ajout de l'historique</li><li>[/] Page de détails</li><li>[/] Refonte des routes</li><li>[/] Token utilisateur</li><li>[] Pop up conseillez-moi</li></ul>|<ul><li>Mieux répartir les heures de travail durant la semaine.</li><li>Objectif : finir toute la partie web qui n'a pas de dépendance à l'arduino.</li></ul> |
+|__Florent Theys__|Le sprint c'est plutôt mal passé de manière globale cependant, nous avons pu redéfinir ce qui était attendu pour la partie électronique et cette dernière est donc moins floue.|<ul><li>Perte drastique de motivation du au confinement et à l'inertie que ce dernier confère.</li><li>Blocage du à l'attente de pièces car mauvaise planification des besoins électronique en amont.</li></ul> |
+<ul><li>[X] Soudure du shield sur l'arduino.</li><li>[X] Mise en place de la vanne et gestion de l'ouverture/fermeture.</li><li>[X] Lecture des sondes fonctionnelles.</li><li>[X] Lecture et écriture de la carte SD.</li><li>[X] Mise en place de la clock interne.</li><li>[]Mise en place du code maître</li></ul>|<ul><li>Se remotiver pour le travail => pour ce faire, le groupe va se réunir plus souvent pour l'avancée du projet.</li><li>Redéfinir les US de la partie électronique.</li><li>Absolument finir le code de l'arduino et faire des tests de liaison.</li></ul>|
+|__Allan Fontaine__|Le sprint c'est plutôt bien passé dans l'ensemble. J'ai en effet récupérer ma motivation que j'avais jusqu'alors perdu. J'ai enfin commencé à me mettre au codage de l'application web et ai pu avancer sur l'implémentation du wiki. J'ai en plus commencer à mieux comprendre mon rôle de scrum master.|<ul><li>Je n'ai pas pu travailler durant la semaine de Toussaint car j'ai travaillé à mon job étudiant 6 jours sur les 7 de la semaine de Toussaint.</li><li>J'ai aussi rencontré des difficultés pour me lancer dans la programmation web, l'application étant déjà bien entamé par le reste de l'équipe.</li></ul>|<ul><li>[X]Refonte des US</li><li>[X] Mise en page pour certaines parties du wiki github.</li><li>[X] Tutoriel Angular</li><li>[/] Composant register pour l'application web.</li><li>[/] Us story perso (il ne manque plus que mockup, critère d'acceptation et routes).</li><li>[] Implémentation de postman</li><li>[] Tests pour l'appli web.</li><li> Une partie de la mise en page d'US.</li></ul>|<ul><li> Finir la connectivité du register</li><li> Finir le wiki github.</li><li> Faire les tests.</li><li> Faire postman.</li></ul>|
+|__Glenn Crompton__| Le sprint c'est bien passé en général. J'ai eu un énorme boost de motivation ce qui m'a permis de faire pas mal avancer le site web. Une refonte générale de celui-ci a été faite pour le rendre plus agréable à l'utilisation et plus fonctionnel.|<ul><li> Avancement plus lent sur le côté arduino et électronique comme expliqué par Florent mais pour d'autres raisons. Avec le covid 19, il est difficile de se voir ou bien de travailler ensemble sur quelque chose d'aussi concret que l'arduino et toutes les sondes qui y sont liées. Vu que nous avons décidé de laisser la partie électronique au domicile de Florent, cela nous empêche d'être efficace. </li></ul>|<ul><li>[X] Espace personnel pour pouvoir voir ses parcelles.</li><li>[X] Possibilité d'ajouter/enlever une parcelle.</li><li>[X] Possibilité de trier l'historique.</li><li>[X] Refonte de l'API.</li><li>[X]Possibilité de query set varié.</li><li>[/] La page du magasin pour l'achat de notre produit ainsi que les produits complémentaires.</li><li>[/]Développement de mon US => graphiques.</li><li>[/]Avance dans l'arduino.</li><li>[] La programmation de l'arrosage automatique.</li></ul>|<ul><li>Mieux répartir mes heures de travail pour ne pas faire des jours de 9h de travail.</li><li>Travailler plus sur mon US et pas sur des détails du site (me focus plus sur mes tâches).</li><li>Finir le site web (Tout dépend de l'avancement de l'équipe).</li></ul> |
+|__Emmanuel Foureau__|||||
+|__Kevin Vandenede__|||||
+#### Sprint planning meeting
+
+### Sprint 5 : 
+#### Sprint review
+|Date 03/12/2020|Ressenti général|Difficultés rencontrées|Tâches à accomplir|Point d'attention sur le prochain sprint|
+|--|--|--|--|--|
+|__Celia Hassaine__|||||
+|__Florent Theys__|||||
+|__Glenn Crompton__|||||
+|__Allan Fontaine__|||||
+|__Emmanuel Foureau__|||||
+|__Kevin Vandenede__|||||
+#### Sprint planning meeting

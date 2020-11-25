@@ -7,7 +7,7 @@ Le projet est décrit dans [cette page](https://github.com/AllanFontaine/Pot-App
 ---
 
 ### Navigation
-Le wiki est divisé en plusieurs pages dont voici le contenu : 
+Le wiki est divisé en plusieurs pages dont voici le contenu :<br>
 __0. Accueil :__ C'est la page sur laquelle vous vous trouvez actuellement, elle comprend la raison de la naissance de ce projet ainsi que l'explication de comment le wiki a été pensé.<br>
 __1. Description du projet :__ Cette page contient la brêve description de la phase de brainstorming qui a mené à choisir Pot-App comme projet ainsi que la description de ce dernier.<br>
 __2. Methodologie Scrum :__ Cette page contient les informations sur la répartition des tâches au sein de l'équipe au niveau de la méthodologie Scrum ainsi qu'un résumé de chaque sprint (contenant sprint review, sprint meetings, vélocité, ...).<br>
