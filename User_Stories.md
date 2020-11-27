@@ -45,10 +45,13 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 <details>
 <summary> <b>En tant que visiteur, je veux avoir accès à un wiki reprenant des infos sur les plantes afin de pouvoir me renseigner sur celles-ci.</b>
 </summary>
+<h5>Prérequis :</h5>Informations sur les plantes encodées en base de données.
 <h5> Tâches </h5>
 <i>Le site Web possédera :</i><br>
 <ul>
 	<li> Une page spécialisée dans la collecte d'informations sur les plantes.</li>
+	<li> Cette page se trouvera dans dans l'espace personnel
+	utilisateur mais sera aussi accesible par un visiteur non connecté.</li>
 </ul>
 <i>Cette page possèdera :</i><br>
 <ul>
@@ -57,6 +60,7 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
   <li> Le résultat de la recherche sera affiché sur le milieu de la page.</li>
   <li> Les descriptions des plantes possèderont toutes les informations relatives à l'entretien de ces dernières ainsi que des informations complémentaire diverses.</li>
 </ul>
+<h5> Les routes de demandes API </h5>
 <h5> Critères d'acceptations </h5>
 <h5> Mockup </h5>
 
@@ -69,6 +73,7 @@ __A__ 1.3 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux
 <summary>
 <b>En tant que visiteur, je veux pouvoir m'inscrire au site afin de pouvoir utiliser le produit.</b>
 </summary>
+<h5>Prérequis:</h5>La base de données devra posséder une table d'utilisateur pour pouvoir enregistrer les données.
 <h5> Tâches </h5>
 <i>La navbar de la page d'accueil possède un bouton "S'enregistrer".</i>
 <ul>
@@ -91,6 +96,7 @@ __A__ 1.3 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux
 	<li>Les données sont envoyées de manière chiffrées à la base de donnée.</li>
 	<li>Un nouvel utilisateur est créé en base de données avec les données remplis dans le formulaire.</li>
 </ul>
+<h5> Les routes de demandes API </h5>
 <h5> Critères d'acceptations </h5>
 <h5> Mockup </h5>
 </details> <br>
@@ -124,6 +130,7 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
 <details>
 <summary>
 <b>En tant qu'utilisateur, je veux pouvoir demander des conseils sur ce que je dois planter afin d'optimiser mon rendement.</b></summary>
+<h5>Prérequis:</h5>La base de données doit posséder les infos nécessaires : saison, rotation, consommation des sols de la plante, ...
 <h5> Tâches </h5>
 <i>Création d'un bouton conseillez-moi.</i>
 <ul>
@@ -158,6 +165,7 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
 	<li> Une liste des 3 meilleures plantes à planter est alors affichée.</li>
 	<li> Un message s'affiche rappelant que ce ne sont que des propositions pour une utilisation optimale mais que l'utilisateur est libre de ce qu'il plante.</li>
 </ul>
+<h5> Les routes de demandes API </h5>
 <h5> Critères d'acceptation </h5>
 <h5> Mockup </h5>
 </details> <br>
@@ -173,6 +181,7 @@ __U__ 7.2 En tant qu'utilisateur, je veux que mon arrosage prennent en compte le
 <details>
 <summary> <b>En tant qu'utilisateur, je veux que mon arrosage prennent en compte les facteurs extérieurs afin d'utiliser la quantité d'eau adéquate.</b>
 </summary>
+<h5>Prérequis:</h5>
 <h5> Tâches </h5>
 	<i> Mise en place d'une sonde mesurant la teneur en eau du sol.</i><br>
 	<ul>
@@ -205,6 +214,7 @@ __U__ 7.2 En tant qu'utilisateur, je veux que mon arrosage prennent en compte le
 <details>
 <summary> <b>En tant qu'utilisateur, je veux pouvoir avoir accès à des graphiques sur la consommation de ma parcelle afin d'en observer l'évolution.</b>
 </summary>
+<h5>Prérequis:</h5>Les sondes doivent récupérer les données de la quantité d'eau déjà écoulée.
 <h5> Tâches </h5>
 <i>Je veux que deux types de graphiques soient disponible en fonction des données que je veux visualiser.</i>
 <ul>
