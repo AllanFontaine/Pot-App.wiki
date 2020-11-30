@@ -130,42 +130,35 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
 <details>
 <summary>
 <b>En tant qu'utilisateur, je veux pouvoir demander des conseils sur ce que je dois planter afin d'optimiser mon rendement.</b></summary>
-<h5>Prérequis:</h5>La base de données doit posséder les infos nécessaires : saison, rotation, consommation des sols de la plante, ...
+<h5>Prérequis:</h5>La base de données doit posséder les infos nécessaires : la consommation des plantes, les anciennes plantes plantées dans une certaine parcelle par un certain utilisateur avec sa date de plantation et les dates correspondant au début et à la fin de semis par plante.
 <h5> Tâches </h5>
 <i>Création d'un bouton conseillez-moi.</i>
 <ul>
-	<li> Ce bouton est accessible dès que je commence le processus d'assignement d'une plante à une parcelle.</li>
-	<li> Le bouton conseillez-moi est disponible aussi en page d'accueil du site une fois connecté.</li>
-	<li> L'appui sur le bouton déclenche alors une pop-up qui demande sur quel parcelle je désire avoir un conseil.</li>
+	<li> Ce bouton est n'est accessible que lorsque l'utilisateur commence le processus d'ajout d'une parcelle. Il se trouve en-dessous de l'input de la plante.</li>
+	<li> Ce bouton est n'est accessible que lorsque la date de plantation est insérée. Ceci est visible car lorsque l'utilisateur appuie sur le bouton sans avoir ajouter de date, le bouton alors se voit attribuer l'animation "shake" et un tooltip va communiquer le critère nécessaire pour débloquer le bouton.</li>
+	<li> Lorsque l'utilisateur entre la date de plantation, il est alors possible d'appuyer sur le bouton. lorsque cette date est insérée, la liste des plantes conseillées est déterminée. Les étapes sont: 
+                  <li>tout d'abord, une première requête api (url api numéro 1) renvoie la liste des plantes qui ont été récoltées dans cette même parcelle par l'utilisateur avant la date de plantation donnée dans l'input. Ce résultat étant trié sur la date de plantation, il nous suffit de prendre la première plante de l'array. </li>
+                  <li>Ensuite, il faut mettre à '' la variable qui représente le nom de la dernière plante plantée dans la parcelle avant la date de plantation (on l'appellera B ici) et la variable qui sera utilisé pour la prochaine requête (on l'appellera A ici).</li>
+                  <li>Il faut, par après, déterminer quel composant est le plus utilisé ainsi que reprendre le mois, assigner le nom de la plante à B et le jour de la date de plantation. La variable A devra être enregistrée sous la forme "hTaT100": "h" précise si nous désirons des plantes consommant <b>plus</b> du composant ("l" signifie le contraire), "a" représente que le composant pris en compte est l'azote ("ph" pour phosphore et "po" pour potassium), 100 représente la valeur de comparaison et le tout séparé par des T en majuscule. Il est important de laisser à cette variable la valeur '' si, par hasard, aucune plante n'a été plantée donc si le premier item du résultat est undefined.</li>
+                  <li> Enfin, la deuxième requête (url api numéro 2 ou 3 si donnee est une string vide) renvoie une liste de plantes que répondent aux critères. Il faut ensuite mélanger l'ordre de la liste pour éviter de conseiller toujours les mêmes plantes
+        </li>
+	<li> L'appui sur le bouton va dévoiler une partie du pop-up de l'ajout de parcelle. Celle-ci va donc être deux fois plus grande et elle va dévoiler à sa droite les conseils.</li>
 </ul>
 <i> Création de la pop-up.</i>
 <ul>
-	<li> La pop-up présente alors sous la forme d'un formulaire les critères pouvant être pris en compte.</li>
-	<li> Les critères dont ne possèdont déjà les infos seront pré remplis et le reste seront vide de base.Le choix est donc laisser à l'utilisateur de remplir les champs qu'il veut pour la recherche du conseil.<br>
-		<code>
-			- saison: char(20) <br>
-			- plante précédentes: char(50) <br>
-			- emplacement jardin: char(10) //sud-nord-est-ouest
-		</code>
-	</li>
-</ul>
-<i> Les champs de la pop-up une fois remplis, peuvent être confirmer via un bouton de confirmation.</i>
-<ul>
-	<li> Si des critères restent vide, une seconde pop-up va me demander de confirmer ou annuler mon choix tout en expliquant que la recherche sera plus efficace avec plus de critères remplis.</li>
-	<li> Si j'appuie sur le bouton d'annulation, je retourne alors sur le formulaire afin de remplir les informations manquantes ou que j'aurais omis de remplir.</li>
-</ul>
-<i></i>
+	<li> La pop-up présente alors sous la forme de bouton radio, les trois premières plantes de l'array -mélangée au préalable.</li>
+	<li> un petit texte dynamique présente quels critères ont été pris en compte:
+                  <li> la saison dans tout les cas</li>
+                  <li>le composant pris en compte et le nom de la plante si il y en avait une.</li>
+        </li>
 <i> La pop-up possède un bouton annuler.</i>
-<ul>
-	<li> Lorsque j'appuie sur le bouton annuler, la pop-up disparais et je retourne sur la page sur laquelle j'étais avant de lancer le conseil.</li>
-</ul>
-<i> L'application effectue une recherche pour avoir la meilleure correspondance par rapport aux critères mis.</i>
-<ul>
-	<li> Un calcul est effectué croisant plusieurs données repris en base de donnée avec les critères donnés par l'utilisateur.</li>
-	<li> Une liste des 3 meilleures plantes à planter est alors affichée.</li>
-	<li> Un message s'affiche rappelant que ce ne sont que des propositions pour une utilisation optimale mais que l'utilisateur est libre de ce qu'il plante.</li>
-</ul>
+	
 <h5> Les routes de demandes API </h5>
+<ol>
+        <li><i>'127.0.0.1:8000/api/parcelle-plantes/?numparcel='+parcel+'&userid='+this.get_user_id()+'&date='+date</i></li>
+        <li><i>'127.0.0.1:8000/api/plante/?month='+month+'&day='+day+'&comp='+donnee</i></li>
+        <li><i>'127.0.0.1:8000/api/plante/?month='+month+'&day='+day+'</i></li>
+</ol>
 <h5> Critères d'acceptation </h5>
 <h5> Mockup </h5>
 </details> <br>
