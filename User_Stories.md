@@ -130,29 +130,29 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
 <details>
 <summary>
 <b>En tant qu'utilisateur, je veux pouvoir demander des conseils sur ce que je dois planter afin d'optimiser mon rendement.</b></summary>
-<h5>Prérequis:</h5>La base de données doit posséder les infos nécessaires : la consommation des plantes, les anciennes plantes plantées dans une certaine parcelle par un certain utilisateur avec sa date de plantation et les dates correspondant au début et à la fin de semis par plante.
+<h5>Prérequis:</h5>La base de données doit posséder les infos nécessaires : la consommation des plantes, les anciennes plantes plantées dans une certaine parcelle par un certain utilisateur avec sa date de plantation et les dates correspondant au début et à la fin de récolte des plantes.
 <h5> Tâches </h5>
 <i>Création d'un bouton conseillez-moi.</i>
 <ul>
-	<li> Ce bouton est n'est accessible que lorsque l'utilisateur commence le processus d'ajout d'une parcelle. Il se trouve en-dessous de l'input de la plante.</li>
-	<li> Ce bouton est n'est accessible que lorsque la date de plantation est insérée. Ceci est visible car lorsque l'utilisateur appuie sur le bouton sans avoir ajouter de date, le bouton alors se voit attribuer l'animation "shake" et un tooltip va communiquer le critère nécessaire pour débloquer le bouton.</li>
+	<li> Ce bouton n'est accessible que lorsque l'utilisateur commence le processus d'ajout d'une parcelle. Il se trouve en-dessous de l'input de la plante.</li>
+	<li> Ce bouton n'est accessible que lorsque la date de plantation est insérée. Ceci est visible car lorsque l'utilisateur appuie sur le bouton sans avoir ajouter de date, le bouton alors se voit attribuer l'animation "shake" et un tooltip communique le critère nécessaire pour débloquer le bouton.</li>
 	<li> Lorsque l'utilisateur entre la date de plantation, il est alors possible d'appuyer sur le bouton. lorsque cette date est insérée, la liste des plantes conseillées est déterminée. Les étapes sont: 
                   <ol>
                   <li>tout d'abord, une première requête api (url api numéro 1) renvoie la liste des plantes qui ont été récoltées dans cette même parcelle par l'utilisateur avant la date de plantation donnée dans l'input. Ce résultat étant trié sur la date de plantation, il nous suffit de prendre la première plante de l'array. </li>
                   <li>Ensuite, il faut mettre à '' la variable qui représente le nom de la dernière plante plantée dans la parcelle avant la date de plantation (on l'appellera B ici) et la variable qui sera utilisé pour la prochaine requête (on l'appellera A ici).</li>
-                  <li>Il faut, par après, déterminer quel composant est le plus utilisé ainsi que reprendre le mois, assigner le nom de la plante à B et le jour de la date de plantation. La variable A devra être enregistrée sous la forme "hTaT100": "h" précise si nous désirons des plantes consommant <b>plus</b> du composant ("l" signifie le contraire), "a" représente que le composant pris en compte est l'azote ("ph" pour phosphore et "po" pour potassium), 100 représente la valeur de comparaison et le tout séparé par des T en majuscule. Il est important de laisser à cette variable la valeur '' si, par hasard, aucune plante n'a été plantée donc si le premier item du résultat est undefined.</li>
-                  <li> Enfin, la deuxième requête (url api numéro 2 ou 3 si donnee est une string vide) renvoie une liste de plantes que répondent aux critères. Il faut ensuite mélanger l'ordre de la liste pour éviter de conseiller toujours les mêmes plantes</li></ol>
+                  <li>Il faut, par après, déterminer quel composant est le plus ou le moins utilisé ainsi que reprendre le mois, assigner le nom de la plante à B et le jour de la date de plantation. La variable A devra être enregistrée sous la forme "hTaT100": "h" précise si nous désirons des plantes consommant <b>plus</b> du composant ("l" signifie le contraire, on choisi l lorsque tout les composant de la plante ne dépasse pas un seuil prédéfini et que par, on veut conseiller une plante qui consomme plus du composant le moins consommé par la plante), "a" représente que le composant pris en compte est l'azote ("ph" pour phosphore et "po" pour potassium), 100 représente la valeur de comparaison et le tout séparé par des T en majuscule. Il est important de laisser à cette variable la valeur '' si, par hasard, aucune plante n'a été plantée donc si le premier item du résultat est undefined. </li>
+                  <li> Enfin, la deuxième requête (url api numéro 2 ou 3 si donnee est une string vide) renvoie une liste de plantes que répondent aux critères. Il faut ensuite éventuellement enlever le nom de la plante précédemment plantée dans cette parcelle mélanger l'ordre de la liste pour éviter de conseiller toujours les mêmes plantes</li></ol>
         </li>
-	<li> L'appui sur le bouton va dévoiler une partie du pop-up de l'ajout de parcelle. Celle-ci va donc être deux fois plus grande et elle va dévoiler à sa droite les conseils.</li>
+	<li> L'appui sur le bouton va dévoiler une extension de l'ajout de parcelle. Celle-ci va donc être deux fois plus grande et elle va dévoiler à sa droite les conseils.</li>
 </ul>
-<i> Création de la pop-up.</i>
+<i> Création de l'extension.</i>
 <ul>
-	<li> La pop-up présente alors sous la forme de bouton radio, les trois premières plantes de l'array -mélangée au préalable.</li>
+	<li> L'extension présente alors sous la forme de bouton radio, les trois premières plantes de l'array -mélangée au préalable.</li>
 	<li> un petit texte dynamique présente quels critères ont été pris en compte:
                   <li> la saison dans tout les cas</li>
                   <li>le composant pris en compte et le nom de la plante si il y en avait une.</li>
         </li>
-<i> La pop-up possède un bouton annuler.</i>
+<i> L'extension possède un bouton annuler.</i>
 	
 <h5> Les routes de demandes API </h5>
 <ol>
@@ -161,6 +161,17 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
         <li><i>'127.0.0.1:8000/api/plante/?month='+month+'&day='+day+'</i></li>
 </ol>
 <h5> Critères d'acceptation </h5>
+<ol>
+       <li>Bouton présent dans le processus de l'assignement d'une parcelle</li>
+       <li>Bouton annuler pour annuler le conseil</li>
+       <li>Demande de la date de plantation</li>
+       <li>Impossibilté d'appuyer sur le bouton sans la date de plantation</li>
+       <li>Le conseil prend en compte la saison et l'ancien plant si il y en a</li>
+       <li>liste de maximum trois plantes conseillées</li>
+       <li>Ne pas conseiller la même plante qui a été plantée en dernière</li>
+       <li>Le conseil prend en compte un seuil, si l'ancienne plante ne consomme jamais au dessus, on conseille des plantes qui consomme beaucoup. Sinon, on prend le composant le plus consommé et on conseille des plantes qui en consomme moins</li>
+       <li>mélange de la liste de plantes conseillées pour des choix variés</li>
+</ol>
 <h5> Mockup </h5>
 </details> <br>
 
