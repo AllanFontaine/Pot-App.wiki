@@ -3,8 +3,8 @@
 * [2. Methodologie Scrum](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Scrum)
 * [3. User Stories](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/User_Stories)
 * [4. Choix des technologies](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Choix-technologiques-et-techniques)
-* 
-* [5. Test](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Testing)
-* [6. Collaboration](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Collaboration)
-* [7. Webographie](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Webographie)
-* [8. Conclusions](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Conclusions)
+* [5. Diagramme de classe](https://github.com/AllanFontaine/Pot-App/wiki/DIagramme-de-classe)
+* [6. Test](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Testing)
+* [7. Collaboration](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Collaboration)
+* [8. Webographie](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Webographie)
+* [9. Conclusions](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Conclusions)
