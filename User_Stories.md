@@ -161,7 +161,7 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
         <li><i>'127.0.0.1:8000/api/plante/?month='+month+'&day='+day+'</i></li>
 </ol>
 <h5> Critères d'acceptation </h5>
-<ol>
+<ul>
        <li>Bouton présent dans le processus de l'assignement d'une parcelle</li>
        <li>Bouton annuler pour annuler le conseil</li>
        <li>Demande de la date de plantation</li>
@@ -171,7 +171,7 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
        <li>Ne pas conseiller la même plante qui a été plantée en dernière</li>
        <li>Le conseil prend en compte un seuil, si l'ancienne plante ne consomme jamais au dessus, on conseille des plantes qui consomme beaucoup. Sinon, on prend le composant le plus consommé et on conseille des plantes qui en consomme moins</li>
        <li>mélange de la liste de plantes conseillées pour des choix variés</li>
-</ol>
+</ul>
 <h5> Mockup </h5>
 </details> <br>
 
