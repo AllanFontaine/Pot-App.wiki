@@ -179,10 +179,14 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
 </ul>
 <h5> Mockup </h5>
 <ol>
-        <li>Message qui demande la date de plantation (+ animation lorsqu'on appuie)</li> ![partie 1](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_mockup.png)
-        <li>Proposition des plantes en fonction de l'ancienne plante, la saison en supprimant l'ancienne plante de la liste si elle y est et en donnant une liste de légume de saison si la liste est vide, tout en mélangeant l'ordre pour un choix varié.</li> ![partie 2](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_liste_vide%20.png)
-        <li>Ajout des données</li> ![partie 3](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_mockup_ajout_donnee.png)
-        <li>Ajout de la parcelle en sélectionnant une proposition de la partie conseil</li> ![partie 4](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_appa_mockup_ajout.png)
+        <li>Message qui demande la date de plantation (+ animation lorsqu'on appuie)</li> 
+<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_mockup.png" alt="partie_1" />
+        <li>Proposition des plantes en fonction de l'ancienne plante, la saison en supprimant l'ancienne plante de la liste si elle y est et en donnant une liste de légume de saison si la liste est vide, tout en mélangeant l'ordre pour un choix varié.</li> 
+<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_liste_vide%20.png" alt="partie_2" />
+        <li>Ajout des données</li> 
+<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_mockup_ajout_donnee.png" alt="partie_3" />
+        <li>Ajout de la parcelle en sélectionnant une proposition de la partie conseil</li> 
+<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_appa_mockup_ajout.png"  alt="partie_4"/>
 </ol>
 </details> <br>
 
