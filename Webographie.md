@@ -11,3 +11,14 @@
 
 * ### API
   * [API](https://www.youtube.com/watch?v=0FQ6w4CO5Nw)
+
+* ### Arduino
+  * [Master-Slave](https://www.arduino.cc/en/Tutorial/LibraryExamples/MasterWriter)
+  * [Milisecondes fonction](https://forum.arduino.cc/index.php?topic=503368.0)
+  * [Page fonction ms](https://www.arduino.cc/reference/en/language/functions/time/millis/)
+  * [Float en Int](https://forum.arduino.cc/index.php?topic=82462.0)
+  * [Float en Char](https://arduino.stackexchange.com/questions/26832/how-do-i-convert-a-float-into-char)
+  * [Float via I2c](https://medium.com/@sandhan.sarma/sending-floats-over-i2c-between-arduinos-part-1-4e333d8ca578)
+  * [Datasheet sensor](https://www.hobbytronics.co.uk/datasheets/sensors/YF-S201.pdf)
+  * [Contrôle du solénoïde](https://bc-robotics.com/tutorials/controlling-a-solenoid-valve-with-arduino/)
+  * [Datasheet mouser](https://www.mouser.com/datasheet/2/149/TIP120-890130.pdf)
