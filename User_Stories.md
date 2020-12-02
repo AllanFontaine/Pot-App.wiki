@@ -164,7 +164,7 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
         <li><i>'127.0.0.1:8000/api/plante/?month='+month+'&day='+day+'</i></li>
 </ol>
 <h5> Critères d'acceptation </h5>
-<ul>
+<ul><ul>
        <li>Bouton présent dans le processus de l'assignement d'une parcelle</li>
        <li>Bouton annuler pour annuler le conseil</li>
        <li>Demande de la date de plantation</li>
@@ -176,12 +176,12 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
        <li>mélange de la liste de plantes conseillées pour des choix variés</li>
         <li>possibilité d'ajouter la parcelle en choisissant l'une des options</li>
         <li>si aucune plante n'est retournée lorsqu'on demande une liste en fonction des composant, il faut donner 3 légumes de saisons</li>
-</ul>
+</ul></ul>
 <h5> Mockup </h5>
 <ol>
-        <li>Message qui demande la date de plantation (+ animation lorsqu'on appuie)</li> 
+        <li>Message qui demande la date de plantation et une animation lorsqu'on appuie en ayant le champ vide.</li> 
 <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_mockup.png" alt="partie_1" />
-        <li>Proposition des plantes en fonction de l'ancienne plante, la saison en supprimant l'ancienne plante de la liste si elle y est et en donnant une liste de légume de saison si la liste est vide, tout en mélangeant l'ordre pour un choix varié.</li> 
+        <li>Proposition des plantes en fonction de l'ancienne plante et de la saison en supprimant l'ancienne plante de la liste si elle y est et en donnant une liste de légume de saisons si la liste est vide, tout en mélangeant l'ordre pour un choix varié.</li> 
 <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_ouverture.png" alt="partie_2" />
         <li>Ajout des données</li> 
 <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_mockup_ajout_donnee.png" alt="partie_3" />
