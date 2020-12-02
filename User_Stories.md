@@ -175,14 +175,14 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
        <li>Le conseil prend en compte un seuil, si l'ancienne plante ne consomme jamais au dessus, on conseille des plantes qui consomme beaucoup. Sinon, on prend le composant le plus consommé et on conseille des plantes qui en consomme moins</li>
        <li>mélange de la liste de plantes conseillées pour des choix variés</li>
         <li>possibilité d'ajouter la parcelle en choisissant l'une des options</li>
-        <li>si aucune plante n'est retournée lorsque'on demande une liste en fonction des composant, il faut donner 3 légumes de saisons</li>
+        <li>si aucune plante n'est retournée lorsqu'on demande une liste en fonction des composant, il faut donner 3 légumes de saisons</li>
 </ul>
 <h5> Mockup </h5>
 <ol>
-        <li>Message qui demande la date de plantation (+ animation lorsqu'on appuie) ![partie 1](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_mockup.png)</li>
-        <li>Proposition des plantes en fonction de l'ancienne plante, la saison en supprimant l'ancienne plante de la liste si elle y est et en donnant une liste de légume de saison si la liste est vide, tout en mélangeant l'ordre pour un choix varié. ![partie 2](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_liste_vide%20.png)</li>
-        <li>Ajout des données ![partie 3](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_mockup_ajout_donnee.png)</li>
-        <li>Ajout de la parcelle en sélectionnant une proposition de la partie conseil ![partie 4](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_appa_mockup_ajout.png)</li>
+        <li>Message qui demande la date de plantation (+ animation lorsqu'on appuie)</li> ![partie 1](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_mockup.png)
+        <li>Proposition des plantes en fonction de l'ancienne plante, la saison en supprimant l'ancienne plante de la liste si elle y est et en donnant une liste de légume de saison si la liste est vide, tout en mélangeant l'ordre pour un choix varié.</li> ![partie 2](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_liste_vide%20.png)
+        <li>Ajout des données</li> ![partie 3](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_mockup_ajout_donnee.png)
+        <li>Ajout de la parcelle en sélectionnant une proposition de la partie conseil</li> ![partie 4](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_appa_mockup_ajout.png)
 </ol>
 </details> <br>
 
