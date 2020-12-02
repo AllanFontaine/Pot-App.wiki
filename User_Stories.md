@@ -143,6 +143,7 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
                   <li>Il faut, par après, déterminer quel composant est le plus ou le moins utilisé ainsi que reprendre le mois, assigner le nom de la plante à B et le jour de la date de plantation. La variable A devra être enregistrée sous la forme "hTaT100": "h" précise si nous désirons des plantes consommant <b>plus</b> du composant ("l" signifie le contraire, on choisi l lorsque tout les composant de la plante ne dépasse pas un seuil prédéfini et que par, on veut conseiller une plante qui consomme plus du composant le moins consommé par la plante), "a" représente que le composant pris en compte est l'azote ("ph" pour phosphore et "po" pour potassium), 100 représente la valeur de comparaison et le tout séparé par des T en majuscule. Il est important de laisser à cette variable la valeur '' si, par hasard, aucune plante n'a été plantée donc si le premier item du résultat est undefined. </li>
                   <li> Enfin, la deuxième requête (url api numéro 2 ou 3 si donnee est une string vide) renvoie une liste de plantes que répondent aux critères. Il faut ensuite éventuellement enlever le nom de la plante précédemment plantée dans cette parcelle mélanger l'ordre de la liste pour éviter de conseiller toujours les mêmes plantes</li></ol>
         </li>
+        <li>si la liste est vide en prenant en compte les composant, mettre la variable A à '' et nous retournons une liste de légumes de saison.</li>
 	<li> L'appui sur le bouton va dévoiler une extension de l'ajout de parcelle. Celle-ci va donc être deux fois plus grande et elle va dévoiler à sa droite les conseils.</li>
 </ul>
 <i> Création de l'extension.</i>
@@ -150,8 +151,10 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
 	<li> L'extension présente alors sous la forme de bouton radio, les trois premières plantes de l'array -mélangée au préalable.</li>
 	<li> un petit texte dynamique présente quels critères ont été pris en compte:
                   <li> la saison dans tout les cas</li>
-                  <li>le composant pris en compte et le nom de la plante si il y en avait une.</li>
+                  <li>le composant pris en compte et le nom de la plante si il y en avait une et si ça renvoie minimum une plante.</li>
         </li>
+        <li>le choix d'une des options du conseil va ajouter le nom de la plante dans l'input du nom et permettra l'ajout de la parcelle en définitive.</li>
+</ul>
 <i> L'extension possède un bouton annuler.</i>
 	
 <h5> Les routes de demandes API </h5>
@@ -165,14 +168,22 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
        <li>Bouton présent dans le processus de l'assignement d'une parcelle</li>
        <li>Bouton annuler pour annuler le conseil</li>
        <li>Demande de la date de plantation</li>
-       <li>Impossibilté d'appuyer sur le bouton sans la date de plantation</li>
+       <li>Impossibilité d'appuyer sur le bouton sans la date de plantation</li>
        <li>Le conseil prend en compte la saison et l'ancien plant si il y en a</li>
        <li>liste de maximum trois plantes conseillées</li>
        <li>Ne pas conseiller la même plante qui a été plantée en dernière</li>
        <li>Le conseil prend en compte un seuil, si l'ancienne plante ne consomme jamais au dessus, on conseille des plantes qui consomme beaucoup. Sinon, on prend le composant le plus consommé et on conseille des plantes qui en consomme moins</li>
        <li>mélange de la liste de plantes conseillées pour des choix variés</li>
+        <li>possibilité d'ajouter la parcelle en choisissant l'une des options</li>
+        <li>si aucune plante n'est retournée lorsque'on demande une liste en fonction des composant, il faut donner 3 légumes de saisons</li>
 </ul>
 <h5> Mockup </h5>
+<ol>
+        <li>Message qui demande la date de plantation (+ animation lorsqu'on appuie)![partie 1](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_mockup.png)</li>
+        <li>Proposition des plantes en fonction de l'ancienne plante, la saison en supprimant l'ancienne plante de la liste si elle y est et en donnant une liste de légume de saison si la liste est vide, tout en mélangeant l'ordre pour un choix varié.![partie 2](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_liste_vide%20.png)</li>
+        <li>Ajout des données ![partie 3](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_app_mockup_ajout_donnee.png)</li>
+        <li>Ajout de la parcelle en sélectionnant une proposition de la partie conseil![partie 4](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_6_1/pot_appa_mockup_ajout.png)</li>
+</ol>
 </details> <br>
 
 __U__ 6.2 En tant qu'utilisateur, je veux pouvoir annuler mon choix afin de pouvoir planter ce dont j'ai envie.<br>
