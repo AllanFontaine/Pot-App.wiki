@@ -49,11 +49,11 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 <h5>Tâches </h5>
 <i> Création d'une page détaillée pour chaque plante<\i>
 <ul>
-	<li>Cette page possèdera une carte d'informations de la plante choisie. Celle-ci contiendra plusieurs informations visibles directement comme le nom, le nom scientifique. Elle contiendra aussi l'image de la plante.<\li>
-	<li>En-dessous des informations générales se trouveront des accordéons. Ces accordéons possèderont chacun des informations plus précises sur la plante. Quand on click sur l'accordéon, les informations apparaîssent en-dessous<\li>
+	<li>Cette page possèdera une carte d'informations de la plante choisie. Celle-ci contiendra plusieurs informations visibles directement comme le nom, le nom scientifique. Elle contiendra aussi l'image de la plante.</li>
+	<li>En-dessous des informations générales se trouveront des accordéons. Ces accordéons possèderont chacun des informations plus précises sur la plante. Quand on click sur l'accordéon, les informations apparaîssent en-dessous</li>
 	<li>Certains accordéons possèderont des informations venant de wikipédia ( librairie angular : wtf_wikipeedia ).</li>
 	<li>Le bouton "retour" se trouve en bas à gauche de la page</li>
-<\ul> 
+</ul> 
 <h5> Les routes de demandes API</h5>
 	<ol>
 		 <li><i>'127.0.0.1:8000/api/plante/?id' + id + '/:url_wiki' + url_wiki + '/'</i></li>
@@ -84,10 +84,10 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 <summary><b>En tant que visiteur, je veux pouvoir accèder à un moteur de recherche spécialisé</b>
 </summary>
 <ul>
-	<li> Ce moteur de recherche est accessible par tout le monde sur le site, inscrit ou non-inscrit. Il se trouve tout au-dessus de la page. <\li>
-	<li> Le moteur est en réalité un input qui effectue une recherche quand l'utilisateur n'a pas écrit pendant 1 seconde. <\li>
-	<li> Si l'input contient une chaîne de caractère vide, les 10 premieres plantes sont affichés <\li>
-<\ul>
+	<li> Ce moteur de recherche est accessible par tout le monde sur le site, inscrit ou non-inscrit. Il se trouve tout au-dessus de la page. </li>
+	<li> Le moteur est en réalité un input qui effectue une recherche quand l'utilisateur n'a pas écrit pendant 1 seconde. </li>
+	<li> Si l'input contient une chaîne de caractère vide, les 10 premieres plantes sont affichés </li>
+</ul>
 </details>
 
 #### V 1.4
@@ -98,8 +98,8 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 <ul>
 	<<li> Chaque plante de la liste possèdera plusieurs informations affichées. Ces informations sont le nom, nom scientifique, saison, et récolte en jours.</li>	
 	<li> Chaque élément de la liste possèdera un bouton "Voir plus". Ce bouton renverra vers une nouvelle page. Cette page permettra d'avoir plus d'informations sur la plante sélectionnée.</li>
-	<li> La liste est gérée par un paginator. Ce paginator limite la liste à 10 éléments par page, connait le nombre de plantes totale dans la base de données. Le paginator se trouve en-dessous de la page, possèdant 2 flèches pour effectuer "page suivante" ou "page précédente".<\li>
-<\ul>
+	<li> La liste est gérée par un paginator. Ce paginator limite la liste à 10 éléments par page, connait le nombre de plantes totale dans la base de données. Le paginator se trouve en-dessous de la page, possèdant 2 flèches pour effectuer "page suivante" ou "page précédente".</li>
+</ul>
 </details>
 
 __A__ 1.5 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux infos dans le wiki afin d'en ajouter/enlever/modifier.<br>
