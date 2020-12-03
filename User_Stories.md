@@ -67,8 +67,11 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 </ul>
 <h5> Mockup </h5>
 <ol>
+        <li>Page de détail d'une plante</li> <br>
 	<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Us1.2.1.png" alt="image1" /><br>
+        <li>Page de détail d'une plante avec 1 accordéon ouvert</li>
         <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Us1.2.2.png" alt="image2" /><br>
+        <li>Page de détail d'une plante avec 2 accordéons ouverts</li>
         <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Us1.2.3.png" alt="image3" /><br>
 
 </ol>
