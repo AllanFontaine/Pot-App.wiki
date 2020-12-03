@@ -16,7 +16,7 @@
 |[2.1](#v-21)|Allan Fontaine|
 |[4.1](#u-41)|Kevin Vandenede|
 |[6.1](#u-61)|Celia Hassaine|
-|[7.3](#u-73)|Florent Theys|
+|[7.2](#u-72)|Florent Theys|
 |[8.1](#u-81)|Glenn Crompton|
 
 |Type d'utilisateur|Abréviation|Description|
@@ -194,10 +194,7 @@ __U__ 6.2 En tant qu'utilisateur, je veux pouvoir annuler mon choix afin de pouv
 
 __U__ 7.1 En tant qu'utilisateur, je veux pouvoir gérer la hauteur de l'arrosage afin d'arroser la plante à bonne hauteur.<br>
 
-__U__ 7.2 En tant qu'utilisateur, je veux que mon arrosage prennent en compte les caractéristiques de la plante afin de l'arroser de manière optimale.<br>
-
-
-#### U 7.3
+#### U 7.2
 <details>
 <summary> <b>En tant qu'utilisateur, je veux que le taux d'humidité du sol détermine s'il faut arroser la parcelle.</b>
 </summary>
@@ -244,6 +241,7 @@ Tout d'abord, nous allons enregistrer le pourcentage d'humidité que nous recevo
 
 </details>	<br>
 
+__U__ 7.3 En tant qu'utilisateur, je veux que mes parcelles soient arrosées de la quantité d'eau optimale selon le besoin de la plante. <br>
 
 #### U 8.1
 <details>
