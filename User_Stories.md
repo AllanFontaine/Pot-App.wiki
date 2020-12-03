@@ -67,7 +67,10 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 </ul>
 <h5> Mockup </h5>
 <ol>
-	
+	<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Us1.2.1.png" alt="image1" /><br>
+        <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Us1.2.2.png" alt="image2" /><br>
+        <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Us1.2.3.png" alt="image3" /><br>
+
 </ol>
 
 </details> <br>
@@ -96,7 +99,7 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 <\ul>
 </details>
 
-__A__ 1.3 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux infos dans le wiki afin d'en ajouter/enlever/modifier.<br>
+__A__ 1.5 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux infos dans le wiki afin d'en ajouter/enlever/modifier.<br>
 
 #### V 2.1
 <details>
