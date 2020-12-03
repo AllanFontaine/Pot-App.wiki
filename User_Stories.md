@@ -215,7 +215,18 @@ La mise en place consiste en:
 
 <i>Récupération des valeurs que nous indique la sonde<i>
 
+Il s'agit d'une valeur analogique allant de 0 à 1000 calculant la résistance qui rencontre le courant qui passe de l'anode à la cathode de la sonde. Plus la valeur sera petite moins il y aura de résistance et par conséquence moins il y aura d'eau dans la terre. Lors du processus de récupération nous allons faire passer les données reçues par la sonde dans une fonction qui convertira la valeur analogique en pourcentage pour avoir une facilité de lecture et un pourcentage d'humidité.
 
+<i>Déterminer un seuil d'humidité</i>
+
+Il nous faut déterminer un seuil acceptable qui nous permettra de déterminer en dessous de quel pourcentage d'humidité nous voulons que notre système arrose la parcelle. Pour ce faire nous avons pris de la terre relativement sèche. Nous avons mesuré le pourcentage d'humidité de la terre sèche, sa valeur étant de 50%.
+L'étape suivante étant d'arroser progressivement la terre. Une fois la terre bien gorgé d'eau la valeur d'humidité était à 75%. 
+On a donc décidé que si la terre était en dessous de 55%, le système devra prendre en charge l'arrosage de cette parcelle.
+
+
+<i> Traitement des données que nous a envoyé la sonde</i>
+
+Tout d'abord, nous allons enregistrer le pourcentage d'humidité que nous recevons de la sonde dans une variable.
 <h5> Critères d'acceptation </h5>
 <h5> Mockup </h5>
 </details>	<br>
