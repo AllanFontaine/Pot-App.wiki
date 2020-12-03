@@ -199,32 +199,23 @@ __U__ 7.2 En tant qu'utilisateur, je veux que mon arrosage prennent en compte le
 
 #### U 7.3
 <details>
-<summary> <b>En tant qu'utilisateur, je veux que mon arrosage prennent en compte les facteurs extérieurs afin d'utiliser la quantité d'eau adéquate.</b>
+<summary> <b>En tant qu'utilisateur, je veux que le taux d'humidité du sol détermine s'il faut arroser la parcelle.</b>
 </summary>
-<h5>Prérequis:</h5>
+<h5>Prérequis:</h5> Avoir le matériel nécessaire à la bonne réalisation de l'user story à savoir. Il faut donc être équiper d'un arduino, d'une sonde mesurant le taux d'humidité du sol, de la terre assez sèche et des cables en cuivre reliant la sonde à l'arduino.
 <h5> Tâches </h5>
-	<i> Mise en place d'une sonde mesurant la teneur en eau du sol.</i><br>
-	<ul>
-		<li> Connecter la sonde à l'arduino.</li>
-		<li> Vérifier la connectivité.</li>
-		<li> Récupérer les données envoyées par la sonde.</li>
-		<li> Sauvegarder ces données.</li>
-		<li> Traiter les données pour qu'elles influencent l'arrosage.</li>
-	</ul>
-	<i> Mise en place d'une sonde mesurant la température ambiante.</i><br>
-	<ul>
-		<li> Connecter la sonde à notre arduino.</li>
-		<li> Vérifier la connectivité.</li>
-		<li> Récupérer les données envoyées.</li>
-		<li> Sauvegarder ces données.</li>
-		<li> Traiter les données pour qu'elles influencent l'arrosage.</li>
-	</ul>
-	<i> Récupérer les informations de précipitations.</i><br>
-	<ul>
-		<li> Récupérer les données d'un site météorologique. (IRM ou autre)</li>
-		<li> Sauvegarder les données.</li>
-		<li> Traiter les données pour qu'elles influencent l'arrosage.</li>	
-	</ul>
+<i>Mise en place du matériel utilisé</i>
+
+La mise en place consiste en: 
+<ul>
+<li>Brancher la PIN VCC de la sonde à la PIN 5 Volts de l'arduino. </li>
+<li>Brancher la PIN Ground de la sonde à la PIN GND de l'arduino. </li>
+<li>Brancher la PIN analogique de la sonde à une des PIN anologique de l'arduino.</li>
+<li>Enfoncer la sonde dans la terre sèche.</li>
+</ul>
+
+<i>Récupération des valeurs que nous indique la sonde<i>
+
+
 <h5> Critères d'acceptation </h5>
 <h5> Mockup </h5>
 </details>	<br>
