@@ -46,6 +46,7 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 <summary> <b>En tant que visiteur, je veux avoir accès à un wiki reprenant des infos sur les plantes afin de pouvoir me renseigner sur celles-ci.</b>
 </summary>
 <h5>Prérequis :</h5>Informations sur les plantes encodées en base de données.
+<h5>Description : </h5>Le but ici est de mettre en place un wiki regroupant des informations diverses sur les plantes enregistrées dans notre base de données pour qu'un visiteur ou un utilisateur puisse se renseigner sur ce qu'il peut planter ainsi que d'autres informations relatives aux plantes.
 <h5> Tâches </h5>
 <i>Le site Web possédera :</i><br>
 <ul>
@@ -73,7 +74,8 @@ __A__ 1.3 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux
 <summary>
 <b>En tant que visiteur, je veux pouvoir m'inscrire au site afin de pouvoir utiliser le produit.</b>
 </summary>
-<h5>Prérequis:</h5>La base de données devra posséder une table d'utilisateur pour pouvoir enregistrer les données.
+<h5>Prérequis:</h5> La base de données devra posséder une table d'utilisateur pour pouvoir enregistrer les données.
+<h5>Description : </h5> Il s'agit ici d'un formulaire d'inscription que l'utilisateur pourra remplir avec les infos demandées pour permettre l'enregistrement de ce dernier dans notre base de données.
 <h5> Tâches </h5>
 <i>La navbar de la page d'accueil possède un bouton "S'enregistrer".</i>
 <ul>
@@ -85,9 +87,9 @@ __A__ 1.3 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux
 	<li> Chaque étape possède un bouton précédent pour revenir à celle d'avant et un bouton suivant pour passer à l'étape d'après une fois les champs nécessaire remplis.</li>
 	<li> La première étape du stepper comprendra les informations d'ordre générale tel que le nom, le prénom et l'adresse.</li>
 	<li> Les champs nom et prénom seront obligatoire et le champ adresse sera facultatif.</li>
-	<li> La seconde étape du stepper comprendra les informations propre au compte, c'est-à-dire le nom d'utilisateur, l'email, le mot de passe et la confirmation de ce dernier.</li>
-	<li> Tout les champs ici sont obligatoire avec en prime l'email qui doit être sous format email et le mot de passe et la confirmation de celui-ci qui doivent correspondre.</li>
-	<li> La dernière étape du fomulaire possède un bouton reset en plus des boutons précédent et suivant. Ce bouton remet à zéro le formulaire.</li>
+	<li> La seconde étape du stepper comprendra les informations propre au compte, c'est-à-dire le nom d'utilisateur, l'email et le mot de passe.</li>
+	<li> Tout les champs ici sont obligatoire avec en prime l'email qui doit être sous format email et le mot de passe qui doit être sous format password.</li>
+	<li> La dernière étape du fomulaire possède un bouton reset en plus des boutons précédent et suivant. Ce bouton remet à zéro le formulaire et refait faire toutes les étapes à l'utilisateur.</li>
 	<li>Lorsqu'on appuie sur le bouton suivant lors de la dernière étape, cela envoi le formulaire.</li>
 </ul>
 <i>Une fois le formulaire envoyé, l'utilisateur est redirigé vers le dashboard de son compte personnel.</i><br>
@@ -97,7 +99,21 @@ __A__ 1.3 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux
 	<li>Un nouvel utilisateur est créé en base de données avec les données remplis dans le formulaire.</li>
 </ul>
 <h5> Les routes de demandes API </h5>
+<ol>
+        <li>Enregistrement des données utilisateur : "<i>post('http://127.0.0.1:8000/api/register', user)</i>"</li> 
+        <li>Création du profil utilisateur : "<i>post("http://127.0.0.1:8000/api/profile/", user)"</i></li>
+</ol>
 <h5> Critères d'acceptations </h5>
+<ul>
+        <li>Chaque étape du stepper doit bien être bloquée avant de pouvoir remplir l'étape d'après.</li>
+        <li>Le champ email ne peut pas être validé s'il est mal rempli (pas de @).</li>
+        <li>Le champ password ne peut pas être validé s'il n'est pas de minimum 8 caractères.</li>
+        <li>Une fois une étape passée, l'utilisateur peut revenir en arrière (bouton précédent). Et revenir à l'étape d'après une fois voulu (bouton suivant).</li>
+        <li>La réinitialisation du formulaire remet à zéro tout les champs de ce dernier et ramène à la première étape du stepper.</li>
+        <li>Lors de l'appui du bouton "envoyer" le formulaire envoi les données en base de donnée.</li>
+        <li>Le profil est ainsi créé en base de donnée.</li>
+        <li>L'envoi du formulaire renvoi vers le dashboard de l'utilisateur nouvellement créé.</li>
+</ul>
 <h5> Mockup </h5>
 </details> <br>
 
@@ -131,6 +147,7 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
 <summary>
 <b>En tant qu'utilisateur, je veux pouvoir demander des conseils sur ce que je dois planter afin d'optimiser mon rendement.</b></summary>
 <h5>Prérequis:</h5>La base de données doit posséder les infos nécessaires : la consommation des plantes, les anciennes plantes plantées dans une certaine parcelle par un certain utilisateur avec sa date de plantation et les dates correspondant au début et à la fin de récolte des plantes.
+<h5>Description : </h5> Les conseils seront accessible via un bouton "conseillez-moi" qui une fois appuyé, affiche une extension de la popup "ajout d'une parcelle". Ces conseils vont consister en la proposition de plantes à planter qui correspondent à plusieurs critères expliqués ci-dessous.
 <h5> Tâches </h5>
 <i>Création d'un bouton conseillez-moi.</i>
 <ul>
@@ -198,7 +215,8 @@ __U__ 7.1 En tant qu'utilisateur, je veux pouvoir gérer la hauteur de l'arrosag
 <details>
 <summary> <b>En tant qu'utilisateur, je veux que le taux d'humidité du sol détermine s'il faut arroser la parcelle.</b>
 </summary>
-<h5>Prérequis:</h5> Avoir le matériel nécessaire à la bonne réalisation de l'user story à savoir. Il faut donc être équiper d'un arduino, d'une sonde mesurant le taux d'humidité du sol, de la terre assez sèche et des cables en cuivre reliant la sonde à l'arduino.
+<h5>Prérequis:</h5> Avoir le matériel nécessaire à la bonne réalisation de l'user story. Il faut donc être équipé d'un arduino, d'une sonde mesurant le taux d'humidité du sol, de la terre assez sèche et des cables en cuivre reliant la sonde à l'arduino.
+<h5>Description : </h5>Une sonde récupère les infos d'humidité du sol et ces infos vont ensuite être utilisés pour ajuster la quantité d'arrosage requis.
 <h5> Tâches </h5>
 <i>Mise en place du matériel utilisé</i>
 
@@ -248,6 +266,7 @@ __U__ 7.3 En tant qu'utilisateur, je veux que mes parcelles soient arrosées de 
 <summary> <b>En tant qu'utilisateur, je veux pouvoir avoir accès à des graphiques sur la consommation de ma parcelle afin d'en observer l'évolution.</b>
 </summary>
 <h5>Prérequis:</h5>Les sondes doivent récupérer les données de la quantité d'eau déjà écoulée.
+<h5>Description : </h5>Le but ici est de créer une page où l'on peut avoir accès à des graphes représentant la consommation d'eau de nos parcelles sous différentes forme.
 <h5> Tâches </h5>
 <i>Je veux que deux types de graphiques soient disponible en fonction des données que je veux visualiser.</i>
 <ul>
