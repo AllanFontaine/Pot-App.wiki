@@ -43,29 +43,58 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 
 #### V 1.2 
 <details>
-<summary> <b>En tant que visiteur, je veux avoir accès à un wiki reprenant des infos sur les plantes afin de pouvoir me renseigner sur celles-ci.</b>
+<summary> <b>En tant que visiteur, je veux avoir accès à une page détaillée de chaque plante</b>
 </summary>
-<h5>Prérequis :</h5>Informations sur les plantes encodées en base de données.
-<h5>Description : </h5>Le but ici est de mettre en place un wiki regroupant des informations diverses sur les plantes enregistrées dans notre base de données pour qu'un visiteur ou un utilisateur puisse se renseigner sur ce qu'il peut planter ainsi que d'autres informations relatives aux plantes.
-<h5> Tâches </h5>
-<i>Le site Web possédera :</i><br>
+<h5>Prérequis :</h5>La base de données doit possèder les infos nécessaires : informations sur chaque plante.
+<h5>Tâches </h5>
+<i> Création d'une page détaillée pour chaque plante<\i>
 <ul>
-	<li> Une page spécialisée dans la collecte d'informations sur les plantes.</li>
-	<li> Cette page se trouvera dans dans l'espace personnel
-	utilisateur mais sera aussi accesible par un visiteur non connecté.</li>
-</ul>
-<i>Cette page possèdera :</i><br>
+	<li>Cette page possèdera une carte d'informations de la plante choisie. Celle-ci contiendra plusieurs informations visibles directement comme le nom, le nom scientifique. Elle contiendra aussi l'image de la plante.<\li>
+	<li>En-dessous des informations générales se trouveront des accordéons. Ces accordéons possèderont chacun des informations plus précises sur la plante. Quand on click sur l'accordéon, les informations apparaîssent en-dessous<\li>
+	<li>Certains accordéons possèderont des informations venant de wikipédia ( librairie angular : wtf_wikipeedia ).</li>
+	<li>Le bouton "retour" se trouve en bas à gauche de la page</li>
+<\ul> 
+<h5> Les routes de demandes API</h5>
+	<ol>
+		 <li><i>'127.0.0.1:8000/api/plante/?id' + id + '/:url_wiki' + url_wiki + '/'</i></li>
+	</ol>
+<h5> Critères d'acceptation </h5>
 <ul>
-  <li> Un moteur de recherche performant, permettant de recherché la plante voulue.</li>
-  <li> Un historique des recherches effectuées sous forme de liste cliquable.</li>
-  <li> Le résultat de la recherche sera affiché sur le milieu de la page.</li>
-  <li> Les descriptions des plantes possèderont toutes les informations relatives à l'entretien de ces dernières ainsi que des informations complémentaire diverses.</li>
+	<li>Bouton "retour" pour retourner à la page précedente</li>
+	<li>Liste d'accordéons</li>
+	<li>La page est responsive</li>
+	<li>Les données arrivent correctement</li>
 </ul>
-<h5> Les routes de demandes API </h5>
-<h5> Critères d'acceptations </h5>
 <h5> Mockup </h5>
+<ol>
+	
+</ol>
 
 </details> <br>
+
+#### V 1.3
+
+<details>
+<summary><b>En tant que visiteur, je veux pouvoir accèder à un moteur de recherche spécialisé</b>
+</summary>
+<ul>
+	<li> Ce moteur de recherche est accessible par tout le monde sur le site, inscrit ou non-inscrit. Il se trouve tout au-dessus de la page. <\li>
+	<li> Le moteur est en réalité un input qui effectue une recherche quand l'utilisateur n'a pas écrit pendant 1 seconde. <\li>
+	<li> Si l'input contient une chaîne de caractère vide, les 10 premieres plantes sont affichés <\li>
+<\ul>
+</details>
+
+#### V 1.4
+
+<details>
+<summary><b>En tant que visiteur, je veux avoir accès à une liste des plantes proposées</b>
+</summary>
+<ul>
+	<<li> Chaque plante de la liste possèdera plusieurs informations affichées. Ces informations sont le nom, nom scientifique, saison, et récolte en jours.</li>	
+	<li> Chaque élément de la liste possèdera un bouton "Voir plus". Ce bouton renverra vers une nouvelle page. Cette page permettra d'avoir plus d'informations sur la plante sélectionnée.</li>
+	<li> La liste est gérée par un paginator. Ce paginator limite la liste à 10 éléments par page, connait le nombre de plantes totale dans la base de données. Le paginator se trouve en-dessous de la page, possèdant 2 flèches pour effectuer "page suivante" ou "page précédente".<\li>
+<\ul>
+</details>
 
 __A__ 1.3 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux infos dans le wiki afin d'en ajouter/enlever/modifier.<br>
 
