@@ -224,11 +224,24 @@ L'étape suivante étant d'arroser progressivement la terre. Une fois la terre b
 On a donc décidé que si la terre était en dessous de 55%, le système devra prendre en charge l'arrosage de cette parcelle.
 
 
-<i> Traitement des données que nous a envoyé la sonde</i>
+<i> Traitement des données que nous a envoyé les sondes</i>
 
-Tout d'abord, nous allons enregistrer le pourcentage d'humidité que nous recevons de la sonde dans une variable.
+Tout d'abord, nous allons enregistrer le pourcentage d'humidité que nous recevons des sondes dans un array d'integer. Nous allons ensuite identifier la valeur la plus basse pour voir quelle parcelle a prioritairement le plus besoin d'eau. Nous comparons ensuite cette valeur avec notre seuil minimal. Si elle est plus petite on demande à notre arduino de calculer le besoin en eau de la parcelle pour qu'elle soit ensuite arrosé de cette quantité. Si elle est plus grande on continue à récupérer les informations des sondes jusqu'à ce que la valeur la plus prioritaire passe en dessous de notre valeur seuil.
+
 <h5> Critères d'acceptation </h5>
+
+<ul>
+  <li>Bonne réception des données transmise par les sondes.</li>
+  <li>La valeur analogique est transformé en pourcentage d'humidité.</li>
+  <li>La parcelle ayant le taux d'humidité le plus bas et en dessous du seuil rentrera dans le calcule du besoin d'eau.</li>
+</ul>
 <h5> Mockup </h5>
+<ol>
+  <li>Mise en place du matériels nécessaires pour la bonne mise en oeuvre de l'user story:</li><br>
+  <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_7_2/20201127_180807.jpg"/><br>
+  <li>ajoute progressif de l'eau afin de déterminer un seuil:</li><br>
+  <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_7_2/20201127_181559.jpg"/><br>
+
 </details>	<br>
 
 
