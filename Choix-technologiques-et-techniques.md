@@ -106,7 +106,7 @@ Le choix des outils c'est fait en fonction de notre interview précédente avec 
 #### Coût d'achat :
 | Pièce | Prix en EUR|
 | --------- | --------- |
-| <ul><<li> Arduino méga </li><li> Arduino Uno </li><li> YF S-201 </li><li> AZ-Delivery ESP32 </li><li>AZ-Delivery Soil Moisture meter </li><li>AZ-Delivery DHT22</li><li> US Solid 12V Solenoid Valve </li><li>Cables pour breadboard</li><li>Breadboards</li><li>Subtotal</li>|<ul><li>40.73</li><li>19.99</li><li>9.99</li><li>3.00</li>9.07<li>9.06</li><li>15,83</li><li>8.99</li><li>7.99</li><li>125.2</ul>|
+| <ul><li> Arduino méga </li><li> Arduino Uno </li><li> YF S-201 </li><li> AZ-Delivery ESP32 </li><li>AZ-Delivery Soil Moisture meter </li><li>AZ-Delivery DHT22</li><li> US Solid 12V Solenoid Valve </li><li>Cables pour breadboard</li><li>Breadboards</li><li>Subtotal</li>|<ul><li>40.73</li><li>19.99</li><li>9.99</li><li>3.00</li><li>9.07</li><li>9.06</li><li>15,83</li><li>8.99</li><li>7.99</li><li>125.2</ul>|
 
 #### Design retenu :
 
