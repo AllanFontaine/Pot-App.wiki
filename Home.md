@@ -26,9 +26,10 @@ TEXTE IMPLEMENTATION <br>
 __1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers__ <br>
 TEXTE IMPLEMENTATION <br>
 __2.1 Description du projet__ <br>
-La description du projet est reprise [ici](https://github.com/AllanFontaine/Pot-App/wiki/Projet).<br>
-__2.2 Backlog avec US ordonnées par ordre d'importance__ <br>
-Le backlog est repris [ici](https://github.com/AllanFontaine/Pot-App/wiki/Projet).<br> <br>
+<br>
+La description du projet est reprise [ici](https://github.com/AllanFontaine/Pot-App/wiki/Projet).<br><br>
+__2.2 Backlog avec US ordonnées par ordre d'importance__ <br><br>
+Le backlog est repris [ici](https://github.com/AllanFontaine/Pot-App/wiki/User_Stories).<br><br>
 __2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un__ <br>
 TEXTE IMPLEMENTATION <br>
 __2.6 La listes des technologies utilisées et intégrées dans votre projet__ <br>
