@@ -70,6 +70,12 @@ Nous avons choisi d'utiliser une base de donnée relationnel car nous n'avions p
 
 Le choix du framework pour le front-end est parti de la volonté d'apprendre un framework nouveau quitte à perdre du temps au début à apprendre ce nouveau framework. La logique est inverse à celle pour le choix du back-end. Notre volonté ici est de pouvoir apprendre un nouveau framework, ayant tous coder en React l'année passée. Qui plus est le choix c'est fait aussi parce que notre expérience avec React n'avait pas été toujours la plus agréable pour certains. La volonté de changement c'est donc vu imposée.
 
+#### Choix du Framework design Js: Angular Material
+
+![angular-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/angular-material-logo.png)
+
+Angular Material est un framework qui adapte "Material Design" pour être sur que il soit compatible avec Angular et que ses composants soit utilisable sans aucun soucis. Nous avons décidé de nous pencher sur Angular Material en plus de bootstrap (voir ci-dessous) car il propose une multitude de composants que, il faut apprendre à utiliser, mais une fois maitrisé sont pratique, joli, mais surtout très dynamique et donne une certaine vie au site web. 
+
 #### Choix du Framework css: Bootstrap
 
 ![bootstrap-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/bootstrap-logo.png)
