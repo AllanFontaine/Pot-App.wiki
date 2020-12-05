@@ -30,10 +30,10 @@ __2.1 Description du projet__ <br>
 La description du projet est reprise [ici](https://github.com/AllanFontaine/Pot-App/wiki/Projet).<br><br>
 __2.2 Backlog avec US ordonnées par ordre d'importance__ <br><br>
 Le backlog est repris [ici](https://github.com/AllanFontaine/Pot-App/wiki/User_Stories).<br><br>
-__2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un__ <br>
-TEXTE IMPLEMENTATION <br>
-__2.6 La listes des technologies utilisées et intégrées dans votre projet__ <br>
-TEXTE IMPLEMENTATION <br>
+__2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un__ <br><br>
+Nous n'avions pas de client<br><br>
+__2.6 La listes des technologies utilisées et intégrées dans votre projet__ <br><br>
+Le liste des technologies est reprise [ici](https://github.com/AllanFontaine/Pot-App/wiki/Choix-technologiques-et-techniques).<br><br>
 __2.7 documentation et schémas__ <br>
 TEXTE IMPLEMENTATION <br>
 __3 Le lien vers les rétrospectives réalisées (un lien vers ce qui existe, ne pas commencer prendre du temps pour en refaire rétrospectivement !)__ <br>
