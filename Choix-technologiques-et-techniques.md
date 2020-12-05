@@ -99,10 +99,9 @@ Le choix des outils c'est fait en fonction de notre interview précédente avec 
 - <b>YF-S201 Water meter</b> : Un simple compteur d'eau qui nous permet de connaitre le débit à tout moment et grâce auquel nous pouvons calculer la quantité d'eau déversée pour arroser de manière optimale.
 - <b>US Solid 12V solenoid valve</b> : La vanne utilisée, au départ fermée, elle s'ouvre quand on lui injecte un courant de 12v.
 - <b>AZ-Delivery DHT22</b> : Une petite sonde qui prélève 2 données de notre potager, la première étant la température extérieure qui est utilisée pour le calcul de la quantité d'eau d'arrosage. La seconde est l'humidité extérieur, elle n'est pas utilisée dans les calculs mais est gardée pour former des graphiques.
-
+- <b>AZ-Delivery ESP32</b> : Un petit module Wi-Fi, il est utilisé pour envoyer les données récoltées sur notre api.
 - Tube en métal troué par palier (type béquille) pour régler en hauteur notre arrosage. ![tube troué](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/tube-perfore.jpg)
 - Tuyaux flexbiles pour acheminer l'eau jusqu'au différentes parcelles.
-- ...
 
 #### Coût d'achat :
 
