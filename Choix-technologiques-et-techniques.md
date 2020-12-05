@@ -104,6 +104,17 @@ Le choix des outils c'est fait en fonction de notre interview précédente avec 
 - Tuyaux flexbiles pour acheminer l'eau jusqu'au différentes parcelles.
 
 #### Coût d'achat :
+| Pièce | Prix|
+| --------- | --------- |
+| <ol><li> Outil de développement populaire. </li>
+<li> Arduino méga </li>
+<li> Arduino Uno </li>
+<li> YF S-201 </li>
+<li> AZ-Delivery ESP32 </li>
+<li> AZ-Delivery Soil Moisture meter </li>
+<li> US Solid 12V Solenoid Valve </li></ol>
+| <ol><li> L20 </li><li> 23 </li><li> 32</li><li> 32
+</li></ol>|
 
 #### Design retenu :
 
