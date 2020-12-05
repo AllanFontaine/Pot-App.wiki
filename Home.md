@@ -49,7 +49,7 @@ __2.7 documentation et schémas__
 <br><br>
 Nos Schéma se trouvent [sur cette page](https://github.com/AllanFontaine/Pot-App/wiki/Sch%C3%A9mas)
 <br><br>
-__3 Le lien vers les rétrospectives réalisées (un lien vers ce qui existe, ne pas commencer prendre du temps pour en refaire rétrospectivement !)__ <
+__3 Le lien vers les rétrospectives réalisées (un lien vers ce qui existe, ne pas commencer prendre du temps pour en refaire rétrospectivement !)__ 
 <br><br>
 Les rétrospectives que nous avons réalisé se trouvent [sur cette page](https://github.com/AllanFontaine/Pot-App/wiki/Scrum)
 <br><br>
@@ -85,7 +85,7 @@ Implementer le texte ici
 <br><br>
 __6.1-2-3 Explications de ce qui a été réalisé pour les tests__ 
 <br><br>
-Implementer le texte ici
+Test de l'api grace à l'outil Postman, test qui ont été ajoutée dans le dossier "./Backend" du repo.
 <br><br>
 __7.1-2-3 Explications de ce qui a été réalisé pour la sécurité__ 
 <br><br>
