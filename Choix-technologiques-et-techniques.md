@@ -54,11 +54,11 @@ Le framework Django a été choisi pour à peu près les mêmes raisons que nous
 | <ul><li> Outil de développement populaire. </li><li> Il est facile de trouver de la documenatation dessus. </li><li> La communauté est active. </li><li> Architecture bien connue et réputée (MVC) => Cela implique de la rigueur. </li><li> Syntaxe facile à apprendre. </li><li> Portabilité (Convient pour tout types d'application web). </li><li> Utilisé journalièrement par des compagnies réputées : _Instagram,_*Spotify,* *The Washington Post,...* => Cela veut dire que nous utilisons un framework dans lequel plusieurs grandes compagnies ont fait confiance, preuve d'une qualité indéniable. </li><li> Vu en cours => Il est plus simple de demander des feedbacks à nos professeurs. </li> | <ul><li> Loin d'être le plus rapide (en terme de requêtes/seconde). </li><li> Pas vraiment fait pour les petits projets et les petites applications. </li><li> Peut être un overkill, vu que c'est un gros framework et que nous n'allons potentiellement pas utiliser tous les outils mis à disposition.</li><li> Django est mis à jour lentement, nous pouvons nous retrouver à ne pas utiliser les dernières technologies disponibles.
 </li></ul>|
 
-#### Choix de la base de donnée : MariaDB
+#### Choix de la base de donnée : MySQL
 
-![mariadb-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/mariadb-logo.png)
+![mysql-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/mysql-logo.png)
 
-Nous avons choisi d'utiliser une base de donnée relationnel car nous n'avions pas l'utilité d'utiliser une autre forme de DB. Qui plus est nous étions bien plus à l'aise à l'idée d'utiliser une base de donnée relationnel vu que nous avons travaillés avec ces dernières auparavant. Notre choix c'est ensuite porté vers MariaDB car certains membres de notre groupe l'avait déjà utilisé dans le projet de développement web de l'année passée. Qui plus est, nous avons eu des problèmes lorsque nous voulions utilisé MongoDB, notre premier choix à la base. 
+Nous avons choisi d'utiliser une base de donnée relationnel car nous n'avions pas l'utilité d'utiliser une autre forme de DB. Qui plus est nous étions bien plus à l'aise à l'idée d'utiliser une base de donnée relationnel vu que nous avons travaillés avec ces dernières auparavant. Notre choix c'est ensuite porté vers MySQL, car certains membres de notre groupe l'avait déjà utilisé dans le projet de développement web de l'année passée. Qui plus est, nous avons eu des problèmes lorsque nous voulions utilisé MongoDB, notre premier choix à la base. 
 
 ### Front-End
 
