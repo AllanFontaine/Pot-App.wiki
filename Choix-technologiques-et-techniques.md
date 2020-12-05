@@ -106,15 +106,7 @@ Le choix des outils c'est fait en fonction de notre interview précédente avec 
 #### Coût d'achat :
 | Pièce | Prix|
 | --------- | --------- |
-| <ol><li> Outil de développement populaire. </li>
-<li> Arduino méga </li>
-<li> Arduino Uno </li>
-<li> YF S-201 </li>
-<li> AZ-Delivery ESP32 </li>
-<li> AZ-Delivery Soil Moisture meter </li>
-<li> US Solid 12V Solenoid Valve </li></ol>
-| <ol><li> L20 </li><li> 23 </li><li> 32</li><li> 32
-</li></ol>|
+| <ul><li> Outil de développement populaire.</li><li> Arduino méga </li><li> Arduino Uno </li><li> YF S-201 </li><li> AZ-Delivery ESP32 </li><li>AZ-Delivery Soil Moisture meter </li><li> US Solid 12V Solenoid Valve </li>|<ul><li> L20 </li><li> 23 </li><li> 32</li><li>32</li></ul>|
 
 #### Design retenu :
 
