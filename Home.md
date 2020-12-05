@@ -21,50 +21,89 @@ __9. Webographie:__ Cette page contient des liens vers les ressources utilisés 
 __10. Conclusions:__ Cette page contient une conclusion générale ainsi que nos conclusions personnelles.
 
 ### Différents points important pour coaching
-__1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger__ <br>
-TEXTE IMPLEMENTATION <br>
-__1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers__ <br>
-TEXTE IMPLEMENTATION <br>
-__2.1 Description du projet__ <br>
-<br>
-La description du projet est reprise [ici](https://github.com/AllanFontaine/Pot-App/wiki/Projet).<br><br>
-__2.2 Backlog avec US ordonnées par ordre d'importance__ <br><br>
-Le backlog est repris [ici](https://github.com/AllanFontaine/Pot-App/wiki/User_Stories).<br><br>
-__2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un__ <br><br>
-Nous n'avions pas de client<br><br>
-__2.6 La listes des technologies utilisées et intégrées dans votre projet__ <br><br>
-Le liste des technologies est reprise [ici](https://github.com/AllanFontaine/Pot-App/wiki/Choix-technologiques-et-techniques).<br><br>
-__2.7 documentation et schémas__ <br>
-TEXTE IMPLEMENTATION <br>
-__3 Le lien vers les rétrospectives réalisées (un lien vers ce qui existe, ne pas commencer prendre du temps pour en refaire rétrospectivement !)__ <br>
-TEXTE IMPLEMENTATION <br>
-__3.2 Explication de la façon dont vous avez utilisé git__ <br>
-TEXTE IMPLEMENTATION <br>
-__3.3 lien trello__ <br>
-TEXTE IMPLEMENTATION <br>
+__1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__2.1 Description du projet__ 
+<br><br>
+La description du projet est reprise [ici](https://github.com/AllanFontaine/Pot-App/wiki/Projet).
+<br><br>
+__2.2 Backlog avec US ordonnées par ordre d'importance__ 
+<br><br>
+Le backlog est repris [ici](https://github.com/AllanFontaine/Pot-App/wiki/User_Stories).
+<br><br>
+__2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un__ 
+<br><br>
+Nous n'avions pas de client
+<br><br>
+__2.6 La listes des technologies utilisées et intégrées dans votre projet__ 
+<br><br>
+Le liste des technologies est reprise [ici](https://github.com/AllanFontaine/Pot-App/wiki/Choix-technologiques-et-techniques).
+<br><br>
+__2.7 documentation et schémas__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__3 Le lien vers les rétrospectives réalisées (un lien vers ce qui existe, ne pas commencer prendre du temps pour en refaire rétrospectivement !)__ <
+<br><br>
+Implementer le texte ici
+<br><br>
+__3.2 Explication de la façon dont vous avez utilisé git__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__3.3 lien trello__ 
+<br><br>
+Implementer le texte ici
+<br><br>
 __3.4 liens clockify vers graphes pertinents (projet entier, par catégorie, par personne)__ <br>
 - detailled: https://clockify.me/shared/5f6bc9127484d0304bfb08f0?fbclid=IwAR1WVvfDN6Hw6rk3ChDr-V00CtHY7kkIbw8DuJrQGSNr_TJfAAch6O0wM0o
 - summary: https://clockify.me/shared/5f6bc84c7484d0304bfb08ef?fbclid=IwAR3btcR77TloRKlb6fb8K-zXLsQtkP0_RXYDZQzD-BX7xsScaBCMTpIgVoM
 - tag: https://clockify.me/shared/5f6bc8db40e1787995ae2774?fbclid=IwAR3nSFL2mGApgW7Eu6SBUUZLURPa-99QM2j73Av8IaRh-NfRGwLWNrJ2dT4
 - user: https://clockify.me/shared/5fcbaab358c3285b1a06b94f <br>
 
-__3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilisé__ <br>
-TEXTE IMPLEMENTATION <br>
-__4.3 Lien vers documentation de l'API__ <br>
-TEXTE IMPLEMENTATION <br>
-__4.8 Explications de ce qui a été réalisé pour la configuration serveur__ <br>
-TEXTE IMPLEMENTATION <br>
-__5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place__ <br>
-TEXTE IMPLEMENTATION <br>
-__6.1-2-3 Explications de ce qui a été réalisé pour les tests__ <br>
-TEXTE IMPLEMENTATION <br>
-__7.1-2-3 Explications de ce qui a été réalisé pour la sécurité__ <br>
-TEXTE IMPLEMENTATION <br>
-__7.4 Outil et compte-rendu pour tester la sécurité du site__ <br>
-TEXTE IMPLEMENTATION <br>
-__7.5 Votre approche d'un point de vue légal et GDPR__ <br>
-TEXTE IMPLEMENTATION <br>
-__8.1 (optionnel) modèle financier de votre projet__ <br>
-TEXTE IMPLEMENTATION <br>
-__9.1  Outil et compte-rendu pour tester l'accessibilité du site__ <br>
-TEXTE IMPLEMENTATION <br>
+__3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilisé__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__4.3 Lien vers documentation de l'API__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__4.8 Explications de ce qui a été réalisé pour la configuration serveur__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__6.1-2-3 Explications de ce qui a été réalisé pour les tests__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__7.1-2-3 Explications de ce qui a été réalisé pour la sécurité__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__7.4 Outil et compte-rendu pour tester la sécurité du site__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__7.5 Votre approche d'un point de vue légal et GDPR__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__8.1 (optionnel) modèle financier de votre projet__ 
+<br><br>
+Implementer le texte ici
+<br><br>
+__9.1  Outil et compte-rendu pour tester l'accessibilité du site__ 
+<br><br>
+Implementer le texte ici
+<br><br>
