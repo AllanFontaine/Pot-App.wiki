@@ -93,6 +93,9 @@ Le choix de base d'un seul arduino à cependant beaucoup évolué suite à de no
 #### Choix des outils : 
 Le choix des outils c'est fait en fonction de notre interview précédente avec notre contact de l'institut Belge des services postaux et communications ainsi que notre autre interview avec notre contact horticulteur. Nous avons donc pris en compte leurs conseils et nous sommes mis d'accord pour les outils suivants : 
 
+- Arduino méga 2560: un modèle plus avancé, il contient plus de mémoire, est plus rapide mais a aussi plus de pin de l'iconique Arduino Uno. Il est utilisé pour toutes les choses techniques de notre programme (Calcul de la quantité d'eau récuperation de données...)
+- Arduino Uno: un modèle parfait pour faire une seule tache. Dans notre casil est configuré en mode "slave", il reçoit des données de notre 2560 et agit en fonction.
+-AZ-Delivery soil moisture meter:
 - Tube en métal troué par palier (type béquille) pour régler en hauteur notre arrosage. ![tube troué](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/tube-perfore.jpg)
 - Tuyaux flexbiles pour acheminer l'eau jusqu'au différentes parcelles.
 - ...
