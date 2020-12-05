@@ -95,7 +95,11 @@ Le choix des outils c'est fait en fonction de notre interview précédente avec 
 
 - <b>Arduino méga 2560</b> : un modèle plus avancé, il contient plus de mémoire, est plus rapide mais a aussi plus de pin de l'iconique Arduino Uno. Il est utilisé pour toutes les choses techniques de notre programme (Calcul de la quantité d'eau récuperation de données...)
 - <b>Arduino Uno</b> : un modèle parfait pour faire une seule tache. Dans notre casil est configuré en mode "slave", il reçoit des données de notre 2560 et agit en fonction.
--<b>AZ-Delivery soil moisture meter</b>:
+- <b>AZ-Delivery soil moisture meter</b> : Une petite sonde très portative à planter dans le sol, elle nous donne le courant qui passe entre ses pattes ce qui permet de calculer l'humidité du sol.
+- <b>YF-S201 Water meter</b> : Un simple compteur d'eau qui nous permet de connaitre le débit à tout moment et grâce auquel nous pouvons calculer la quantité d'eau déversée pour arroser de manière optimale.
+- <b>US Solid 12V solenoid valve</b> : La vanne utilisée, au départ fermée, elle s'ouvre quand on lui injecte un courant de 12v.
+- <b>AZ-Delivery DHT22</b> : Une petite sonde qui prélève 2 données de notre potager, la première étant la température extérieure qui est utilisée pour le calcul de la quantité d'eau d'arrosage. La seconde est l'humidité extérieur, elle n'est pas utilisée dans les calculs mais est gardée pour former des graphiques.
+
 - Tube en métal troué par palier (type béquille) pour régler en hauteur notre arrosage. ![tube troué](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/tube-perfore.jpg)
 - Tuyaux flexbiles pour acheminer l'eau jusqu'au différentes parcelles.
 - ...
