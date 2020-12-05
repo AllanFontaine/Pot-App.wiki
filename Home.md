@@ -31,31 +31,31 @@ Implementer le texte ici
 <br><br>
 __2.1 Description du projet__ 
 <br><br>
-La description du projet est reprise [ici](https://github.com/AllanFontaine/Pot-App/wiki/Projet).
+La description du projet est reprise [sur cette page](https://github.com/AllanFontaine/Pot-App/wiki/Projet).
 <br><br>
 __2.2 Backlog avec US ordonnées par ordre d'importance__ 
 <br><br>
-Le backlog est repris [ici](https://github.com/AllanFontaine/Pot-App/wiki/User_Stories).
+Le backlog est repris [sur cette page](https://github.com/AllanFontaine/Pot-App/wiki/User_Stories).
 <br><br>
 __2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un__ 
 <br><br>
-Nous n'avions pas de client
+Nous n'avions pas de client, mais nous avions été voir des personnes qui nous ont aidé et qui ont pu s'impliquer dans le projet à leur manière. Vous pouvez lire tout cela [sur cette page](https://github.com/AllanFontaine/Pot-App/wiki/Collaboration)
 <br><br>
 __2.6 La listes des technologies utilisées et intégrées dans votre projet__ 
 <br><br>
-Le liste des technologies est reprise [ici](https://github.com/AllanFontaine/Pot-App/wiki/Choix-technologiques-et-techniques).
+Le liste des technologies est reprise [sur cette page](https://github.com/AllanFontaine/Pot-App/wiki/Choix-technologiques-et-techniques).
 <br><br>
 __2.7 documentation et schémas__ 
 <br><br>
-Implementer le texte ici
+Nos Schéma se trouvent [sur cette page](https://github.com/AllanFontaine/Pot-App/wiki/Sch%C3%A9mas)
 <br><br>
 __3 Le lien vers les rétrospectives réalisées (un lien vers ce qui existe, ne pas commencer prendre du temps pour en refaire rétrospectivement !)__ <
 <br><br>
-Implementer le texte ici
+Les rétrospectives que nous avons réalisé se trouvent [sur cette page](https://github.com/AllanFontaine/Pot-App/wiki/Scrum)
 <br><br>
 __3.2 Explication de la façon dont vous avez utilisé git__ 
 <br><br>
-Implementer le texte ici
+La maniere dont nous avons utilisé git est le premier point [sur cette page](https://github.com/AllanFontaine/Pot-App/wiki/Choix-technologiques-et-techniques)
 <br><br>
 __3.3 lien trello__ 
 <br><br>
