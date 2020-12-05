@@ -21,24 +21,24 @@ __9. Webographie:__ Cette page contient des liens vers les ressources utilisés 
 __10. Conclusions:__ Cette page contient une conclusion générale ainsi que nos conclusions personnelles.
 
 ### Différents points important pour coaching
-1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger
-1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers
-2.1 Description du projet
-2.2 Backlog avec US ordonnées par ordre d'importance
-2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un
-2.6 La listes des technologies utilisées et intégrées dans votre projet
-2.7 documentation et schémas
-3 Le lien vers les rétrospectives réalisées (un lien vers ce qui existe, ne pas commencer prendre du temps pour en refaire rétrospectivement !)
-3.2 Explication de la façon dont vous avez utilisé git
-3.3 lien trello 
-3.4 liens clockify vers graphes pertinents (projet entier, par catégorie, par personne)
-3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilisé
-4.3 Lien vers documentation de l'API
-4.8 Explications de ce qui a été réalisé pour la configuration serveur
-5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place 
-6.1-2-3 Explications de ce qui a été réalisé pour les tests
-7.1-2-3 Explications de ce qui a été réalisé pour la sécurité
-7.4 Outil et compte-rendu pour tester la sécurité du site
-7.5 Votre approche d'un point de vue légal et GDPR
-8.1 (optionnel) modèle financier de votre projet
-9.1  Outil et compte-rendu pour tester l'accessibilité du site
+__1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger__ <br>
+__1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers__ <br>
+__2.1 Description du projet__ <br>
+__2.2 Backlog avec US ordonnées par ordre d'importance__ <br>
+__2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un__ <br>
+__2.6 La listes des technologies utilisées et intégrées dans votre projet__ <br>
+__2.7 documentation et schémas__ <br>
+__3 Le lien vers les rétrospectives réalisées (un lien vers ce qui existe, ne pas commencer prendre du temps pour en refaire rétrospectivement !)__ <br>
+__3.2 Explication de la façon dont vous avez utilisé git__ <br>
+__3.3 lien trello __ <br>
+__3.4 liens clockify vers graphes pertinents (projet entier, par catégorie, par personne)__ <br>
+__3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilisé__ <br>
+__4.3 Lien vers documentation de l'API__ <br>
+__4.8 Explications de ce qui a été réalisé pour la configuration serveur__ <br>
+__5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place __ <br>
+__6.1-2-3 Explications de ce qui a été réalisé pour les tests__ <br>
+__7.1-2-3 Explications de ce qui a été réalisé pour la sécurité__ <br>
+__7.4 Outil et compte-rendu pour tester la sécurité du site__ <br>
+__7.5 Votre approche d'un point de vue légal et GDPR__ <br>
+__8.1 (optionnel) modèle financier de votre projet__ <br>
+__9.1  Outil et compte-rendu pour tester l'accessibilité du site__ <br>
