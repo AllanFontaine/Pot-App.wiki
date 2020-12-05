@@ -30,12 +30,12 @@ __2.6 La listes des technologies utilisées et intégrées dans votre projet__ <
 __2.7 documentation et schémas__ <br>
 __3 Le lien vers les rétrospectives réalisées (un lien vers ce qui existe, ne pas commencer prendre du temps pour en refaire rétrospectivement !)__ <br>
 __3.2 Explication de la façon dont vous avez utilisé git__ <br>
-__3.3 lien trello __ <br>
+__3.3 lien trello__ <br>
 __3.4 liens clockify vers graphes pertinents (projet entier, par catégorie, par personne)__ <br>
 __3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilisé__ <br>
 __4.3 Lien vers documentation de l'API__ <br>
 __4.8 Explications de ce qui a été réalisé pour la configuration serveur__ <br>
-__5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place __ <br>
+__5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place__ <br>
 __6.1-2-3 Explications de ce qui a été réalisé pour les tests__ <br>
 __7.1-2-3 Explications de ce qui a été réalisé pour la sécurité__ <br>
 __7.4 Outil et compte-rendu pour tester la sécurité du site__ <br>
