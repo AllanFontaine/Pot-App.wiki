@@ -56,7 +56,7 @@ Le framework Django a été choisi pour à peu près les mêmes raisons que nous
 
 #### Choix de la base de donnée : MySQL
 
-![mysql-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/mysql-logo.jpg = 250x)
+![mysql-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/mysql-logo.jpg =250x)
 
 Nous avons choisi d'utiliser une base de donnée relationnel car nous n'avions pas l'utilité d'utiliser une autre forme de DB. Qui plus est nous étions bien plus à l'aise à l'idée d'utiliser une base de donnée relationnel vu que nous avons travaillés avec ces dernières auparavant. Notre choix c'est ensuite porté vers MySQL, car certains membres de notre groupe l'avait déjà utilisé dans le projet de développement web de l'année passée. Qui plus est, nous avons eu des problèmes lorsque nous voulions utilisé MongoDB, notre premier choix à la base. 
 
