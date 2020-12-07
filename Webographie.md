@@ -29,3 +29,5 @@
   * [Animation](https://animista.net/)
   * [Effet shake](https://www.tutorialspoint.com/jquery/effect-shake.htm?fbclid=IwAR20BATKu6U1skLtU8iu69Tfj0N0IU814ktXrjS92MX9nuueaVRcGWh-ilE)
   * [Scrolling effect](https://stackoverflow.com/questions/44441089/angular4-scrolling-to-anchor?fbclid=IwAR34gcpRSIgMoUTtShMWEQl5_FBDDoYaLzLQ6_If4y251_a7QaDJirCTm_M)
+  * [Template backend](https://www.creative-tim.com/)
+  * [Template Frontend](https://startbootstrap.com/theme/grayscale)
