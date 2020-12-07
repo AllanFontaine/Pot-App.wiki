@@ -22,3 +22,10 @@
   * [Datasheet sensor](https://www.hobbytronics.co.uk/datasheets/sensors/YF-S201.pdf)
   * [Contrôle du solénoïde](https://bc-robotics.com/tutorials/controlling-a-solenoid-valve-with-arduino/)
   * [Datasheet mouser](https://www.mouser.com/datasheet/2/149/TIP120-890130.pdf)
+
+* ### Angular
+  * [Tutoriel](https://openclassrooms.com/fr/courses/4668271-developpez-des-applications-web-avec-angular) 
+  * [Material Modules](https://material.angular.io/components/categories)
+  * [Animation](https://animista.net/)
+  * [Effet shake](https://www.tutorialspoint.com/jquery/effect-shake.htm?fbclid=IwAR20BATKu6U1skLtU8iu69Tfj0N0IU814ktXrjS92MX9nuueaVRcGWh-ilE)
+  * [Scrolling effect](https://stackoverflow.com/questions/44441089/angular4-scrolling-to-anchor?fbclid=IwAR34gcpRSIgMoUTtShMWEQl5_FBDDoYaLzLQ6_If4y251_a7QaDJirCTm_M)
