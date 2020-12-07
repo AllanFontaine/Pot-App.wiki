@@ -69,7 +69,7 @@ __3.4 liens clockify vers graphes pertinents (projet entier, par catégorie, par
 
 __3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilisé__ 
 <br><br>
-- Linter JavaScript: Prettier ESLint v0.4.0
+- Prettier ESLint v0.4.0 : Linter JavaScript 
 - Prettier Code Formatter
 - Django REST API : Programmée complètement en français pour 2 raisons, la première étant si des adeptes de la culture et de l'informatique veulent utiliser les requètes publiques elles sont disponibles, et la deuxieme est que si ces mêmes personnes veulent améliorer une partie de notre API les pulls requests sont disponibles sur note github.
 - Angular Front-End : Programmée en anglais, pour s'assurer d'une lisibilité constante de toutes les fonctions que nous implémentons
@@ -94,17 +94,25 @@ Test de l'api grace à l'outil Postman, test qui ont été ajoutée dans le doss
 __7.1-2-3 Explications de ce qui a été réalisé pour la sécurité__ 
 <br><br>
 <U>1. Sécurité Serveur:</U><br>
+- Mise à jour et dernière version de ce qui est sur le vps
 - Mise en place de rôles sur le serveur avec des droits définis
 - Désactivation de la connexion à root
 - Désactivation de la connexion par mot de passe
 - Changement du port de connexion par défaut
 - Connexion en ssh seulement à travers une paire de clé privée/publique
-- Mise en place de Fail2Ban avec ban des addresses IP qui tentent trop de connexions
+- Mise en place de Fail2Ban avec ban des addresses IP qui tentent de se connecter trop souvent
 
 <U>2. Sécurité Logiciel:</U><br>
-- 
+- Mise en place de JWToken, un nouveau qui est généré à chaque nouvelle connexion, stocké dans le localStorage de notre navigateur favoris et qui perd sa validité après un certain temps
+- Permission class de Django qui refuse l'accès à certaines requètes sans token valide
+- Mise en place d'un système ou un user avec un token valide ne sait faire des requètes que sur les données qui sont liées à son user-id, entre autre les données qui lui appartiennent, et donc impossibilité d'accéder les données d'un autre utilisateur sans son token
+- Mise en place de guardes en Front-End qui suppriment le token du localStorage si il n'est plus valide, mais qui déconnectent aussi l'utilisateur de notre site web et le renvoi sur les pages des visiteurs.
+- Protection de SQL Injection par Django, qui garde les query parameters très loin des bases de données
+
+- Electronique : Mise en place d'un "code" auto-généré à la création d'un compte utilisateur et implémenté directement au sein de l'arduino client, qui permet d'identifier à quel utilisateur appartient l'arduino qui envoit les données sur notre API et donc ajouter les données à celui-ci en fonction
 <U>3. Sécurité Base de données:</U><br>
--
+- Mise en place d'utilisateur bien délimités avec des roles et droits spécifiques
+- Base de donnée inaccessible depuis l'extérieur
 <br><br>
 __7.4 Outil et compte-rendu pour tester la sécurité du site__ 
 <br><br>
