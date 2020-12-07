@@ -94,8 +94,17 @@ Test de l'api grace à l'outil Postman, test qui ont été ajoutée dans le doss
 __7.1-2-3 Explications de ce qui a été réalisé pour la sécurité__ 
 <br><br>
 <U>1. Sécurité Serveur:</U><br>
+- Mise en place de rôles sur le serveur avec des droits définis
+- Désactivation de la connexion à root
+- Désactivation de la connexion par mot de passe
+- Changement du port de connexion par défaut
+- Connexion en ssh seulement à travers une paire de clé privée/publique
+- Mise en place de Fail2Ban avec ban des addresses IP qui tentent trop de connexions
+
 <U>2. Sécurité Logiciel:</U><br>
+- 
 <U>3. Sécurité Base de données:</U><br>
+-
 <br><br>
 __7.4 Outil et compte-rendu pour tester la sécurité du site__ 
 <br><br>
