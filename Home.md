@@ -71,7 +71,10 @@ __3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilis�
 <br><br>
 - Linter JavaScript: Prettier ESLint v0.4.0
 - Prettier Code Formatter
+- Django REST API : Programmée complètement en français pour 2 raisons, la première étant si des adeptes de la culture et de l'informatique veulent utiliser les requètes publiques elles sont disponibles, et la deuxieme est que si ces mêmes personnes veulent améliorer une partie de notre API les pulls requests sont disponibles sur note github.
+- Angular Front-End : Programmée en anglais, pour s'assurer d'une lisibilité constante de toutes les fonctions que nous implémentons
 <br><br>
+
 __4.3 Lien vers documentation de l'API__ 
 <br><br>
 Implementer le texte ici
