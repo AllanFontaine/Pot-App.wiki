@@ -69,7 +69,8 @@ __3.4 liens clockify vers graphes pertinents (projet entier, par catégorie, par
 
 __3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilisé__ 
 <br><br>
-Implementer le texte ici
+- Linter JavaScript: Prettier ESLint v0.4.0
+- Prettier Code Formatter
 <br><br>
 __4.3 Lien vers documentation de l'API__ 
 <br><br>
