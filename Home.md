@@ -110,6 +110,8 @@ __7.1-2-3 Explications de ce qui a été réalisé pour la sécurité__
 - Protection de SQL Injection par Django, qui garde les query parameters très loin des bases de données
 
 - Electronique : Mise en place d'un "code" auto-généré à la création d'un compte utilisateur et implémenté directement au sein de l'arduino client, qui permet d'identifier à quel utilisateur appartient l'arduino qui envoit les données sur notre API et donc ajouter les données à celui-ci en fonction
+
+
 <U>3. Sécurité Base de données:</U><br>
 - Mise en place d'utilisateur bien délimités avec des roles et droits spécifiques
 - Base de donnée inaccessible depuis l'extérieur
