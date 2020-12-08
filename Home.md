@@ -71,8 +71,10 @@ __3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilis�
 <br><br>
 - Prettier ESLint v0.4.0 : Linter JavaScript 
 - Prettier Code Formatter
+- Pylint : Linter préimplémenté au sein de Visual Studio code
 - Django REST API : Programmée complètement en français pour 2 raisons, la première étant si des adeptes de la culture et de l'informatique veulent utiliser les requètes publiques elles sont disponibles, et la deuxieme est que si ces mêmes personnes veulent améliorer une partie de notre API les pulls requests sont disponibles sur note github.
 - Angular Front-End : Programmée en anglais, pour s'assurer d'une lisibilité constante de toutes les fonctions que nous implémentons
+- Arborescence des fichiers, 2 directory bien distincts "FrontEnd" et "Backend" l'un étant pour notre api REST et l'autre pour notre application Angular
 <br><br>
 
 __4.3 Lien vers documentation de l'API__ 
@@ -110,12 +112,13 @@ __7.1-2-3 Explications de ce qui a été réalisé pour la sécurité__
 - Mise en place de guardes en Front-End qui suppriment le token du localStorage si il n'est plus valide, mais qui déconnectent aussi l'utilisateur de notre site web et le renvoi sur les pages des visiteurs.
 - Protection de SQL Injection par Django, qui garde les query parameters très loin des bases de données
 
-- Electronique : Mise en place d'un "code" auto-généré à la création d'un compte utilisateur et implémenté directement au sein de l'arduino client, qui permet d'identifier à quel utilisateur appartient l'arduino qui envoit les données sur notre API et donc ajouter les données à celui-ci en fonction
+- Electronique : Mise en place d'un "code" auto-généré à la création d'un compte utilisateur et implémenté directement au sein de l'arduino client, qui permet d'identifier à quel utilisateur appartient l'arduino qui envoit les données sur notre API et donc ajouter les données à celui-ci et seulement lui en fonction. Ce code donc pas connu d'autrui empèche aussi l'ajout des données malveillantes
 
 
 <U>3. Sécurité Base de données:</U><br>
 - Mise en place d'utilisateur bien délimités avec des roles et droits spécifiques
-- Base de donnée inaccessible depuis l'extérieur
+- Pas de remote acces sur notre base et données et seulementaccès via l'api Pot'API
+
 <br><br>
 __7.4 Outil et compte-rendu pour tester la sécurité du site__ 
 <br><br>
