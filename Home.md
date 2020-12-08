@@ -101,6 +101,7 @@ __7.1-2-3 Explications de ce qui a été réalisé pour la sécurité__
 - Changement du port de connexion par défaut
 - Connexion en ssh seulement à travers une paire de clé privée/publique
 - Mise en place de Fail2Ban avec ban des addresses IP qui tentent de se connecter trop souvent
+- Installation de Https
 
 <U>2. Sécurité Logiciel:</U><br>
 - Mise en place de JWToken, un nouveau qui est généré à chaque nouvelle connexion, stocké dans le localStorage de notre navigateur favoris et qui perd sa validité après un certain temps
