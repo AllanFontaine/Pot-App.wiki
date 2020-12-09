@@ -114,5 +114,5 @@ Implementer le texte ici
 <br><br>
 __9.1  Outil et compte-rendu pour tester l'accessibilité du site__ 
 <br><br>
-Implementer le texte ici
+Les implémentations relatives à l'accessibilité se retrouvent [ici](https://github.com/AllanFontaine/Pot-App/wiki/Amelioration#accessibilit%C3%A9) 
 <br><br>
