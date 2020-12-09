@@ -90,6 +90,8 @@ Configuration de base :
 <br>
 Configuration Apache2 : 
 <br><br>
+Fail2Ban
+<br><br>
 Installation de Fail2Ban ( Npm install fail2ban ) 
 <br>
 Configuration Fail2Ban (/etc/fail2ban/jail.local)
