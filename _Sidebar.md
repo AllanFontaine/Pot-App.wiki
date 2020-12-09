@@ -11,7 +11,7 @@
 * [4. Choix des technologies](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Choix-technologiques-et-techniques)
 * [5. Schémas](https://github.com/AllanFontaine/Pot-App/wiki/Schémas)
 * [6. Test](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Testing)
-* [7. Sécurité](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Sécurité)
+* [7. Sécurité et protection de la vie privée](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Sécurité)
 * [8. Collaboration](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Collaboration)
 * [9. Webographie](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Webographie)
 * [10. Conclusions](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Conclusions)

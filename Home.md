@@ -15,7 +15,7 @@ __3. User Stories :__ Cette page contient le backlog de l'application, les epics
 __4. Choix des technologies :__ Cette page contient une explication de tout les choix technologiques effectués, que ce soit d'un point de vue logiciel, hardware ou encore en terme d'équipement divers.<br>
 __5. Schémas__ Cette page contient les schémas pensé lors de l'analyse de notre projet ainsi que les liens inhérents au site web.
 __6. Test :__ Cette page contient les méthodes de test implémentées ainsi que les rapport de test coverages de ces derniers.<br>
-__7. Sécurité:__ Cette page présente toutes les mesures de sécurité pensée et mise en place au sein de notre application.
+__7. Sécurité:__ Cette page présente toutes les mesures de sécurité et de GDPR pensée et mise en place au sein de notre application.
 __8. Collaboration:__ Cette page contient les deux interviews effectuées auprès de nos contacts ainsi que la façon dont a été géré le groupe avec les outils de collaboration utilisé. C'est ici que sont aussi les informations relatives au __Trello__ et au __Clockify__.<br>
 __9. Webographie:__ Cette page contient des liens vers les ressources utilisés pour la création et l'implémentation du projet.<br>
 __10. Conclusions:__ Cette page contient une conclusion générale ainsi que nos conclusions personnelles.
@@ -95,29 +95,8 @@ Test de l'api grace à l'outil Postman, test qui ont été ajoutée dans le doss
 <br><br>
 __7.1-2-3 Explications de ce qui a été réalisé pour la sécurité__ 
 <br><br>
-<U>1. Sécurité Serveur:</U><br>
-- Mise à jour et dernière version de ce qui est sur le vps
-- Mise en place de rôles sur le serveur avec des droits définis
-- Désactivation de la connexion à root
-- Désactivation de la connexion par mot de passe
-- Changement du port de connexion par défaut
-- Connexion en ssh seulement à travers une paire de clé privée/publique
-- Mise en place de Fail2Ban avec ban des addresses IP qui tentent de se connecter trop souvent
-- Installation de Https
 
-<U>2. Sécurité Logiciel:</U><br>
-- Mise en place de JWToken, un nouveau qui est généré à chaque nouvelle connexion, stocké dans le localStorage de notre navigateur favoris et qui perd sa validité après un certain temps
-- Permission class de Django qui refuse l'accès à certaines requètes sans token valide
-- Mise en place d'un système ou un user avec un token valide ne sait faire des requètes que sur les données qui sont liées à son user-id, entre autre les données qui lui appartiennent, et donc impossibilité d'accéder les données d'un autre utilisateur sans son token
-- Mise en place de guardes en Front-End qui suppriment le token du localStorage si il n'est plus valide, mais qui déconnectent aussi l'utilisateur de notre site web et le renvoi sur les pages des visiteurs.
-- Protection de SQL Injection par Django, qui garde les query parameters très loin des bases de données
-
-- Electronique : Mise en place d'un "code" auto-généré à la création d'un compte utilisateur et implémenté directement au sein de l'arduino client, qui permet d'identifier à quel utilisateur appartient l'arduino qui envoit les données sur notre API et donc ajouter les données à celui-ci et seulement lui en fonction. Ce code donc pas connu d'autrui empèche aussi l'ajout des données malveillantes
-
-
-<U>3. Sécurité Base de données:</U><br>
-- Mise en place d'utilisateur bien délimités avec des roles et droits spécifiques
-- Pas de remote acces sur notre base et données et seulementaccès via l'api Pot'API
+Tout l'aspect sécurité se retrouve sur [cette page](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Sécurité#sécurité)  
 
 <br><br>
 __7.4 Outil et compte-rendu pour tester la sécurité du site__ 
@@ -126,7 +105,7 @@ Implementer le texte ici
 <br><br>
 __7.5 Votre approche d'un point de vue légal et GDPR__ 
 <br><br>
-Implementer le texte ici
+Tout l'aspect GDPR se retrouve sur [cette page](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Sécurité#aspect-gdpr-) 
 <br><br>
 __8.1 (optionnel) modèle financier de votre projet__ 
 <br><br>
