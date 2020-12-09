@@ -90,7 +90,7 @@ Configuration de base :
 <br>
 Configuration Apache2 : 
 <br><br>
-Fail2Ban
+Fail2Ban: 
 <br><br>
 Installation de Fail2Ban ( Npm install fail2ban ) 
 <br>
