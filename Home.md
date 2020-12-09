@@ -27,7 +27,9 @@ Implementer le texte ici
 <br><br>
 __1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers__ 
 <br><br>
-Implementer le texte ici
+Notre projet a implémenté un système d'authentification grâce au JSON web token. Ce système fut assez long à prendre en main et à implémenter. Nous n'avons pas pu exploiter tout les outils que django nous mettait à disposition à ce niveau mais nous sommes malgré tout fières d'y avoir passer du temps puisque ce sera sûrement utile dans le futur. Permettre d'offrir aux utilisateurs un environnement entièrement personnalisé nous a permis de découvrir plein d'aspects encore inconnu jusqu'à maintenant. 
+De plus, nous avons également fait beaucoup de css et d'html ( via Bootstrap), matière que nous avions légèrement survolé en première et que nous avons pu re-découvrir ici. 
+En somme, nous sommes fier de tout le projet. Nous désirions avoir le projet le plus aboutis et le plus professionnel possible. Par conséquent, chaque petit détail a été repensé encore et encore. Nous avons passé des heures à changer la police d'un simple bouton ou à avoir une animation de scrolling spécifique car nous visions la perfection. Ce projet est le fruit de dizaines voire même une centaine d'heures de travail acharné et c'est de cette détermination dont nous somme le plus fier.
 <br><br>
 __2.1 Description du projet__ 
 <br><br>
