@@ -54,11 +54,13 @@ Le framework Django a été choisi pour à peu près les mêmes raisons que nous
 | <ul><li> Outil de développement populaire. </li><li> Il est facile de trouver de la documenatation dessus. </li><li> La communauté est active. </li><li> Architecture bien connue et réputée (MVC) => Cela implique de la rigueur. </li><li> Syntaxe facile à apprendre. </li><li> Portabilité (Convient pour tout types d'application web). </li><li> Utilisé journalièrement par des compagnies réputées : _Instagram,_*Spotify,* *The Washington Post,...* => Cela veut dire que nous utilisons un framework dans lequel plusieurs grandes compagnies ont fait confiance, preuve d'une qualité indéniable. </li><li> Vu en cours => Il est plus simple de demander des feedbacks à nos professeurs. </li> | <ul><li> Loin d'être le plus rapide (en terme de requêtes/seconde). </li><li> Pas vraiment fait pour les petits projets et les petites applications. </li><li> Peut être un overkill, vu que c'est un gros framework et que nous n'allons potentiellement pas utiliser tous les outils mis à disposition.</li><li> Django est mis à jour lentement, nous pouvons nous retrouver à ne pas utiliser les dernières technologies disponibles.
 </li></ul>|
 
-#### Choix de la base de donnée : MariaDB
+#### Choix de la base de donnée : MySQL
 
-![mariadb-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/mariadb-logo.png)
+![mysql-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/mysql-logo.jpg =250x)
 
-Nous avons choisi d'utiliser une base de donnée relationnel car nous n'avions pas l'utilité d'utiliser une autre forme de DB. Qui plus est nous étions bien plus à l'aise à l'idée d'utiliser une base de donnée relationnel vu que nous avons travaillés avec ces dernières auparavant. Notre choix c'est ensuite porté vers MariaDB car certains membres de notre groupe l'avait déjà utilisé dans le projet de développement web de l'année passée. Qui plus est, nous avons eu des problèmes lorsque nous voulions utilisé MongoDB, notre premier choix à la base. 
+<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/mysql-logo.jpg" alt="drawing" style="width:50px;"/>
+
+Nous avons choisi d'utiliser une base de donnée relationnel car nous n'avions pas l'utilité d'utiliser une autre forme de DB. Qui plus est nous étions bien plus à l'aise à l'idée d'utiliser une base de donnée relationnel vu que nous avons travaillés avec ces dernières auparavant. Notre choix c'est ensuite porté vers MySQL, car certains membres de notre groupe l'avait déjà utilisé dans le projet de développement web de l'année passée. Qui plus est, nous avons eu des problèmes lorsque nous voulions utilisé MongoDB, notre premier choix à la base. 
 
 ### Front-End
 
@@ -67,6 +69,12 @@ Nous avons choisi d'utiliser une base de donnée relationnel car nous n'avions p
 ![angular-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/angular-logo.png)
 
 Le choix du framework pour le front-end est parti de la volonté d'apprendre un framework nouveau quitte à perdre du temps au début à apprendre ce nouveau framework. La logique est inverse à celle pour le choix du back-end. Notre volonté ici est de pouvoir apprendre un nouveau framework, ayant tous coder en React l'année passée. Qui plus est le choix c'est fait aussi parce que notre expérience avec React n'avait pas été toujours la plus agréable pour certains. La volonté de changement c'est donc vu imposée.
+
+#### Choix du Framework design Js: Angular Material
+
+![angular-material-logo](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Angular-material-logo.png)
+
+Angular Material est un framework qui adapte "Material Design" pour être sur que il soit compatible avec Angular et que ses composants soit utilisable sans aucun soucis. Nous avons décidé de nous pencher sur Angular Material en plus de bootstrap (voir ci-dessous) car il propose une multitude de composants que, il faut apprendre à utiliser, mais une fois maitrisé sont pratique, joli, mais surtout très dynamique et donne une certaine vie au site web. 
 
 #### Choix du Framework css: Bootstrap
 
@@ -91,11 +99,20 @@ Le choix de base d'un seul arduino à cependant beaucoup évolué suite à de no
 #### Choix des outils : 
 Le choix des outils c'est fait en fonction de notre interview précédente avec notre contact de l'institut Belge des services postaux et communications ainsi que notre autre interview avec notre contact horticulteur. Nous avons donc pris en compte leurs conseils et nous sommes mis d'accord pour les outils suivants : 
 
+- <b>Arduino méga 2560</b> : un modèle plus avancé, il contient plus de mémoire, est plus rapide mais a aussi plus de pin de l'iconique Arduino Uno. Il est utilisé pour toutes les choses techniques de notre programme (Calcul de la quantité d'eau récuperation de données...)
+- <b>Arduino Uno</b> : un modèle parfait pour faire une seule tache. Dans notre casil est configuré en mode "slave", il reçoit des données de notre 2560 et agit en fonction.
+- <b>AZ-Delivery soil moisture meter</b> : Une petite sonde très portative à planter dans le sol, elle nous donne le courant qui passe entre ses pattes ce qui permet de calculer l'humidité du sol.
+- <b>YF-S201 Water meter</b> : Un simple compteur d'eau qui nous permet de connaitre le débit à tout moment et grâce auquel nous pouvons calculer la quantité d'eau déversée pour arroser de manière optimale.
+- <b>US Solid 12V solenoid valve</b> : La vanne utilisée, au départ fermée, elle s'ouvre quand on lui injecte un courant de 12v.
+- <b>AZ-Delivery DHT22</b> : Une petite sonde qui prélève 2 données de notre potager, la première étant la température extérieure qui est utilisée pour le calcul de la quantité d'eau d'arrosage. La seconde est l'humidité extérieur, elle n'est pas utilisée dans les calculs mais est gardée pour former des graphiques.
+- <b>AZ-Delivery ESP32</b> : Un petit module Wi-Fi, il est utilisé pour envoyer les données récoltées sur notre api.
 - Tube en métal troué par palier (type béquille) pour régler en hauteur notre arrosage. ![tube troué](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/tube-perfore.jpg)
 - Tuyaux flexbiles pour acheminer l'eau jusqu'au différentes parcelles.
-- ...
 
 #### Coût d'achat :
+| Pièce | Prix en EUR|
+| --------- | --------- |
+| <ul><li> Arduino méga </li><li> Arduino Uno </li><li> YF S-201 </li><li> AZ-Delivery ESP32 </li><li>AZ-Delivery Soil Moisture meter </li><li>AZ-Delivery DHT22</li><li> US Solid 12V Solenoid Valve </li><li>Cables pour breadboard</li><li>Breadboards</li><li>Subtotal</li>|<ul><li>40.73</li><li>19.99</li><li>9.99</li><li>3.00</li><li>9.07</li><li>9.06</li><li>15,83</li><li>8.99</li><li>7.99</li><li>125.2</ul>|
 
 #### Design retenu :
 
