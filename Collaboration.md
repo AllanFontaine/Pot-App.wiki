@@ -69,5 +69,9 @@ Nous avons utilisé messenger surtout pour s'arranger sur l'attribution de petit
 ### Trello et clockify :
 
 #### Trello
-
+[Trello Pot'App](https://trello.com/b/5JSoC3Lo/projet-dint%C3%A9gration)
 #### Clockify
+[detailled](https://clockify.me/shared/5f6bc9127484d0304bfb08f0?fbclid=IwAR1WVvfDN6Hw6rk3ChDr-V00CtHY7kkIbw8DuJrQGSNr_TJfAAch6O0wM0o)
+[summary](https://clockify.me/shared/5f6bc84c7484d0304bfb08ef?fbclid=IwAR3btcR77TloRKlb6fb8K-zXLsQtkP0_RXYDZQzD-BX7xsScaBCMTpIgVoM)
+[tag](https://clockify.me/shared/5f6bc8db40e1787995ae2774?fbclid=IwAR3nSFL2mGApgW7Eu6SBUUZLURPa-99QM2j73Av8IaRh-NfRGwLWNrJ2dT4)
+[user](https://clockify.me/shared/5fcbaab358c3285b1a06b94f)
