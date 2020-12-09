@@ -15,10 +15,11 @@ __3. User Stories :__ Cette page contient le backlog de l'application, les epics
 __4. Choix des technologies :__ Cette page contient une explication de tout les choix technologiques effectués, que ce soit d'un point de vue logiciel, hardware ou encore en terme d'équipement divers.<br>
 __5. Schémas__ Cette page contient les schémas pensé lors de l'analyse de notre projet ainsi que les liens inhérents au site web.
 __6. Test :__ Cette page contient les méthodes de test implémentées ainsi que les rapport de test coverages de ces derniers.<br>
-__7. Sécurité:__ Cette page présente toutes les mesures de sécurité et de GDPR pensée et mise en place au sein de notre application.
-__8. Collaboration:__ Cette page contient les deux interviews effectuées auprès de nos contacts ainsi que la façon dont a été géré le groupe avec les outils de collaboration utilisé. C'est ici que sont aussi les informations relatives au __Trello__ et au __Clockify__.<br>
-__9. Webographie:__ Cette page contient des liens vers les ressources utilisés pour la création et l'implémentation du projet.<br>
-__10. Conclusions:__ Cette page contient une conclusion générale ainsi que nos conclusions personnelles.
+__7. Sécurité:__ Cette page présente toutes les mesures de sécurité et de GDPR pensées et misent en place au sein de notre application.<br>
+__8. Amélioration:__ Cette page contient les points de l'application dont nous sommes les plus content ainsi que les pistes d'amélioration envisagés et les aspect lié à l'accessibilité mis en place tout du long.
+__9. Collaboration:__ Cette page contient les deux interviews effectuées auprès de nos contacts ainsi que la façon dont a été géré le groupe avec les outils de collaboration utilisé. C'est ici que sont aussi les informations relatives au __Trello__ et au __Clockify__.<br>
+__10. Webographie:__ Cette page contient des liens vers les ressources utilisés pour la création et l'implémentation du projet.<br>
+__11. Conclusions:__ Cette page contient une conclusion générale ainsi que nos conclusions personnelles.
 
 ### Différents points important pour coaching
 __1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger__ 
