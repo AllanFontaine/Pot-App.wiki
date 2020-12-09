@@ -165,7 +165,42 @@ __U__ 3.3 En tant qu'utilisateur, je veux être redirigé vers ma page d'espace 
 __A__ 3.4 En tant qu'administrateur, je veux pouvoir limité le nombre de tentatives de connexion autorisé afin d'éviter les attaques par force brute.<br>
 
 #### U 4.1
-En tant qu'utilisateur, je veux avoir accès à un espace personnel afin de gérer mes infos.<br>
+<details>
+<summary>
+<b>En tant qu'utilisateur, je veux avoir accès à un espace personnel afin de gérer mes infos.</b>
+</summary>
+<h5>Prérequis:</h5> L'utilisateur devra déjà être enregistré en base de donnée et devra être connecté à son compte.
+<h5>Description : </h5> Ce qui est attendu ici c'est un espace personnel permettant à l'utilisateur de pouvoir modifier ces informations tel que son nom, prénom, adresse e-mail, nom d'utilisateur...
+<h5> Tâches </h5>
+<i>Création d'un nouveau bouton sur le dashboard.</i>
+<ul>
+	<li>Ce bouton sera affiché dans la sidebar du dashboard.</li>
+	<li>Lorsqu'on clique sur ce bouton, nous sommes redirigé vers la page personnel de l'utilisateur.</li>
+</ul>
+<i>La page contiendra un formulaire.</i>
+<ul>
+	<li>Ce formulaire possède plusieurs champs qu'il est possible de modifier.</li>
+	<li>Ces champs doivent être pré-remplis par les infos actuelles de l'utilisateur (celles qui sont actuellement enregistrés en base de donnée).</li>
+	<li>L'utilisateur peut appuyer sur un bouton pour confirmer les changements fait.</li>
+	<li>Ces changements sont envoyés en base de donnée et les champs non-changé sont envoyés avec leurs anciennes valeurs.</li>
+</ul>
+<i>Le formulaire se voudra design.</i>
+<ul>
+	<li>Le formulaire possèdera une en-tête avec une image arrondi en haut de ce dernier.</li>
+	<li>Le formulaire sera composé de deux colonnes possédant les champs à remplir ainsi que d'un bouton permettant de switcher entre le mode "changement de donnée" et le mode affichage des données actuelles.</li>
+</ul>
+<h5> Les routes de demandes API </h5>
+<ol>
+	<li>put('http://127.0.0.1:8000/api/users/'+ user_id +'/', data)</li>
+</ol>
+<h5> Critères d'acceptations </h5>
+<ul>
+	<li>Les données une fois envoyées doivent être modifié en base de donnée.</li>
+	<li>Les champs doivent être pré-rempli avec les informations actuellement en base de donnée.</li>
+	<li>Lorsque l'utiliateur clique sur le bouton submit ce dernier doit envoyer seulement la modification des champs changés. </li>
+</ul>
+<h5> Mockup </h5>
+</details> <br>
 
 __U__ 4.2 En tant qu'utilisateur, je veux être capable de modifier mes informations personnelles afin d'effectuer des changements si besoin.<br>
 
