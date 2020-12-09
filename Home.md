@@ -112,7 +112,8 @@ Tout l'aspect sécurité se retrouve sur [cette page](https://github.com/AllanFo
 <br><br>
 __7.4 Outil et compte-rendu pour tester la sécurité du site__ 
 <br><br>
-Implementer le texte ici
+L'outil a été le site web https://pentest-tools.com/home
+Le compte-rendu se trouve [ici](https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/scan_report_1.pdf)
 <br><br>
 __7.5 Votre approche d'un point de vue légal et GDPR__ 
 <br><br>
