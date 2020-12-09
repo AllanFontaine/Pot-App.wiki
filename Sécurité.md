@@ -21,6 +21,9 @@ Notre application web se veut respectueuse des données de nos utilisateurs et n
 - Connection en ssh seulement à travers une paire de clé privée/publique.
 - Mise en place de Fail2Ban avec bannissement des adresses IP qui tentent de se connecter trop souvent.
 - Installation de Https.
+- Mise en place d'un header qui va bloquer les scripts intersite (attaque cross-site scripting)
+- Mise en place d'un header qui va empêcher la modification des types de données
+- Mise en place d'un header qui oblige d'utiliser HTTP Strict Transport Security (HSTS) pour apache
 
 #### 2. Sécurité Logiciel
 - Mise en place de JWToken, un nouveau qui est généré à chaque nouvelle connexion, stocké dans le localStorage de notre navigateur favoris et qui perd sa validité après un certain temps.
