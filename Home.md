@@ -24,7 +24,15 @@ __11. Conclusions:__ Cette page contient une conclusion générale ainsi que nos
 ### Différents points important pour coaching
 __1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger__ 
 <br><br>
-Implementer le texte ici
+- S'assurer du bon fonctionnement et de la communication finale entre notre arduino et l'api déployée.
+- Fonctionnement final de notre système de reset password
+- Ajout du champ, et de la donnée contenant la hauteur de l'arrosage de nos plants en base de données
+- Fin du design sur le shop et sur le about-us
+- Relecture du texte au sein de notre site-web pour que il soit compréhensible mais aussi sans faute
+- Regarder pour de la responsivness
+- Ajout d'informations dont un "countdown", le lien vers notre wiki mais surtout agencement des composants déja présents dans le détail de chacune des parcelles
+- Multiplication de la quantité d'eau sur une parcelle en fonction de la taille de celle-ci
+- Test unitaires Angular
 <br><br>
 __1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers__ 
 <br><br>
