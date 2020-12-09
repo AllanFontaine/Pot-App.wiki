@@ -91,6 +91,7 @@ Configuration de base :
 Configuration Apache2 : 
 <br>
 Installation de FailToBan ( Npm install failtoban ) 
+<br>
 Configuration FailToBan (/etc/fail2ban/jail.local)
 <br><br>
 __5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place__ 
