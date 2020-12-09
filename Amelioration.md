@@ -1,6 +1,17 @@
 ### Aspects particulièrements intéressant
+Notre application web possède plusieurs partie dont nous sommes fière. Nous avons un aspect global du site web qui correspond à la vision que nous en avions au début et qui résulte de nombreuses heures de travail à jouer avec le css et l'html pour avoir ce que l'on voulait.<br> 
+Nous n'allons pas faire une liste exhaustive des points particulièrements intéressant mais nous allons tout de même mettre en avant quelques aspects de ce projet qui nous ont été intéressant à développer.
+Nous pouvons parler par exemple des graphiques représentant la consommation d'eau sur nos parcelles qui furent difficile à manipuler au départ mais qui donne un aspect professionnel au site web ainsi qu'une fonctionnalité supplémentaire très intéressante par rapport à la base line de notre projet. <br>
+Nous pouvons aussi parler du wiki qui se veut une ressource très utile pour tout novice qui ne possède pas la main verte. Comment oublié aussi l'aspect très parlant de la gestion de nos parcelles, ou l'on rappel par le design choisi la plantation en tant que telle.
+On peut aussi mettre en avant les conseils fournit grâce aux bouton conseillez-moi qui permet à tout un chacun de prendre les bonnes décision, ... <br>
+Entre autre, notre projet a implémenté un système d'authentification grâce au JSON web token. Ce système fut assez long à prendre en main et à implémenter. Nous n'avons pas pu exploiter tout les outils que django nous mettait à disposition à ce niveau mais nous sommes malgré tout fières d'y avoir passer du temps puisque ce sera sûrement utile dans le futur.
+Permettre d'offrir aux utilisateurs un environnement entièrement personnalisé nous a permis de découvrir plein d'aspects encore inconnu jusqu'à maintenant.
+De plus, nous avons également fait beaucoup de css (via Bootstrap) et d'html, matière que nous avions légèrement survolé en première et que nous avons pu re-découvrir ici.<br>
+En somme, nous sommes fière de l'entierté du projet. Nous désirions avoir le projet le plus aboutis et le plus professionnel possible. Par conséquent, chaque petit détail a été repensé encore et encore. Nous avons passé des heures à changer la police d'un simple bouton ou à avoir une animation de scrolling spécifique car nous visions la perfection. Ce projet est le fruit de centaine d'heures de travail acharné et c'est de cette détermination dont nous somme le plus fier.
 
 ### Amélioration envisagées
+
+Nous compléterons ici les améliorations à la fin du projet, étant donné que nous avons encore quelques idées que nous aimerions mettre en place.
 
 ### Accessibilité
 Pour rendre notre site web accessible à la plus grande proportion de gens possible, nous avons utilisé plusieurs outils et nous sommes assuré d'utilisé des bonnes pratiques.<br>
