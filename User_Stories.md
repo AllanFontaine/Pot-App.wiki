@@ -200,6 +200,8 @@ __A__ 3.4 En tant qu'administrateur, je veux pouvoir limité le nombre de tentat
 	<li>Lorsque l'utiliateur clique sur le bouton submit ce dernier doit envoyer seulement la modification des champs changés. </li>
 </ul>
 <h5> Mockup </h5>
+<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_4_1/UserProfile_Mockup1.JPG" alt="Page user profile"/>
+<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_4_1/UserProfile_Mockup2.JPG" alt="Page user profile changement de données"/>
 </details> <br>
 
 __U__ 4.2 En tant qu'utilisateur, je veux être capable de modifier mes informations personnelles afin d'effectuer des changements si besoin.<br>
