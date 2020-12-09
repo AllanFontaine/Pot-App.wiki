@@ -82,10 +82,10 @@ __4.8 Explications de ce qui a été réalisé pour la configuration serveur__
 Configuration de base : 
 <br>
 <ul>
-    <li>- Création de user avec droit root</li>
-    <li>- Authentification par mot de passe désactivée</li>
-    <li>- Connexion en root désactivée</li>
-    <li>- Désactivation des ports inutiles</li>
+    <li>Création de user avec droit root</li>
+    <li>Authentification par mot de passe désactivée</li>
+    <li>Connexion en root désactivée</li>
+    <li>Désactivation des ports inutiles</li>
 </ul>
 <br>
 Configuration Apache2 : 
