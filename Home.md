@@ -79,7 +79,7 @@ https://api.pot-app.be/api/swagger/
 <br><br>
 __4.8 Explications de ce qui a été réalisé pour la configuration serveur__ 
 <br><br>
-Implementer le texte ici
+
 <br><br>
 __5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place__ 
 <br><br>
