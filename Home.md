@@ -96,7 +96,7 @@ Test de l'api grace à l'outil Postman, test qui ont été ajoutée dans le doss
 __7.1-2-3 Explications de ce qui a été réalisé pour la sécurité__ 
 <br><br>
 
-Tout l'aspect sécurité se retrouve sur [cette page](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Sécurité#sécurité)  
+Tout l'aspect sécurité se retrouve sur [cette page](https://github.com/AllanFontaine/Integration_Project_EPHEC/wiki/Sécurité#sécurité-)  
 
 <br><br>
 __7.4 Outil et compte-rendu pour tester la sécurité du site__ 
