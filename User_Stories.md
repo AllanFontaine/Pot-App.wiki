@@ -68,12 +68,11 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 <h5> Mockup </h5>
 <ol>
         <li>Page de détail d'une plante</li> <br>
-	<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Us1.2.1.png" alt="image1" /><br>
+		<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Us1.2.1.png" alt="image1" /><br>
         <li>Page de détail d'une plante avec 1 accordéon ouvert</li><br>
         <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Us1.2.2.png" alt="image2" /><br>
         <li>Page de détail d'une plante avec 2 accordéons ouverts</li><br>
         <img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/Us1.2.3.png" alt="image3" /><br>
-
 </ol>
 
 </details> <br>
@@ -91,16 +90,15 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 </details>
 
 #### V 1.4
-
 <details>
 <summary><b>En tant que visiteur, je veux avoir accès à une liste des plantes proposées</b>
 </summary>
 <ul>
-	<<li> Chaque plante de la liste possèdera plusieurs informations affichées. Ces informations sont le nom, nom scientifique, saison, et récolte en jours.</li>	
+	<li> Chaque plante de la liste possèdera plusieurs informations affichées. Ces informations sont le nom, nom scientifique, saison, et récolte en jours.</li>	
 	<li> Chaque élément de la liste possèdera un bouton "Voir plus". Ce bouton renverra vers une nouvelle page. Cette page permettra d'avoir plus d'informations sur la plante sélectionnée.</li>
 	<li> La liste est gérée par un paginator. Ce paginator limite la liste à 10 éléments par page, connait le nombre de plantes totale dans la base de données. Le paginator se trouve en-dessous de la page, possèdant 2 flèches pour effectuer "page suivante" ou "page précédente".</li>
 </ul>
-</details>
+</details><br>
 
 __A__ 1.5 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux infos dans le wiki afin d'en ajouter/enlever/modifier.<br>
 
@@ -150,6 +148,20 @@ __A__ 1.5 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux
         <li>L'envoi du formulaire renvoi vers le dashboard de l'utilisateur nouvellement créé.</li>
 </ul>
 <h5> Mockup </h5>
+<ol> 
+	<li>
+		<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_2_1/Register_MockUp1.JPG" alt="Enregistrement étape 1"/>
+		Première étape sans erreur.
+	</li>
+	<li>
+		<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_2_1/Register_MockUp2.JPG" alt="Enregistrement étape 2"/>
+		Deuxième étape avec erreur au niveau du mail.
+	</li>
+	<li>
+		<img src="https://github.com/AllanFontaine/Pot-App/blob/master/Docs/Images/US_2_1/Register_MockUp3.JPG" alt="Enregistrement étape 3"/>
+		Troisième étape de validation.
+	</li>
+</ol>
 </details> <br>
 
 __V__ 2.2 En tant que visiteur, je veux recevoir un mail de confirmation de mon inscription au site.<br>
