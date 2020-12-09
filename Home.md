@@ -59,7 +59,7 @@ La maniere dont nous avons utilisé git est le premier point [sur cette page](ht
 <br><br>
 __3.3 lien trello__ 
 <br><br>
-Implementer le texte ici
+https://trello.com/b/5JSoC3Lo/projet-dint%C3%A9gration
 <br><br>
 __3.4 liens clockify vers graphes pertinents (projet entier, par catégorie, par personne)__ <br>
 - detailled: https://clockify.me/shared/5f6bc9127484d0304bfb08f0?fbclid=IwAR1WVvfDN6Hw6rk3ChDr-V00CtHY7kkIbw8DuJrQGSNr_TJfAAch6O0wM0o
