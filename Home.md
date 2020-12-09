@@ -79,7 +79,7 @@ __3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilis�
 
 __4.3 Lien vers documentation de l'API__ 
 <br><br>
-Implementer le texte ici
+https://api.pot-app.be/api/swagger/
 <br><br>
 __4.8 Explications de ce qui a été réalisé pour la configuration serveur__ 
 <br><br>
