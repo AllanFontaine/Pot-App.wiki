@@ -79,7 +79,19 @@ https://api.pot-app.be/api/swagger/
 <br><br>
 __4.8 Explications de ce qui a été réalisé pour la configuration serveur__ 
 <br><br>
-
+Configuration de base : 
+<br>
+<ul>
+    <li>- Création de user avec droit root</li>
+    <li>- Authentification par mot de passe désactivée</li>
+    <li>- Connexion en root désactivée</li>
+    <li>- Désactivation des ports inutiles</li>
+</ul>
+<br>
+Configuration Apache2 : 
+<br>
+Installation de FailToBan ( Npm install failtoban ) 
+Configuration FailToBan (/etc/fail2ban/jail.local)
 <br><br>
 __5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place__ 
 <br><br>
