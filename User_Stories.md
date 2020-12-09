@@ -56,7 +56,7 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 </ul> 
 <h5> Les routes de demandes API</h5>
 	<ol>
-		 <li><i>'127.0.0.1:8000/api/plante/?id' + id + '/:url_wiki' + url_wiki + '/'</i></li>
+		 <li><i>https://api.pot-app.be/api/plante/?id' + id + '/:url_wiki' + url_wiki + '/'</i></li>
 	</ol>
 <h5> Critères d'acceptation </h5>
 <ul>
@@ -80,12 +80,23 @@ __V__ 1.1 En tant que visiteur, je veux avoir accès à une page d'accueil afin 
 #### V 1.3
 
 <details>
-<summary><b>En tant que visiteur, je veux pouvoir accèder à un moteur de recherche spécialisé</b>
+<summary><b>En tant que visiteur, je veux pouvoir accéder à un moteur de recherche spécialisé</b>
 </summary>
 <ul>
 	<li> Ce moteur de recherche est accessible par tout le monde sur le site, inscrit ou non-inscrit. Il se trouve tout au-dessus de la page. </li>
 	<li> Le moteur est en réalité un input qui effectue une recherche quand l'utilisateur n'a pas écrit pendant 1 seconde. </li>
-	<li> Si l'input contient une chaîne de caractère vide, les 10 premieres plantes sont affichés </li>
+	<li> Si l'input contient une chaîne de caractère vide, les 10 premières plantes sont affichés </li>
+        <li> Un select en-dessous de la barre de recherche permet de trier la liste de plantes selon 1 critère. On peut effectuer 6 tris différents:
+        <ul>
+            <li>Nom par ordre croissant</li>
+            <li>Nom par ordre décroissant</li>
+            <li>Récolte en jours par ordre croissant</li>
+            <li>Récolte en jours par ordre décroissant</li>
+            <li>Saison par ordre croissant</li>
+            <li>Saison par ordre décroissant</li>
+        </ul>
+        </li>
+       
 </ul>
 </details>
 
@@ -133,8 +144,8 @@ __A__ 1.5 En tant qu'administrateur, je veux pouvoir facilement avoir accès aux
 </ul>
 <h5> Les routes de demandes API </h5>
 <ol>
-        <li>Enregistrement des données utilisateur : "<i>post('http://127.0.0.1:8000/api/register', user)</i>"</li> 
-        <li>Création du profil utilisateur : "<i>post("http://127.0.0.1:8000/api/profile/", user)"</i></li>
+        <li>Enregistrement des données utilisateur : "<i>post('https://api.pot-app.be/api/register', user)</i>"</li> 
+        <li>Création du profil utilisateur : "<i>post("https://api.pot-app.be/api/profile/", user)"</i></li>
 </ol>
 <h5> Critères d'acceptations </h5>
 <ul>
@@ -203,7 +214,7 @@ __A__ 3.4 En tant qu'administrateur, je veux pouvoir limité le nombre de tentat
 </ul>
 <h5> Les routes de demandes API </h5>
 <ol>
-	<li>put('http://127.0.0.1:8000/api/users/'+ user_id +'/', data)</li>
+	<li>put('https://api.pot-app.be/api/users/'+ user_id +'/', data)</li>
 </ol>
 <h5> Critères d'acceptations </h5>
 <ul>
@@ -260,9 +271,9 @@ __U__ 5.4 En tant qu'utilisateur, je veux pouvoir recevoir des informations sur 
 	
 <h5> Les routes de demandes API </h5>
 <ol>
-        <li><i>'127.0.0.1:8000/api/parcelle-plantes/?numparcel='+parcel+'&userid='+this.get_user_id()+'&date='+date</i></li>
-        <li><i>'127.0.0.1:8000/api/plante/?month='+month+'&day='+day+'&comp='+donnee</i></li>
-        <li><i>'127.0.0.1:8000/api/plante/?month='+month+'&day='+day+'</i></li>
+        <li><i>'https://api.pot-app.be/api/parcelle-plantes/?numparcel='+parcel+'&userid='+this.get_user_id()+'&date='+date</i></li>
+        <li><i>'https://api.pot-app.be/api/plante/?month='+month+'&day='+day+'&comp='+donnee</i></li>
+        <li><i>'https://api.pot-app.be/api/plante/?month='+month+'&day='+day+'</i></li>
 </ol>
 <h5> Critères d'acceptation </h5>
 <ul><ul>
@@ -384,9 +395,9 @@ Exemple: si le bouton "Mois" est cliqué un appel est fait et toutes les donnée
 	<li> Je veux que la graphique d'eau déversée soit accessible depuis la partie "information supplémentaire de ma parcelle". (Voir US 5.4)</li>
 </ul>
 <h5> Les routes de demandes API </h5>
-   - Les données liées à la parcelle: 'url'/api/donnees-parcelle/{user-id}/ <br>
-   - Les donnees liées à la au user: 'url'/api/donnees-user/{user-id}/ <br>
-   - Les donnees liées à la parcelle filtrer sur la date: 'url'/api/donnees-parcelle/{user-id}/?date={a partir de}
+   - Les données liées à la parcelle: https://api.pot-app.be/api/donnees-parcelle/{user-id}/ <br>
+   - Les donnees liées à la au user: https://api.pot-app.be/api/donnees-user/{user-id}/ <br>
+   - Les donnees liées à la parcelle filtrer sur la date: https://api.pot-app.be/api/donnees-parcelle/{user-id}/?date={a partir de}
 <h5> Critères d'acceptation </h5>
 	- Les graphiques affichés affiche les données correctes et dans le bon ordre. <br>
 	- L'utilisateur peut visualiser ses données de maniere claire. <br>
