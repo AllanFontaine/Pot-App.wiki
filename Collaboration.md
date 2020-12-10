@@ -12,14 +12,14 @@
 
     #### Résumé de l'interview (25/09/2020), faculté d'horticulture de Gembloux
 
-    * Un des enjeu essentiel c'est la consommation d'eau! Car l'eau coûte assez chère et donc la gaspiller en arrosant trop souvent serait problématique. Qui plus est ces dernières années il y a de gros problèmes de sécheresse en Belgique, les saisons ne sont plus ce qu'elles étaient (par exemple ce mois de septembre était fort sec comparé aux années précédentes).
-    * Un des problèmes rencontré aussi au niveau des systèmes d'arrosage, c'est que ces derniers ne sont pas toujours adaptés à la culture. En effet certaines plantes doivent s'arroser au collet de la plante, et d'autres par dessus. Il serait donc intéressant de penser à un système qui permette de régler la hauteur d'arrosage.
-    * Il faut prendre en compte aussi de permettre aux plantes de développer une certaine résilience et pouvoir être apte à résister aux potentiels sécheresses. En effet, si on les arrose trop souvent, ces dernières risque de s'habituer à ne pas devoir faire d'effort pour avoir de l'eau et donc mourrir beaucoup plus vite en cas d'arrêt de l'arrosage.
-    * Ce qui tue le plus les plantes en Belgique c'est le froid et l'humidité.
-    * Il existe des sondes de lecture dutaux d'humidité dans le sol => sondes hygrométriques.
-    Ces dernières par leurs mesures peuvent nous permettre d'arrêter l'arrosage si la plante possède déjà suffisamment d'eau. Il existe aussi des alternatives à ces sondes comme la sonde de température et l'anémomètre qui nous permmetent,via ces facteurs (température et vent), d'ajuster notre arrosage aussi.
-    * Si on devait faire un potager pour vivre compètement en autharcie, il faudrait environ 40$m^2$/4 personnes.
-    * On ne fait pas de semi en hiver mais on peut récolter.
+    * Un des enjeux essentiels, c'est la consommation d'eau! Puisque l'eau coûte assez chère et donc la gaspiller en arrosant trop souvent serait problématique. Qui plus est ces dernières années il y a de gros problèmes de sécheresse en Belgique, les saisons ne sont plus ce qu'elles étaient (par exemple ce mois de septembre était fort sec comparé aux années précédentes).
+    * Un des problèmes rencontrés aussi au niveau des systèmes d'arrosage, c'est que ces derniers ne sont pas toujours adaptés à la culture. En effet, certaines plantes doivent s'arroser au collet de la plante, et d'autres par dessus. Il serait donc intéressant de penser à un système qui permette de régler la hauteur d'arrosage.
+    * Il faut prendre en compte aussi de permettre aux plantes de développer une certaine résilience et pouvoir être apte à résister aux potentielles sécheresses. En effet, si on les arrose trop souvent, ces dernières risquent de s'habituer à ne pas devoir faire d'effort pour avoir de l'eau et donc mourir beaucoup plus vite en cas d'arrêt de l'arrosage.
+    * Ce qui tue le plus les plantes en Belgique, c'est le froid et l'humidité.
+    * Il existe des sondes de lecture du taux d'humidité dans le sol => sondes hygrométriques.
+    Ces dernières par leurs mesures peuvent nous permettre d'arrêter l'arrosage si la plante possède déjà suffisamment d'eau. Il existe aussi des alternatives à ces sondes comme la sonde de température et l'anémomètre qui nous permettent, via ces facteurs (température et vent), d'ajuster notre arrosage aussi.
+    * Si on devait faire un potager pour vivre complètement en autarcie, il faudrait environ 40$m^2$/4 personnes.
+    * On ne fait pas de semis en hiver mais on peut récolter.
     * Le paillage permet le maintien de l'humidité du sol.
     * Par simplicité avoir un seule type de plante/parcelle.
     * Essayer de trouver un arroseur à buse réglable pour pouvoir régler le jet.
@@ -29,21 +29,21 @@
 * ### Electronicien
 
     #### Résumé de l'interview (06/10/2020), institut Belge des services postaux et communications.
-    * Il faut essayer de séparer notre projet en bloc distincts fonctionnels qui intéragissent entre eux mais peuvent fonctionner indépendamment des autres. Cela nous permet d'éviter d'avoir un arrêt complet de notre produit en cas de défaillance que d'une seule partie.
-    * Pour calculer la quantité d'eau que l'on utilisera pour chaque parcelle, il est intéressant d'avoir un compteur d'eau en partie mécanique (en cas de défaillance de l'élèctricité, on peut toujours voir la quantité d'eau utilisée).
-    * S'il on a besoin d'une borde d'extension d'entrée/sorties => le module MCP23017 est intéressant car il communique dans un language compréhensible par arduino et raspberry pi.
+    * Il faut essayer de séparer notre projet en blocs distincts fonctionnels qui interagissent entre eux mais peuvent fonctionner indépendamment des autres. Cela nous permet d'éviter d'avoir un arrêt complet de notre produit en cas de défaillance que d'une seule partie.
+    * Pour calculer la quantité d'eau que l'on utilisera pour chaque parcelle, il est intéressant d'avoir un compteur d'eau en partie mécanique (en cas de défaillance de l'électricité, on peut toujours voir la quantité d'eau utilisée).
+    * Si on a besoin d'une borde d'extension d'entrée/sorties => le module MCP23017 est intéressant car il communique dans un langage compréhensible par arduino et raspberry pi.
     * Il y a deux types de vannes envisageables : 
-        * les electrovannes qui permettent une ouverture on/off mais nécessite une alimentation continue pour rester ouvertes.
+        * les électrovannes qui permettent une ouverture on/off mais nécessite une alimentation continue pour rester ouvertes.
         * Les vannes motorisée qui permettent d'ouvrir à une certaine position et ayant l'avantage de s'éteindre une fois la position atteinte.
     * L'arduino conseiller est le 2560 car il est très efficace et versatile pour notre projet.
     * Voir s'il faut ou pas des optocoupleurs pour notre projet.
-    * La pression d'eau qui arrive dans les tuyaux d'arrosage est pas toujours la même, il faut donc voir s'il ne nous faudra pas un régulateur de pression.
+    * La pression d'eau qui arrive dans les tuyaux d'arrosage est pas toujours la même; il faut donc voir s'il ne nous faudra pas un régulateur de pression.
     * Se limiter à peu de parcelles au début, cela nous évitera de perdre du temps au départ (ce qui marche pour 2 marche pour 12; 2 ou 4 parcelles suffisent)!
     * Pour le réglage en hauteur : faire un système comme on retrouve sur les béquilles, avec des trous de position et une calle pour choisir la hauteur.
-    * Amener le tuyau principale en hauteur afin de facilité le positionnement de l'arrosage.
+    * Amener le tuyau principal en hauteur afin de facilité le positionnement de l'arrosage.
     * Prendre une extension carte SD au cas où la connexion internet s'arrête, il y a toujours une possibilité d'implanter des données à la main.
-    * Voir si avoir un ou deux concentrateur et plusieurs petits arduino nano ne serait pas mieux => évite le single point of failure!
-    * Pour la connectivité bi-directionnelle => 2 simplex côte à côte!
+    * Voir si avoir un ou deux concentrateur et plusieurs petits arduinos nano ne serait pas mieux => évite le single point of failure!
+    * Pour la connectivité bidirectionnelle => 2 simplex côte à côte!
 
 
 
