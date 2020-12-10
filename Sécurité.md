@@ -50,7 +50,7 @@ Configuration Fail2Ban (/etc/fail2ban/jail.local)
 #### 2. Sécurité Logiciel
 - Mise en place de JWToken, un nouveau qui est généré à chaque nouvelle connexion, stocké dans le localStorage de notre navigateur favoris et qui perd sa validité après un certain temps.
 - Permission class de Django qui refuse l'accès à certaines requêtes sans token valide.
-- Mise en place d'un système ou un user avec un token valide ne sait faire des requètes que sur les données qui sont liées à son user-id, entre autre les données qui lui appartiennent, et donc impossibilité d'accéder les données d'un autre utilisateur sans son token.
+- Mise en place d'un système ou un user avec un token valide ne sait faire des requêtes que sur les données qui sont liées à son user-id, entre autre les données qui lui appartiennent, et donc impossibilité d'accéder les données d'un autre utilisateur sans son token.
 - Mise en place de gardes en Front-End qui suppriment le token du localStorage s'il n'est plus valide, mais qui déconnectent aussi l'utilisateur de notre site web et le renvoi sur les pages des visiteurs.
 - Protection de SQL Injection par Django, qui garde les query parameters très loin des bases de données.
 
