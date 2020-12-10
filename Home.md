@@ -79,7 +79,7 @@ https://api.pot-app.be/api/swagger/
 <br><br>
 __4.8 Explications de ce qui a été réalisé pour la configuration serveur__ 
 <br><br>
-Ce qui a été fait pour la configuration du serveur se retrouve [ici](https://github.com/AllanFontaine/Pot-App/wiki/S%C3%A9curit%C3%A9)
+Ce qui a été fait pour la configuration du serveur se retrouve [ici](https://github.com/AllanFontaine/Pot-App/wiki/S%C3%A9curit%C3%A9#config)
 <br><br>
 __5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place__ 
 <br><br>
