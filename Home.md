@@ -96,7 +96,14 @@ Configuration de base :
     <li>Désactivation des ports inutiles</li>
 </ul>
 <br>
-Configuration Apache2 : 
+Configuration Apache2 :
+<ul>    
+      <li>Installer Apache2 "npm install apache2"</li>
+      <li>Configuration des sites dans /etc/apache2/sites-available/</li>
+      <li>Activer la configuration du site grâce à la commande "a2ensite configuration.conf"</li>
+      <li>Ajout des headers nécessaire dans la configuration (voir sécurité)</li> 
+      <li>Reload apache grâce à systemctl reload apache2</li>
+</ul>
 <br><br>
 Fail2Ban: 
 <br><br>
