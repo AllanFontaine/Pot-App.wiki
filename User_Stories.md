@@ -27,14 +27,14 @@
 
 ### Epic: 
 
-1. Accès à un wiki reprennant les infos de pleins de plantes
-2. Processus d'inscritpion
+1. Accès à un wiki reprenant les infos de pleins de plantes
+2. Processus d'inscription
 3. Processus d'authentification
 4. Espace personnel
 5. Gestion du potager
 6. Conseil sur quoi planter
 7. Automatisation de l'arrosage
-8. Graphiques reprennant diverses infos (consommation d'eau etc)
+8. Graphiques reprenant diverses infos (consommation d'eau etc)
 9. Accès à un historique de plantaison
 
 ### US:
