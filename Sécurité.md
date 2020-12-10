@@ -53,6 +53,7 @@ Configuration Fail2Ban (/etc/fail2ban/jail.local)
 - Mise en place d'un système ou un user avec un token valide ne sait faire des requêtes que sur les données qui sont liées à son user-id, entre autre les données qui lui appartiennent, et donc impossibilité d'accéder les données d'un autre utilisateur sans son token.
 - Mise en place de gardes en Front-End qui suppriment le token du localStorage s'il n'est plus valide, mais qui déconnectent aussi l'utilisateur de notre site web et le renvoi sur les pages des visiteurs.
 - Protection de SQL Injection par Django, qui garde les query parameters très loin des bases de données.
+-Autorisation de seulement certaine requètes bien définies via l'api ce qui empeche un même si on a un bon token de faire ce que l'on souhaite
 
 - Electronique : Mise en place d'un "code" auto-généré à la création d'un compte utilisateur et implémenté directement au sein de l'arduino client, qui permet d'identifier à quel utilisateur appartient l'arduino qui envoi les données sur notre API et donc ajouter les données à celui-ci et seulement lui en fonction de ce qui est voulu. Ce code qui n'est donc pas connu d'autrui, empêche aussi l'ajout des données malveillantes.
 
