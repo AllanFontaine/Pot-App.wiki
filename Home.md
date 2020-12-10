@@ -24,15 +24,7 @@ __11. Conclusions:__ Cette page contient une conclusion générale ainsi que nos
 ### Différents points important pour coaching
 __1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger__ 
 <br><br>
-- S'assurer du bon fonctionnement et de la communication finale entre notre arduino et l'api déployée.
-- Fonctionnement final de notre système de reset password
-- Ajout du champ, et de la donnée contenant la hauteur de l'arrosage de nos plants en base de données
-- Fin du design sur le shop et sur le about-us
-- Relecture du texte au sein de notre site-web pour que il soit compréhensible mais aussi sans faute
-- Regarder pour de la responsivness
-- Ajout d'informations dont un "countdown", le lien vers notre wiki mais surtout agencement des composants déja présents dans le détail de chacune des parcelles
-- Multiplication de la quantité d'eau sur une parcelle en fonction de la taille de celle-ci
-- Test unitaires Angular
+Les points jugé intéressant à améliorer se trouver [ici](https://github.com/AllanFontaine/Pot-App/wiki/Amelioration#am%C3%A9lioration-envisag%C3%A9es)
 <br><br>
 __1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers__ 
 <br><br>
@@ -87,29 +79,7 @@ https://api.pot-app.be/api/swagger/
 <br><br>
 __4.8 Explications de ce qui a été réalisé pour la configuration serveur__ 
 <br><br>
-Configuration de base : 
-<br>
-<ul>
-    <li>Création de user avec droit root</li>
-    <li>Authentification par mot de passe désactivée</li>
-    <li>Connexion en root désactivée</li>
-    <li>Désactivation des ports inutiles</li>
-</ul>
-<br>
-Configuration Apache2 :
-<ul>    
-      <li>Installer Apache2 "npm install apache2"</li>
-      <li>Configuration des sites dans /etc/apache2/sites-available/</li>
-      <li>Activer la configuration du site grâce à la commande "a2ensite configuration.conf"</li>
-      <li>Ajout des headers nécessaire dans la configuration (voir sécurité)</li> 
-      <li>Reload apache grâce à systemctl reload apache2</li>
-</ul>
-<br><br>
-Fail2Ban: 
-<br><br>
-Installation de Fail2Ban ( Npm install fail2ban ) 
-<br>
-Configuration Fail2Ban (/etc/fail2ban/jail.local)
+Ce qui a été fait pour la configuration du serveur se retrouve [ici](https://github.com/AllanFontaine/Pot-App/wiki/S%C3%A9curit%C3%A9)
 <br><br>
 __5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place__ 
 <br><br>

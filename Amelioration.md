@@ -11,7 +11,16 @@ En somme, nous sommes fière de l'entierté du projet. Nous désirions avoir le 
 
 ### Amélioration envisagées
 
-Nous compléterons ici les améliorations à la fin du projet, étant donné que nous avons encore quelques idées que nous aimerions mettre en place, nous jugeons pas forcément très utile de nous attardé maintenant sur le sujet, le projet n'étant pas arrivé à son terme au niveau des délivrables.
+Nous compléterons ici les améliorations à la fin du projet, étant donné que nous avons encore quelques idées que nous aimerions mettre en place, nous jugeons pas forcément très utile de nous attardé maintenant sur le sujet, le projet n'étant pas arrivé à son terme au niveau des délivrables. Nous pouvons cependant en cité quelques uns : 
+- S'assurer du bon fonctionnement et de la communication finale entre notre arduino et l'api déployée.
+- Fonctionnement final de notre système de reset password
+- Ajout du champ, et de la donnée contenant la hauteur de l'arrosage de nos plants en base de données
+- Fin du design sur le shop et sur le about-us
+- Relecture du texte au sein de notre site-web pour que il soit compréhensible mais aussi sans faute
+- Regarder pour de la responsivness
+- Ajout d'informations dont un "countdown", le lien vers notre wiki mais surtout agencement des composants déja présents dans le détail de chacune des parcelles
+- Multiplication de la quantité d'eau sur une parcelle en fonction de la taille de celle-ci
+- Test unitaires Angular
 
 ### Accessibilité
 Pour rendre notre site web accessible à la plus grande proportion de gens possible, nous avons utilisé plusieurs outils et nous sommes assuré d'utilisé des bonnes pratiques.<br>

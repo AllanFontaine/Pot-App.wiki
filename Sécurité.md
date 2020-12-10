@@ -7,7 +7,29 @@ Notre application web se veut respectueuse des données de nos utilisateurs et n
 - Le site web est déployé en https et plusieurs règles de sécurité ont été mises en place (cf point [Sécurité](#sécurité-) ci-dessous).
 - Le compte google analytics utilisé pour notre site web a été paramétré pour le besoin.
   
-
+### Config
+Configuration de base : 
+<ul>
+    <li>Création de user avec droit root</li>
+    <li>Authentification par mot de passe désactivée</li>
+    <li>Connexion en root désactivée</li>
+    <li>Désactivation des ports inutiles</li>
+</ul>
+<br>
+Configuration Apache2 :
+<ul>    
+      <li>Installer Apache2 "npm install apache2"</li>
+      <li>Configuration des sites dans /etc/apache2/sites-available/</li>
+      <li>Activer la configuration du site grâce à la commande "a2ensite configuration.conf"</li>
+      <li>Ajout des headers nécessaire dans la configuration (voir sécurité)</li> 
+      <li>Reload apache grâce à systemctl reload apache2</li>
+</ul>
+<br>
+Fail2Ban: 
+<br>
+Installation de Fail2Ban ( Npm install fail2ban ) 
+<br>
+Configuration Fail2Ban (/etc/fail2ban/jail.local)
 
 ### Sécurité : 
 
