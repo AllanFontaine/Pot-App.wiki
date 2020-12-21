@@ -412,3 +412,5 @@ __A__ 8.2 En tant qu'administrateur, je veux pouvoir récupérer les données de
 __U__ 9.1 En tant qu'utilisateur, je veux pouvoir avoir accès à un historique de ce que j'ai planté.<br>
 
 __A__ 9.2 En tant qu'administrateur, je veux pouvoir avoir des statistiques sur ce qui a le plus été planté et à quel période.<br>
+
+__U__ 10.1 En tant qu'utilisateur, je veux avoir accès a un magasin pour acheter l’arroseur automatique.<br>
